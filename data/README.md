@@ -1,8 +1,40 @@
 # Data
 
-Small Baltimore files for the labs and guides. All layers use Maryland State Plane meters, EPSG:26985.
+[Labs](../labs/README.md) · [Syllabus](../SYLLABUS.md) · [Baltimore demo](#legend_and_mask_demoqgz)
+
+Download the repository ZIP and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems.
+
+## `maryland.gpkg`
+
+[Download the Maryland GeoPackage](maryland.gpkg) for [Lab 2](../labs/lab02_choropleths_in_series.md), [Lab 3](../labs/lab03_counting_people_and_things.md) and [Lab 4](../labs/lab04_multivariate_and_cartograms.md). It contains polygons and a table, not a finished map. No Census account or API key is needed. Add both layers from the QGIS Browser.
+
+| Layer | Contents |
+|:--|:--|
+| `md_tracts` | 1,464 [2024 Maryland tract boundaries](https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_24_tract_500k.zip) at 1:500,000, NAD83 geographic coordinates (EPSG:4269). `GEOID` is text. `NAMELSADCO` names the county or equivalent. |
+| `acs_counts` | 1,475 rows from the 2020–2024 American Community Survey five-year estimates. `geoid` is text. No geometry. |
+
+| Counts and published count margins of error | Meaning | Census fields |
+|:--|:--|:--|
+| `occupied`, `occupied_moe` | Occupied housing units | [B25003](https://api.census.gov/data/2024/acs/acs5/groups/B25003.html), line 001 |
+| `rented`, `rented_moe` | Renter-occupied housing units | B25003, line 003 |
+| `households`, `households_moe` | Households | [B08201](https://api.census.gov/data/2024/acs/acs5/groups/B08201.html), line 001 |
+| `no_vehicle`, `no_vehicle_moe` | Households with no vehicle available | B08201, line 002 |
+
+### Join once and keep the result
+
+1. In `md_tracts` > Properties > Joins, add `acs_counts`. Join field: `geoid`. Target: `GEOID`. Select only the eight count and margin fields, not either ID. Enable a custom prefix and leave it empty for the field names below. Do not use `fid`.
+2. Inspect a known tract. Check unique IDs on both sides. To check unmatched rows in both directions, run **Join attributes by field value** with each layer as the input in turn. Inspect the unjoinable output, not just the rows remaining on the map. Do not “fix” a mismatch by replacing nulls with zeros.
+3. Export the joined polygons to a new GeoPackage with a projection you can defend. Do not just assign a new CRS. Reopen that layer and check the fields before removing the join.
+4. Use Field Calculator to make decimal fields. For renter share use `CASE WHEN "occupied" > 0 THEN 100.0 * "rented" / "occupied" END`. For the no-vehicle share use `CASE WHEN "households" > 0 THEN 100.0 * "no_vehicle" / "households" END`. If a field has a prefix, select its actual name in the calculator.
+5. For the region, filter the joined layer with `left("GEOID", 5) IN ('24510','24005')`. For a projected local analysis, EPSG:26985 uses meters. For a public web layer export only permitted fields to GeoJSON in EPSG:4326.
+
+The counts have sampling error. The supplied 90 percent margins are in **units or households**, not percentage points. Do not substitute a numerator's margin for a share's. The two tables describe tract totals separately: they cannot tell you which renter households have no vehicle.
+
+Raw Census Bureau tables: [tenure](https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25003.dat) and [household size by vehicles available](https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b08201.dat). These are large national files. The [build script](../data_prep/build_maryland_gpkg.py) keeps Maryland summary level 140 and converts unavailable count codes to null. It retains table rows that have no matching cartographic polygon.
 
 ## `baltimore.gpkg`
+
+For Lab 1, Lab 2's second page and the two guides. All layers in this file use Maryland State Plane meters, EPSG:26985.
 
 | Layer | What it is | Source |
 |---|---|---|
@@ -39,4 +71,5 @@ Run these with the Python that comes with QGIS:
 ```bash
 python data_prep/build_baltimore_gpkg.py
 python data_prep/build_demo_project.py
+python data_prep/build_maryland_gpkg.py
 ```

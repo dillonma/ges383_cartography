@@ -1,25 +1,35 @@
 # GES 383: Statistical and Thematic Cartography
 
-**Spring 2027 · University of Maryland, Baltimore County**
-**Instructor: Dillon Mahmoudi**
-Mondays and Wednesdays, 2:30 to 4:00 PM, Sondheim 007
+**Spring 2027 · University of Maryland, Baltimore County · Dillon Mahmoudi**
 
-Learn cartography by making maps of Baltimore in QGIS, from the printed page to web maps you publish yourself. Along the way, ask what each design choice, dataset, and file format does politically.
+[Monday lecture and Wednesday lab, 2:30 to 5:00 p.m.](https://umbc.edu/academics/courses/ges-383/) · Sondheim 007
 
-![The city's shape in the legend](guides/img/legend_city_outline.png)
+[Syllabus](SYLLABUS.md) · [Class schedule and readings](SCHEDULE.md) · [Six labs and rubric](labs/README.md) · [Final project](final_project_spec.md)
+
+Make a map of Baltimore City and County. Now shade everything outside the city. The numbers haven't changed. Does the map still tell the same story?
+
+![Tract map of Baltimore City and County. A band of darker tracts crosses the northwest city line. Only the boundary entry in the legend takes the shape of the city.](guides/img/legend_city_outline.png)
 
 ## Start here
 
-- [`SCHEDULE.md`](SCHEDULE.md): dates, readings, and due dates, week by week
+Read the [syllabus](SYLLABUS.md), then open [Week 1](SCHEDULE.md#week-1-what-is-a-map). Bring a map you want someone else to see. We'll open the [Baltimore demo](data/README.md) in QGIS and compare the two layouts.
+
+## How the course fits together
+
+- **Weeks 1 to 4:** Make a neighborhood reference map. Learn to direct attention with type, scale, an outline and a mask.
+- **Weeks 5 to 10:** Test what a change in classification, visual weight or geographic unit does to a claim. Propose your own question before break and try one rough map in April.
+- **Weeks 11 to 14:** Design a basemap for that question in Lab 5. Tile it and make the working web version in Lab 6. Revise the print and web versions for the gallery.
+
+The [two Baltimore layouts](course_outline.md) show what we mean by a cartographic argument. Your final project can be about a different place. Submit work and receive feedback through Blackboard. Public posting is optional.
+
+## Working files
+
 - [`guides/`](guides/): step-by-step techniques
   - [The city's shape in the legend](guides/city_in_the_legend.md)
   - [Highlighting with an inverted polygon fill](guides/inverted_polygon_fill.md)
-- [`labs/`](labs/): six labs and what every lab must include
-- [`final_project_spec.md`](final_project_spec.md): the final project brief
-- [`data/`](data/): Baltimore data and a demo QGIS project
+- [Data and field guide](data/README.md): Baltimore demo, Maryland tract polygons and ACS tables for Labs 2 to 4
 - [`styles/`](styles/): legend shapes and mask fills to import into QGIS
 - [`web_template/`](web_template/): a MapLibre page to copy for your first web map
-- [`course_outline.md`](course_outline.md): the reasoning behind the course design
 - [`data_prep/`](data_prep/): scripts that rebuild the data, project, and figures
 
 ## Four questions for every map
@@ -31,12 +41,7 @@ Learn cartography by making maps of Baltimore in QGIS, from the printed page to 
 
 ## Software
 
-Everything is free and runs on Windows, macOS, and Linux.
-
-- **[QGIS 4.4](https://qgis.org/download/).** The labs have 4.4.0. Any 4.4 release works at home.
-- **QGIS plugins:** QuickOSM, qgis2web, GeoParquet Downloader, Bivariate Renderer, cartogram3, and QGIS2VectorTiles. Install each one when the schedule calls for it.
-- **A GitHub account,** from Week 1. Your portfolio is public, so you may use a pseudonym.
-- **A plain text editor,** such as VS Code.
+Use [QGIS 4.4](https://qgis.org/download/). Sondheim 007 and 001 have 4.4.0. See [software and readings](SYLLABUS.md#software-and-readings) for setup and the private portfolio option.
 
 ## Download the course files
 

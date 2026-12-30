@@ -1,29 +1,30 @@
-# Lab 1: Layout, hierarchy, and type
+# Lab 1: Layout, hierarchy and type
 
-**Assigned** Mon Feb 1. **Draft** Wed Feb 10. **Due** Mon Feb 15.
+[Lab rubric](README.md#lab-rubric) · [Week 2](../SCHEDULE.md#week-2-map-elements-layout-and-visual-hierarchy) · [Project](../final_project_spec.md)
 
-Make a one-page reference map of a Baltimore neighborhood from OpenStreetMap data. The neighborhood should stand out from its surroundings, and its outline should appear in the legend in its own shape.
+**Assigned** Mon Feb 1 · **Critique** Wed Feb 10 · **Due** Mon Feb 15
 
-## Data
+Make a one-page reference map of a Baltimore neighborhood for someone with a reason to cross its edge. Think of a caregiver walking to a school, a rider changing buses or someone trying to find a public meeting. What should they see first, second and third?
 
-- OpenStreetMap streets, buildings, parks, and water, downloaded with QuickOSM
-- `neighborhoods` from [`data/baltimore.gpkg`](../data/), or a boundary you draw and can defend
+## Make the map
 
-## Steps
+Use QuickOSM to get streets, buildings, parks or water for your neighborhood plus a margin. Save the layers to a GeoPackage. Use one feature from [the neighborhood layer](../data/README.md) or a boundary you can document and defend. Avoid publishing a layer without clear permission.
 
-1. Download OpenStreetMap data for the neighborhood and a margin around it. Save every layer to one GeoPackage.
-2. Set the project to EPSG:26985.
-3. Sort your layers into three levels: what readers see first, second, and last. Style them in that order.
-4. Highlight the neighborhood with an [inverted polygon fill](../guides/inverted_polygon_fill.md).
-5. Label streets, landmarks, and the neighborhood using your type specification sheet from Week 3.
-6. Build the layout with a title, legend, scale, and sources. Put [the neighborhood's shape in the legend](../guides/city_in_the_legend.md).
+1. Work in Maryland State Plane meters (EPSG:26985). Filter to one neighborhood before making the mask. Keep enough context to see what the boundary cuts through.
+2. Style separate copies of that feature as a line and an [inverted polygon fill](../guides/inverted_polygon_fill.md). Shade the outside. Keep the mask out of the key.
+3. Build the layout. Make your own [legend patch](../guides/city_in_the_legend.md) from the projected neighborhood geometry. Simplify a copy only if needed. Use the actual outline for the boundary entry alone, not as the patch for every polygon.
+4. Apply labels by feature class. On your type sheet list the open-licensed face, weight, size, color and placement for each level. Test the smallest label at the final page size. Include [OpenStreetMap attribution](https://www.openstreetmap.org/copyright).
 
-## Turn in
+**Bring:** A draft layout with the outline, mask and sample labels. Ask a reader to find one destination and describe the route across the edge before you explain it.
 
-- The map as a one-page PDF
-- Your type specification sheet
-- A map memo
+**Submit:** One map page, the type sheet from Activity 4 and [one memo](README.md#what-to-bring-and-submit). Save the styles and layout for later use.
 
-## Question for the memo
+## Three method checks
 
-Whose boundary did you use? Name one place that the inverted fill pushes into the background, and say whether residents would agree that it is outside the neighborhood.
+1. Geodata cover the route and margin; the intended neighborhood is isolated in the projected layer.
+2. The mask highlights that feature and the outline entry uses its geometry without stretching it.
+3. The type sheet specifies a hierarchy you actually applied to streets, landmarks and the neighborhood.
+
+**Memo prompt:** Who drew the line? Name one destination the mask pushes back. What evidence would you need before claiming residents draw the same boundary? Describe one adjustment you made for your reader.
+
+**For later:** Keep a label rule or framing choice. A final map can work better without a mask.
