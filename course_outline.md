@@ -110,9 +110,9 @@ Existing readings stay. Swap these in where you want them; most weeks should gai
 | Week | Reading | Why |
 |---|---|---|
 | 1 | Crampton and Krygier, [An Introduction to Critical Cartography](https://acme-journal.org/index.php/acme/article/download/723/585/2396) | A more accessible partner for Harley |
+| 2 | Jurjevich and Mahmoudi, [The Ground Rent Machine](https://www.tandfonline.com/doi/full/10.1080/24694452.2024.2353172), Figure 1 | The model for the legend, and an argument that needs the county |
 | 3 or 10 | McKittrick, [On plantations, prisons, and a black sense of place](https://www.tandfonline.com/doi/abs/10.1080/14649365.2011.624280) | What resists being mapped at all |
 | 5 or 6 | Du Bois's 1900 charts and maps, [Library of Congress](https://www.loc.gov/pictures/item/2005679642/) | Statistical cartography as a Black radical practice. Students remake one plate in QGIS |
-| 2 | Jurjevich and Mahmoudi, [The Ground Rent Machine](https://www.tandfonline.com/doi/full/10.1080/24694452.2024.2353172), Figure 1 | The model for the legend, and an argument that needs the county |
 | 6 | Crameri et al., [The misuse of colour in science communication](https://www.nature.com/articles/s41467-020-19160-7) | How ramps distort data |
 | 6 | Schloss et al., [Mapping Color to Meaning](https://ieeexplore.ieee.org/document/8454346/) | When readers take dark to mean more |
 | 6 | Muth, [Colors for race, ethnicity, and world regions](https://www.datawrapper.de/blog/colors-for-race-ethnicity-world-regions) | Color choice as racial representation |
