@@ -1,0 +1,17 @@
+# QGIS and GeoPackage working files
+*.qgs~
+*.qgz~
+*.gpkg-wal
+*.gpkg-shm
+*.aux.xml
+
+# Python
+__pycache__/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Scratch
+scratch/
+tmp/
