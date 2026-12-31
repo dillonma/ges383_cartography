@@ -1,0 +1,86 @@
+---
+pagetitle: "Statistical and Thematic Cartography"
+page-layout: full
+toc: false
+---
+
+::::: {.opening}
+::: {.intro-copy}
+[{{< var term >}} · UMBC]{.eyebrow}
+
+# Cartography {.unlisted}
+
+What disappears when you shade everything outside Baltimore City? In QGIS, you’ll make maps for different readers and test how color, type and boundaries change what they see.
+
+[{{< var meeting >}} · {{< var room >}}]{.meeting}
+
+[Start Lab 1](labs/lab01/index.qmd){.primary-action} [View the syllabus](syllabus/index.qmd){.next-action}
+:::
+
+::: {.intro-map}
+```{=html}
+<div class="plate">
+  <div class="extent">
+    <img src="assets/region.png" width="1250" height="1470" alt="Across the northwest Baltimore City line, a band of tracts has a high estimated share of residents in the Census category Black or African American alone.">
+    <img src="assets/focus.png" width="1250" height="1470" class="shaded" alt="">
+  </div>
+  <div class="key">
+    <div class="key-title">Black or African American alone</div>
+    <div class="key-unit">Share of tract population</div>
+    <ul>
+      <li><i></i>0 to &lt;20%</li><li><i></i>20 to &lt;40%</li><li><i></i>40 to &lt;60%</li>
+      <li><i></i>60 to &lt;80%</li><li><i></i>80 to 100%</li><li><i></i>No residents</li>
+      <li><img alt="" src="assets/city.png" width="28" height="34">Baltimore City</li>
+    </ul>
+    <label for="shade"><input id="shade" type="checkbox"> Shade outside the city</label>
+  </div>
+</div>
+<div class="mapnote" aria-live="polite"><strong>Baltimore City and County.</strong> <span id="observe">Follow the dark band across the northwest city line.</span> <a href="comparison/index.html">Compare the layouts</a></div>
+<script>
+document.getElementById('shade').addEventListener('change', ev => {
+  document.getElementById('observe').textContent=ev.target.checked ?
+    'The gray changes the county colors. Read the key inside the city only.' :
+    'Follow the dark band across the northwest city line.';
+});
+</script>
+```
+:::
+:::::
+
+::::: {.below-fold}
+## One question, two maps
+
+:::: {.pathway}
+::: {.route}
+### Start with a neighborhood
+
+Make a reference map for someone crossing a neighborhood boundary. Use the neighborhood’s own outline in the legend.
+
+[Get the QGIS files](resources/index.qmd)
+:::
+::: {.route}
+### Test a comparison
+
+Where would a tenant group start organizing? Compare the number of rented homes with their share of occupied homes. See which places stand out each time.
+
+[Explore the six labs](labs/index.qmd)
+:::
+::: {.route}
+### Design for print and web
+
+Choose a reader and a question. Build your basemap in Lab 5 and your web map in Lab 6. Revise the pair after a classmate tries it.
+
+[Project milestones and rubric](project/index.qmd)
+:::
+::::
+:::::
+
+::: {.below-fold .questions}
+## Four questions for every map {#four-questions-for-every-map}
+
+{{< include _questions.md >}}
+:::
+
+::: {.source-credit}
+GES 383 · Statistical and Thematic Cartography · Dillon Mahmoudi. Map: U.S. Census Bureau, [2020–2024 ACS, B02001 and 2024 tract boundaries](data/index.qmd#baltimoregpkg). The map shows survey estimates, not exact counts.
+:::

@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "**/*.qmd"
+  resources:
+    - "assets/*"
+    - "downloads/*"
+    - "guides/img/*"
+website:
+  title: "GES 383"
+  search: true
+  navbar:
+    background: white
+    left:
+      - {text: Home, href: index.qmd}
+      - {text: Syllabus, href: syllabus/index.qmd}
+      - {text: Schedule, href: schedule/index.qmd}
+      - {text: Labs, href: labs/index.qmd}
+      - {text: Final project, href: project/index.qmd}
+      - {text: "Data & guides", href: resources/index.qmd}
+  page-footer:
+    left: "Geography & Environmental Systems · UMBC"
+    right:
+      - {text: Due dates, href: "schedule/index.qmd#due-dates"}
+      - {text: Lab rubric, href: "labs/index.qmd#lab-rubric"}
+      - {text: Final rubric, href: "project/index.qmd#final-rubric"}
+format:
+  html:
+    lang: en
+    theme: cosmo
+    css: [base.css, styles.css]
+    toc: true
+    toc-depth: 2
+    link-external-newwindow: true
+    smooth-scroll: false
+    code-copy: true
+    anchor-sections: false
+editor: source

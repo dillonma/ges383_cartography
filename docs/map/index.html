@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Baltimore, with and without its county</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.css">
+  <style>
+    html, body { height: 100%; margin: 0; font: 15px/1.4 system-ui, sans-serif; color: #152e34; }
+    #map { position: absolute; inset: 0; background: #fff; }
+    #panel { position: absolute; top: 12px; left: 12px; width: 270px; padding: 14px 16px;
+             background: #fff; border: 1px solid #bbb; box-sizing: border-box; }
+    .return {font-size:14px; font-weight:600; display:inline-block; margin-bottom:8px; color:#00665e;}
+    label {display:flex;gap:.5rem;align-items:center;color:#00665e;font-weight:600;cursor:pointer}
+    input {accent-color:#00665e; width:18px;height:18px; margin:0}
+    #note {margin:.5rem 0 0; font-size:14px}
+    h1 { font-size: 18px; margin: 0 0 8px; line-height: 1.25; }
+    h2 { font-size: 14px; margin: 0 0 6px; font-weight: 600; }
+    ul { list-style: none; margin: 0 0 12px; padding: 0; }
+    li { display: flex; align-items: center; gap: 9px; margin: 3px 0; }
+    .swatch { width: 28px; height: 16px; border: 1px solid #444; box-sizing: border-box; }
+    #city-shape { width: 28px; height: 30px; }
+    small { display: block; margin-top: 10px; color: #444; font-size: 12px; }
+    /* On phones, the panel sits above the map instead of on top of it. */
+    @media (max-width: 710px), (max-height: 535px) {
+      body { display: flex; flex-direction: column; }
+      #panel { position: static; order: -1; width: auto; border-width: 0 0 1px; padding: 10px 14px; }
+      #legend { display: grid; grid-template-columns: 1fr 1fr; }
+      #map { position: relative; inset: auto; flex: 1; min-height: 300px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <section id="panel"><a href="../resources/index.html" class="return">GES 383 · Data and guides</a>
+    <h1>Baltimore, with and without its county</h1>
+    <h2>Percent Black or African American alone</h2>
+    <ul id="legend"></ul>
+    <label><input type="checkbox" id="mask-toggle" disabled> Shade outside the city</label>
+    <p id="note" role="status">Follow the dark band across the northwest city line.</p>
+    <small>Census tracts, 2020–2024 American Community Survey, B02001. Select a tract to see its estimate and 90% margin of error.</small>
+  </section>
+
+  <script type="module">
+    import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.mjs';
+
+    // 1. CLASSES. Change the breaks, colors, and labels here. The map and legend both use this list.
+    const classes = [
+      { from: 0,  color: '#f7fbff', label: '0 to < 20' },
+      { from: 20, color: '#c6dbef', label: '20 to < 40' },
+      { from: 40, color: '#73b2d8', label: '40 to < 60' },
+      { from: 60, color: '#2979b9', label: '60 to < 80' },
+      { from: 80, color: '#1f3068', label: '80 to 100' }
+    ];
+    const noData = '#e6e6e6';
+
+    // 2. DATA. GeoJSON is always longitude and latitude.
+    const [tracts, city] = await Promise.all(
+      ['tracts.geojson', 'city_legal.geojson'].map(file => fetch(file).then(r => r.json()))
+    );
+    const cityRing = city.features[0].geometry.coordinates[0][0];
+
+    // 3. THE MASK. MapLibre has no inverted polygon renderer, so we draw the whole world
+    //    as one polygon and cut the city out of it as a hole.
+    const world = [[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]];
+    const mask = { type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [world, cityRing] } };
+
+    // 4. THE MAP. This style has no basemap, so nothing loads from anyone else's tile server.
+    const wide = window.innerWidth > 710 && window.innerHeight > 535;
+    const map = new maplibregl.Map({
+      container: 'map',
+      bounds: [[-76.9, 39.15], [-76.3, 39.73]],
+      fitBoundsOptions: { padding: wide ? { top: 20, right: 60, bottom: 40, left: 300 } : 15 },
+      style: { version: 8, sources: {}, layers: [
+        { id: 'paper', type: 'background', paint: { 'background-color': '#ffffff' } }
+      ] }
+    });
+    map.addControl(new maplibregl.NavigationControl());
+
+    const steps = classes.slice(1).flatMap(c => [c.from, c.color]);
+    map.on('load', () => {
+      map.addSource('tracts', { type: 'geojson', data: tracts, attribution: 'U.S. Census Bureau' });
+      map.addSource('mask', { type: 'geojson', data: mask });
+      map.addSource('city', { type: 'geojson', data: city });
+      map.addLayer({ id: 'tracts', type: 'fill', source: 'tracts', paint: {
+        'fill-color': ['case', ['==', ['get', 'pct_black'], null], noData,
+                       ['step', ['get', 'pct_black'], classes[0].color, ...steps]],
+        'fill-outline-color': '#555555' } });
+      map.addLayer({ id: 'mask', type: 'fill', source: 'mask', layout: { visibility: 'none' },
+        paint: { 'fill-color': '#464646', 'fill-opacity': 0.47 } });
+      map.addLayer({ id: 'city', type: 'line', source: 'city', paint: { 'line-color': '#000', 'line-width': 2 } });
+      document.getElementById('mask-toggle').disabled = false;
+    });
+
+    document.getElementById('mask-toggle').addEventListener('change', e => {
+      map.setLayoutProperty('mask', 'visibility', e.target.checked ? 'visible' : 'none');
+      document.getElementById('note').textContent = e.target.checked
+        ? 'Gray changes county colors, not estimates. Read the key inside the city only.'
+        : 'Follow the dark band across the northwest city line.';
+    });
+
+    map.on('click', 'tracts', e => {
+      const p = e.features[0].properties;
+      const text = p.pct_black == null
+        ? `${p.place}, tract ${p.geoid}: no residents`
+        : `${p.place}, tract ${p.geoid}: ${p.pct_black}% (plus or minus ${p.pct_black_moe} points)`;
+      new maplibregl.Popup().setLngLat(e.lngLat).setText(text).addTo(map);
+    });
+
+    // 5. THE LEGEND. The last symbol is drawn from the same city boundary as the map.
+    //    Multiplying longitude by the cosine of latitude keeps the city from looking stretched.
+    const squeeze = Math.cos(39.3 * Math.PI / 180);
+    const pts = cityRing.map(([lon, lat]) => [lon * squeeze, -lat]);
+    const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+    const [x0, y0] = [Math.min(...xs), Math.min(...ys)];
+    const [w, h] = [Math.max(...xs) - x0, Math.max(...ys) - y0];
+    const pad = h * 0.06;
+    const shape = pts.map(([x, y]) => `${(x - x0).toFixed(5)},${(y - y0).toFixed(5)}`).join(' ');
+    document.getElementById('legend').innerHTML =
+      classes.map(c => `<li><span class="swatch" style="background:${c.color}"></span>${c.label}</li>`).join('') +
+      `<li><span class="swatch" style="background:${noData}"></span>No residents</li>` +
+      `<li><svg id="city-shape" viewBox="${-pad} ${-pad} ${w + 2 * pad} ${h + 2 * pad}" aria-hidden="true">
+         <polygon points="${shape}" fill="none" stroke="#000" stroke-width="${h * 0.07}" stroke-linejoin="round"/></svg>Baltimore City</li>`;
+  </script>
+</body>
+</html>

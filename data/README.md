@@ -2,7 +2,7 @@
 
 [Labs](../labs/README.md) · [Syllabus](../SYLLABUS.md) · [Baltimore demo](#legend_and_mask_demoqgz)
 
-Download the repository ZIP and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems.
+Download the [studio kit](../downloads/ges383-studio.zip) and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems.
 
 ## `maryland.gpkg`
 
@@ -42,7 +42,7 @@ For Lab 1, Lab 2's second page and the two guides. All layers in this file use M
 | `city_legal` | Baltimore City's legal boundary, harbor included | [Census TIGERweb](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1) |
 | `city_shoreline` | Baltimore City, stopping at the shoreline | [2024 cartographic boundaries](https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip) |
 | `county_shoreline` | Baltimore County, stopping at the shoreline | Same as above |
-| `neighborhoods` | 279 Neighborhood Statistical Areas, names only | [City of Baltimore](https://data.baltimorecity.gov/datasets/baltimore::neighborhood-statistical-area-nsa-boundaries/explore) |
+| `neighborhoods` | 279 Neighborhood Statistical Areas, boundaries and names only. These are planning units, not a survey of residents’ identities. | City of Baltimore Department of Planning, [CityView service used here](https://baltegis.baltimorecity.gov/server/rest/services/CityView/Neighborhoods/FeatureServer/0) and [Open Baltimore catalog](https://data.baltimorecity.gov/datasets/baltimore::neighborhood-statistical-area-nsa-boundaries/explore) |
 
 ### Fields in `tracts`
 
@@ -62,7 +62,7 @@ A QGIS 4.4 project with two print layouts: the city's shape in the legend, and t
 
 ## Terms
 
-Census Bureau data are in the public domain. The city's page for the neighborhood boundaries did not state a license when these files were made, so confirm the terms before you republish that layer.
+Census Bureau data are in the public domain. Baltimore’s [Open Data Portal ordinance, § 9-8(b)](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8) permits copying, publication, redistribution, modification and reuse of datasets published through Open Baltimore. Credit the City Department of Planning for the neighborhood layer and cite the service you used. Other services, imagery and tiles may have different terms.
 
 ## Rebuild
 

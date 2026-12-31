@@ -4,6 +4,8 @@ This [Lab 6](../labs/lab06_tiles_for_the_web.md) starting point is a MapLibre pa
 
 ## Try it
 
+[Open the Baltimore example](index.html) or [download the starter ZIP](../downloads/ges383-web.zip). Unzip the starter before editing it.
+
 A browser will not load the data if you double-click `index.html`. Start a small web server instead.
 
 1. Open a terminal in this folder.

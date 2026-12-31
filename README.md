@@ -45,7 +45,17 @@ Use [QGIS 4.4](https://qgis.org/download/). Sondheim 007 and 001 have 4.4.0. See
 
 ## Download the course files
 
-Choose Code > Download ZIP on this page, then unzip the folder before you open anything in QGIS. If you know Git, clone the repository instead.
+Download the [studio kit](downloads/ges383-studio.zip) or just the [web starter](downloads/ges383-web.zip). Unzip the folder before you open anything in QGIS. If you know Git, clone the repository instead.
+
+## Course website
+
+The student site follows [GES 486](https://dillonma.github.io/ges486_advgis/). Its GitHub Pages source is designed for `main`, folder `/docs`. Preparing the site does not publish it. The [release checklist](FLOWS.md) covers previews and publication.
+
+Edit the Markdown files linked here, not their HTML copies. The homepage and downloads page use `index.qmd` and `resources/index.qmd`. Update `_variables.yml` and the schedule, syllabus, lab dates and project calendar together when the term changes. Check the final gallery time on Blackboard.
+
+Run `python tools/build.py` with Python 3.10+ and [Quarto](https://quarto.org/docs/get-started/) on PATH (tested with 1.9.38). It stages a student-only file list, builds the two ZIPs, renders and checks local links and fragments, and refreshes `docs/`. Serve the result with `python -m http.server 8000 --directory docs --bind 127.0.0.1`. Commit source, downloads and rendered files together. Rebuilding the homepage geography alone uses `data_prep/build_home.py` with the Python distributed with QGIS. See the [field guide](data/README.md) for the other data scripts.
+
+Keep teaching notes, answer keys, grades and submissions out of this repository, including branches, archives and history. The course site and student portfolios are separate decisions. No student has to use public hosting.
 
 ## License
 

@@ -7,10 +7,14 @@
   <title>Baltimore, with and without its county</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.css">
   <style>
-    html, body { height: 100%; margin: 0; font: 15px/1.4 system-ui, sans-serif; color: #111; }
+    html, body { height: 100%; margin: 0; font: 15px/1.4 system-ui, sans-serif; color: #152e34; }
     #map { position: absolute; inset: 0; background: #fff; }
-    #panel { position: absolute; top: 12px; left: 12px; width: 250px; padding: 14px 16px;
+    #panel { position: absolute; top: 12px; left: 12px; width: 270px; padding: 14px 16px;
              background: #fff; border: 1px solid #bbb; box-sizing: border-box; }
+    .return {font-size:14px; font-weight:600; display:inline-block; margin-bottom:8px; color:#00665e;}
+    label {display:flex;gap:.5rem;align-items:center;color:#00665e;font-weight:600;cursor:pointer}
+    input {accent-color:#00665e; width:18px;height:18px; margin:0}
+    #note {margin:.5rem 0 0; font-size:14px}
     h1 { font-size: 18px; margin: 0 0 8px; line-height: 1.25; }
     h2 { font-size: 14px; margin: 0 0 6px; font-weight: 600; }
     ul { list-style: none; margin: 0 0 12px; padding: 0; }
@@ -19,7 +23,7 @@
     #city-shape { width: 28px; height: 30px; }
     small { display: block; margin-top: 10px; color: #444; font-size: 12px; }
     /* On phones, the panel sits above the map instead of on top of it. */
-    @media (max-width: 640px) {
+    @media (max-width: 710px), (max-height: 535px) {
       body { display: flex; flex-direction: column; }
       #panel { position: static; order: -1; width: auto; border-width: 0 0 1px; padding: 10px 14px; }
       #legend { display: grid; grid-template-columns: 1fr 1fr; }
@@ -33,8 +37,9 @@
     <h1>Baltimore, with and without its county</h1>
     <h2>Percent Black or African American alone</h2>
     <ul id="legend"></ul>
-    <label><input type="checkbox" id="mask-toggle"> Shade everything outside the city</label>
-    <small>Census tracts, 2020-2024 American Community Survey, table B02001. Click a tract for its margin of error.</small>
+    <label><input type="checkbox" id="mask-toggle" disabled> Shade outside the city</label>
+    <p id="note" role="status">Follow the dark band across the northwest city line.</p>
+    <small>Census tracts, 2020–2024 American Community Survey, B02001. Select a tract to see its estimate and 90% margin of error.</small>
   </section>
 
   <script type="module">
@@ -62,11 +67,11 @@
     const mask = { type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [world, cityRing] } };
 
     // 4. THE MAP. This style has no basemap, so nothing loads from anyone else's tile server.
-    const wide = window.innerWidth > 640;  // leave room for the panel
+    const wide = window.innerWidth > 710 && window.innerHeight > 535;
     const map = new maplibregl.Map({
       container: 'map',
       bounds: [[-76.9, 39.15], [-76.3, 39.73]],
-      fitBoundsOptions: { padding: wide ? { top: 20, right: 60, bottom: 40, left: 280 } : 12 },
+      fitBoundsOptions: { padding: wide ? { top: 20, right: 60, bottom: 40, left: 300 } : 15 },
       style: { version: 8, sources: {}, layers: [
         { id: 'paper', type: 'background', paint: { 'background-color': '#ffffff' } }
       ] }
@@ -85,10 +90,14 @@
       map.addLayer({ id: 'mask', type: 'fill', source: 'mask', layout: { visibility: 'none' },
         paint: { 'fill-color': '#464646', 'fill-opacity': 0.47 } });
       map.addLayer({ id: 'city', type: 'line', source: 'city', paint: { 'line-color': '#000', 'line-width': 2 } });
+      document.getElementById('mask-toggle').disabled = false;
     });
 
     document.getElementById('mask-toggle').addEventListener('change', e => {
       map.setLayoutProperty('mask', 'visibility', e.target.checked ? 'visible' : 'none');
+      document.getElementById('note').textContent = e.target.checked
+        ? 'Gray changes county colors, not estimates. Read the key inside the city only.'
+        : 'Follow the dark band across the northwest city line.';
     });
 
     map.on('click', 'tracts', e => {

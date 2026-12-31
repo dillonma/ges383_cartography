@@ -1,0 +1,28 @@
+---
+title: "Data and guides"
+---
+
+[Download the studio kit](../downloads/ges383-studio.zip){.primary-action} [Web starter only](../downloads/ges383-web.zip){.next-action}
+
+Unzip the kit. In QGIS 4.4.0, open `data/legend_and_mask_demo.qgz` without moving it away from `baltimore.gpkg`. Choose **Project > Layouts**. Look at the outline first and the shaded version second. Follow one group of tracts across the northwest city line.
+
+## Baltimore in QGIS
+
+- [Compare the layouts](../comparison/index.qmd). What work does the city line do in a regional map?
+- [Put the city in the legend](../guides/legend/index.qmd). Use the boundary layer for its own symbol. Keep rectangles for the data classes.
+- [Highlight a place with an inverted polygon fill](../guides/mask/index.qmd). Mask the surroundings without deleting or clipping any tracts.
+- [Read the field guide](../data/index.qmd). Check dates, sources, units, projections and permissions before changing data.
+
+## Maryland tracts and ACS estimates
+
+For [Lab 2](../labs/lab02/index.qmd), add both layers from [maryland.gpkg](../downloads/maryland.gpkg). Read the [join instructions](../data/index.qmd#join-once-and-keep-the-result) before calculating a percentage. Keep the joined layer for Labs 3 and 4.
+
+## From print to web
+
+[Try the Baltimore web map](../map/index.html). Toggle the mask, inspect a tract and compare the result with the QGIS layout. Read the [starter instructions](../web/index.qmd) before adding your own tiles. The example runs in a browser. The ZIP is the editable copy.
+
+In [Lab 5](../labs/lab05/index.qmd), save separate Base and Print themes. In [Lab 6](../labs/lab06/index.qmd), export just the Base theme as tiles. Keep the subject separate so a reader can change the comparison. Bring that same page to [project review](../project/index.qmd#draft-and-peer-review).
+
+## Credits and use
+
+Course materials © Dillon Mahmoudi, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Code is also available under the MIT license. Read the [complete terms](../downloads/license.txt) and the [data credits](../data/index.qmd#terms). Assigned chapters stay on Blackboard.

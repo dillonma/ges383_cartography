@@ -1,0 +1,79 @@
+:root{--rule:1px solid var(--line);--action:var(--green);--radius-sm:4px}
+.opening{grid-template-columns:43fr 57fr;gap:4%;padding-block:2.4rem 2rem}
+.intro-copy p:has(.meeting){margin:.4rem 0;line-height:1.4}
+.meeting,.key-unit,.mapnote{font-size:var(--small-size);color:var(--muted)}
+.intro-copy p:last-child{margin-top:1.25rem}
+.intro-map{max-width:37rem;justify-self:end;width:100%}
+.plate{position:relative;display:flex;align-items:start;justify-content:space-between}
+.extent{position:relative;width:60%}
+.extent img{display:block;height:auto}
+.shaded{position:absolute;inset:0;opacity:0}
+.plate:has(#shade:checked) .shaded{opacity:1}
+.key{font-size:var(--small-size);line-height:1.35;width:37%;padding-top:2%;margin-left:-1%}
+.key-title{font-weight:700;font-size:1.09rem;text-wrap:balance}
+.key-unit{margin:.22rem 0 .65rem}
+.key ul{padding:0;list-style:none;margin:0 0 .55rem}
+.key li,.key label{display:flex;align-items:center;gap:.6rem;min-height:1.45rem}
+.key li img{display:block;width:1.6rem;margin:.15rem 0}
+.key li i{display:inline-block;width:1.6rem;height:.95rem;background:#e4f2ea;border:1px solid #23495850}
+.key li:nth-child(2) i{background:#aadcca}
+.key li:nth-child(3) i{background:#57b6ab}
+.key li:nth-child(4) i{background:#137f80}
+.key li:nth-child(5) i{background:#083e53}
+.key li:nth-child(6) i{background:#d4d5d9}
+.key label{cursor:pointer;border-top:var(--rule);min-height:44px;padding:.55rem 0;font-weight:600;color:var(--action)}
+.key label input{height:1.15rem;width:1.15rem;accent-color:var(--action);cursor:pointer;flex:none;margin:0 .22rem}
+.key label:hover{text-decoration:underline;text-underline-offset:.18em}
+.mapnote{margin-top:.75rem;line-height:1.42;min-height:3em;text-wrap:pretty}
+.mapnote strong{color:var(--action)}
+.questions ol{padding-left:1.25rem}
+.questions li::marker{font-weight:700;color:var(--action)}
+.source-credit{padding-bottom:2rem}
+.navbar-nav a:hover,.next-action:hover{color:var(--action)!important;text-decoration:underline}
+.navbar-brand{font-size:1.24rem}
+a:active,button:active,label:active{opacity:.72}
+:is(button,input):focus-visible{outline:3px solid #ae4317;outline-offset:3px}
+main :is(p,li,td) > code{white-space:normal;overflow-wrap:anywhere}
+main img{max-width:100%;height:auto}
+main figure img{border:var(--rule)}
+.table td{vertical-align:top}
+.table :is(td,th){width:auto!important}
+.table colgroup{display:none}
+.table thead tr{border-bottom:var(--rule)}
+.table tr:nth-child(2n) td{background:#f5f9f8}
+.table td:first-child,.table th:first-child{padding-left:.5rem}
+.table a{font-weight:600}
+#title-block-header h1{line-height:1.13}
+@media(max-width:1040px){
+ .key{width:41%;font-size:.85rem}
+ .key-title{font-size:.96rem}
+ .key-unit{font-size:.85rem}
+ .extent{width:55%}
+ .key li{margin:0}
+ .opening{padding-inline:0}
+}
+@media(max-width:800px){
+ .opening,.pathway{grid-template-columns:1fr;gap:1.1rem}
+ .opening{padding-block:.4rem 1.1rem}
+ .intro-map{justify-self:center}
+ .key{width:40%}
+ .key li{line-height:1.28;min-height:1.32rem}
+ .plate{align-items:center}
+ .intro-copy p{max-width:100%}
+ .mapnote{min-height:0}
+ .intro-copy p:last-child{margin:.65rem 0 .15rem}
+}
+@media(max-width:600px){
+ .table:has(th:nth-child(3)),.table:has(th:nth-child(3)) :is(tbody,tr,td){display:block;width:100%}
+ .table:has(th:nth-child(3)) thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .table:has(th:nth-child(3)) tbody tr{padding:.5rem 0;border-bottom:var(--rule)}
+ .table:has(th:nth-child(3)) tbody td{border:0;text-align:left!important;padding:.27rem .5rem}
+ .table:has(th:nth-child(3)) td:not(:first-child)::before{content:attr(data-heading) ": ";font-weight:600;color:var(--green)}
+ .key-title,.key-unit{font-size:.82rem}
+ .key li i,.key li img{width:1.24rem}
+ .key label input{margin:0 .05rem}
+ .key label,.key li{gap:.35rem}
+ .mapnote{font-size:.9rem}
+ .intro-copy h1{font-size:clamp(2.65rem,12.8vw,3.35rem)}
+}
+@media print{.key label,.primary-action,.next-action{display:none}.intro-map{break-inside:avoid}}
