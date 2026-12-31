@@ -163,6 +163,14 @@ def build(stage):
     clean=r'links[i].href = links[i].href.replace(/\/index\.html/, "/");'
     if clean in nav.read_text():
         nav.write_text(nav.read_text().replace(clean,'// Keep the explicit index.html path.'))
+    # Reader preferences, tab sets and announcement state are page-local.
+    # Do not retain a student's preferences on a shared workstation.
+    for js in [nav,out/'site_libs/quarto-html/quarto.js',out/'site_libs/quarto-html/tabsets/tabsets.js']:
+        code=js.read_text()
+        if 'localStorage' in code:
+            adapter=('const coursePrefs = {values:new Map(),getItem(k){return this.values.get(k) ?? null;},'
+                     'setItem(k,v){this.values.set(k,String(v));}};\n')
+            js.write_text(adapter+re.sub(r'(?:window\.)?localStorage\b','coursePrefs',code))
     demo=out/'map/index.html'
     demo.write_text(demo.read_text().replace('<section id="panel">',
         '<section id="panel"><a href="../resources/index.html" class="return">GES 383 · Data and guides</a>'))

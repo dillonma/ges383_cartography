@@ -1,3 +1,4 @@
+const coursePrefs = {values:new Map(),getItem(k){return this.values.get(k) ?? null;},setItem(k,v){this.values.set(k,String(v));}};
 import * as tabsets from "./tabsets/tabsets.js";
 
 const sectionChanged = new CustomEvent("quarto-sectionChanged", {
@@ -728,7 +729,7 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
 
   const setReaderModeValue = (val) => {
     if (window.location.protocol !== "file:") {
-      window.localStorage.setItem("quarto-reader-mode", val);
+      coursePrefs.setItem("quarto-reader-mode", val);
     } else {
       localReaderMode = val;
     }
@@ -736,7 +737,7 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
 
   const isReaderMode = () => {
     if (window.location.protocol !== "file:") {
-      return window.localStorage.getItem("quarto-reader-mode") === "true";
+      return coursePrefs.getItem("quarto-reader-mode") === "true";
     } else {
       return localReaderMode;
     }

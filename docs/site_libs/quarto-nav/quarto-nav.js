@@ -1,3 +1,4 @@
+const coursePrefs = {values:new Map(),getItem(k){return this.values.get(k) ?? null;},setItem(k,v){this.values.set(k,String(v));}};
 const headroomChanged = new CustomEvent("quarto-hrChanged", {
   detail: {},
   bubbles: true,
@@ -11,7 +12,7 @@ const announceDismiss = () => {
     annEl.remove();
 
     const annId = annEl.getAttribute("data-announcement-id");
-    window.localStorage.setItem(`quarto-announce-${annId}`, "true");
+    coursePrefs.setItem(`quarto-announce-${annId}`, "true");
   }
 };
 
@@ -20,7 +21,7 @@ const announceRegister = () => {
   if (annEl) {
     const annId = annEl.getAttribute("data-announcement-id");
     const isDismissed =
-      window.localStorage.getItem(`quarto-announce-${annId}`) || false;
+      coursePrefs.getItem(`quarto-announce-${annId}`) || false;
     if (isDismissed) {
       announceDismiss();
       return;

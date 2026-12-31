@@ -1,11 +1,12 @@
+const coursePrefs = {values:new Map(),getItem(k){return this.values.get(k) ?? null;},setItem(k,v){this.values.set(k,String(v));}};
 // grouped tabsets
 
 export function init() {
   window.addEventListener("pageshow", (_event) => {
     function getTabSettings() {
-      const data = localStorage.getItem("quarto-persistent-tabsets-data");
+      const data = coursePrefs.getItem("quarto-persistent-tabsets-data");
       if (!data) {
-        localStorage.setItem("quarto-persistent-tabsets-data", "{}");
+        coursePrefs.setItem("quarto-persistent-tabsets-data", "{}");
         return {};
       }
       if (data) {
@@ -14,7 +15,7 @@ export function init() {
     }
 
     function setTabSettings(data) {
-      localStorage.setItem(
+      coursePrefs.setItem(
         "quarto-persistent-tabsets-data",
         JSON.stringify(data)
       );
