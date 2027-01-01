@@ -54,12 +54,13 @@ Work is due on Blackboard at the start of class unless noted. Bring drafts to cr
 - Mapping Activity 1: Add a map to the inspiration board. Name a reader and what you think they notice first.
 - Create a GitHub account, start a portfolio folder and [see what you'll make](final_project_spec.md). No public posting or topic decision today.
 
-**Wed Jan 27.** Getting data into QGIS with XYZ tiles and QuickOSM. Saving layers and their styles in a GeoPackage.
+**Wed Jan 27.** [Mapping Activity 2: First-map challenge](guides/first_map.md) · 1 point in class.
 - Read: Slocum, Ch 1, “Introduction.”
 - Read: Harley, “Deconstructing the Map,” pp. 12–15.
 - Optional: Crampton and Krygier, ["An Introduction to Critical Cartography"](https://acme-journal.org/index.php/acme/article/download/723/585/2396)
-- Mapping Activity 2: Download OpenStreetMap data, save it in a GeoPackage and reopen one layer. What did your query leave out?
-- If offline, [use Census streets](labs/lab01_layout_hierarchy_type.md#fallback), filter on a road class and save the selection to a new GeoPackage. Identify a difference between filtering existing features and acquiring new ones.
+- Map a Baltimore neighborhood for a reader you choose. Use exactly three OpenStreetMap feature types. Choose your extent, colors and visual hierarchy.
+- Use QuickOSM or the [offline Mount Vernon extract](downloads/ges383-first-map.zip). Save your layers and a style in a GeoPackage, reopen one layer and export a PNG without the basemap.
+- Swap maps with a classmate. What did they notice first? Explain one design decision and name something important your map cannot show.
 
 ### Week 2: Map elements, layout, and visual hierarchy
 

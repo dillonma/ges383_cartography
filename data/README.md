@@ -4,6 +4,12 @@
 
 Download the [studio kit](../downloads/ges383-studio.zip) and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems.
 
+## Activity 2: Mount Vernon
+
+The [first-map kit](../downloads/ges383-first-map.zip) includes the [challenge](../guides/first_map.md) and six unstyled GeoJSON files in EPSG:4326. Pick any three. The [OpenStreetMap extract](https://api.openstreetmap.org/api/0.6/map?bbox=-76.620,39.292,-76.610,39.302) covers a rectangle around Mount Vernon, not an official boundary. We selected tags and fields and clipped the features. The extract omits relations, so some complex features are missing. See `START.txt` and the [build script](../data_prep/build_first_map.py) for the exact choices.
+
+Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The six data files retain the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/), separate from the course text license.
+
 ## `maryland.gpkg`
 
 [Download the Maryland GeoPackage](maryland.gpkg) for [Lab 2](../labs/lab02_choropleths_in_series.md), [Lab 3](../labs/lab03_counting_people_and_things.md) and [Lab 4](../labs/lab04_multivariate_and_cartograms.md). It contains polygons and a table, not a finished map. No Census account or API key is needed. Add both layers from the QGIS Browser.

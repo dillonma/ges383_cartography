@@ -13,7 +13,7 @@ For book selections and subscription articles, check [Blackboard](https://my3.my
 
 ## Week 1
 
-**January 25 and 27 · Who makes a map?** No advance reading for Monday. Start with the [Baltimore layouts](course_outline.md). On Wednesday, ask what your first data query made impossible to see.
+**January 25 and 27 · Who makes a map?** No advance reading for Monday. Start with the [Baltimore layouts](course_outline.md). On Wednesday, use Harley to read your [first map](guides/first_map.md). What did you leave out when you chose three feature types? What would you need to check before saying that OpenStreetMap left it out?
 
 - **Read by Wednesday:** Slocum, Ch 1, “Introduction.” J. B. Harley (1989), [“Deconstructing the Map”](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf), Cartographica 26(2), 1–20. Read pp. 12–15, “Maps and the Exercise of Power” through the conclusion.
 - **Alternative:** Axis, [What Is a Map?](https://www.axismaps.com/guide/what-is-a-map), and the opening of Jeremy W. Crampton and John Krygier (2006), [“An Introduction to Critical Cartography”](https://acme-journal.org/index.php/acme/article/download/723/585/2396), ACME 4(1), 11–33. The rest is optional.

@@ -8,6 +8,8 @@ Unzip the kit. In QGIS 4.4.0, open `data/legend_and_mask_demo.qgz` without movin
 
 ## Readings and studio exercises
 
+For the [first-map challenge](../first-map/index.qmd), download the [Mount Vernon OpenStreetMap extract](../downloads/ges383-first-map.zip) before class. If QuickOSM is unavailable, choose three of the six feature types in the ZIP.
+
 Use the [weekly reading list](../readings/index.qmd) for passages and alternatives. In [Reading a map before making one](../guides/reading/index.qmd), study Du Bois’s Georgia pair and city–rural spiral, then test what changes when you switch basemaps.
 
 ## If a tool or service fails

@@ -175,7 +175,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
 
   <ul class="collapse">
-  <li><a href="#marylandgpkg" id="toc-marylandgpkg" class="nav-link active" data-scroll-target="#marylandgpkg"><code>maryland.gpkg</code></a></li>
+  <li><a href="#activity-2-mount-vernon" id="toc-activity-2-mount-vernon" class="nav-link active" data-scroll-target="#activity-2-mount-vernon">Activity 2: Mount Vernon</a></li>
+  <li><a href="#marylandgpkg" id="toc-marylandgpkg" class="nav-link" data-scroll-target="#marylandgpkg"><code>maryland.gpkg</code></a></li>
   <li><a href="#patapsco-valley" id="toc-patapsco-valley" class="nav-link" data-scroll-target="#patapsco-valley">Patapsco Valley</a></li>
   <li><a href="#baltimoregpkg" id="toc-baltimoregpkg" class="nav-link" data-scroll-target="#baltimoregpkg"><code>baltimore.gpkg</code></a></li>
   <li><a href="#legend_and_mask_demoqgz" id="toc-legend_and_mask_demoqgz" class="nav-link" data-scroll-target="#legend_and_mask_demoqgz"><code>legend_and_mask_demo.qgz</code></a></li>
@@ -209,6 +210,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <p><a href="../labs/index.html">Labs</a> · <a href="../syllabus/index.html">Syllabus</a> · <a href="#legend_and_mask_demoqgz">Baltimore demo</a></p>
 <p>Download the <a href="../downloads/ges383-studio.zip">studio kit</a> and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems.</p>
+<section id="activity-2-mount-vernon" class="level2">
+<h2 data-anchor-id="activity-2-mount-vernon">Activity 2: Mount Vernon</h2>
+<p>The <a href="../downloads/ges383-first-map.zip">first-map kit</a> includes the <a href="../first-map/index.html">challenge</a> and six unstyled GeoJSON files in EPSG:4326. Pick any three. The <a href="https://api.openstreetmap.org/api/0.6/map?bbox=-76.620,39.292,-76.610,39.302" target="_blank" rel="noopener noreferrer">OpenStreetMap extract</a> covers a rectangle around Mount Vernon, not an official boundary. We selected tags and fields and clipped the features. The extract omits relations, so some complex features are missing. See <code>START.txt</code> and the <a href="../downloads/build_first_map.py.txt">build script</a> for the exact choices.</p>
+<p>Data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>. The six data files retain the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">Open Database License 1.0</a>, separate from the course text license.</p>
+</section>
 <section id="marylandgpkg" class="level2">
 <h2 data-anchor-id="marylandgpkg"><code>maryland.gpkg</code></h2>
 <p><a href="../downloads/maryland.gpkg">Download the Maryland GeoPackage</a> for <a href="../labs/lab02/index.html">Lab 2</a>, <a href="../labs/lab03/index.html">Lab 3</a> and <a href="../labs/lab04/index.html">Lab 4</a>. It contains polygons and a table, not a finished map. No Census account or API key is needed. Add both layers from the QGIS Browser.</p>

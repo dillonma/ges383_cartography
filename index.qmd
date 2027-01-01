@@ -14,7 +14,7 @@ What disappears when you shade everything outside Baltimore City? In QGIS, you�
 
 [{{< var meeting >}} · {{< var room >}}]{.meeting}
 
-[Start Lab 1](labs/lab01/index.qmd){.primary-action} [View the syllabus](syllabus/index.qmd){.next-action}
+[First-map challenge](first-map/index.qmd){.primary-action} [View the syllabus](syllabus/index.qmd){.next-action}
 :::
 
 ::: {.intro-map}
@@ -56,7 +56,7 @@ document.getElementById('shade').addEventListener('change', ev => {
 
 Make a reference map for someone crossing a neighborhood boundary. Use the neighborhood’s own outline in the legend.
 
-[Get the QGIS files](resources/index.qmd)
+[Start Lab 1](labs/lab01/index.qmd) · [Get the QGIS files](resources/index.qmd)
 :::
 ::: {.route}
 ### Test a comparison

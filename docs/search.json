@@ -74,7 +74,7 @@
     "href": "schedule/index.html#part-1-foundations-of-map-design",
     "title": "Schedule and readings",
     "section": "Part 1: Foundations of map design",
-    "text": "Part 1: Foundations of map design\n\nWeek 1: What is a map?\nWeek 1 readings and alternatives\nQuestion: Who gets to make a map, and for whom?\nMon Jan 25. Course introduction. Compare the two Baltimore layouts before opening QGIS.\n\nMapping Activity 1: Add a map to the inspiration board. Name a reader and what you think they notice first.\nCreate a GitHub account, start a portfolio folder and see what you’ll make. No public posting or topic decision today.\n\nWed Jan 27. Getting data into QGIS with XYZ tiles and QuickOSM. Saving layers and their styles in a GeoPackage.\n\nRead: Slocum, Ch 1, “Introduction.”\nRead: Harley, “Deconstructing the Map,” pp. 12–15.\nOptional: Crampton and Krygier, “An Introduction to Critical Cartography”\nMapping Activity 2: Download OpenStreetMap data, save it in a GeoPackage and reopen one layer. What did your query leave out?\nIf offline, use Census streets, filter on a road class and save the selection to a new GeoPackage. Identify a difference between filtering existing features and acquiring new ones.\n\n\n\nWeek 2: Map elements, layout, and visual hierarchy\nWeek 2 readings and alternatives\nQuestion: What is figure, and who becomes ground?\nMon Feb 1. Map elements, figure and ground, visual and intellectual hierarchy.\n\nRead: DBM, pp. 2–15, and Slocum, Ch 11, “Map Elements” (figures and captions).\nRead: Axis, Visual Hierarchy. Look at Du Bois’s paired Georgia maps. Where does the key send your eye?\nLook closely: Figure 1 in The Ground Rent Machine\nLab 1 assigned\n\nWed Feb 3. Studio: print layouts. The city’s shape in the legend and the inverted polygon fill.\n\nMapping Activity 3: Organize and rename layers. Swap two layers and show what disappears. Try moving your key into a quiet part of the page, as in the Georgia pair.\nFeb 5 is the schedule adjustment deadline.\n\n\n\nWeek 3: Typography and labeling\nWeek 3 readings and alternatives\nQuestion: Who gets to name a place?\nMon Feb 8. Type on maps: hierarchy, families, and placement.\n\nRead: DBM, pp. 90–95 and 109–127. Read Stephens, Gender and the GeoWeb, abstract. Whose names enter a basemap?\nMap Object 1 due: a map with type you love or hate\n\nWed Feb 10. Studio: rule-based labeling. Comparing OpenStreetMap and Overture place names in one neighborhood.\n\nMapping Activity 4: Create and apply a type specification sheet using open-licensed fonts. Check a missing label against the source table before you call it a placement conflict. If offline, compare the City and Census names in Lab 1’s fallback.\nLab 1 draft critique\n\n\n\nWeek 4: Projections\nWeek 4 readings and alternatives\nQuestion: Which Baltimore, from where?\nMon Feb 15. What every projection distorts and why it matters. Why was the city in your legend stretched?\n\nRead: Slocum, Ch 8 (distortion examples) and Ch 9 (projection selection).\nLab 1 due\n\nWed Feb 17. Choosing projections for thematic maps. Coordinate reference systems in QGIS. GeoJSON and longitude and latitude.\n\nMapping Activity 5: Pick a projection and compare the same outline in two coordinate systems. What would you trust each one to show?\nLab 2 assigned"
+    "text": "Part 1: Foundations of map design\n\nWeek 1: What is a map?\nWeek 1 readings and alternatives\nQuestion: Who gets to make a map, and for whom?\nMon Jan 25. Course introduction. Compare the two Baltimore layouts before opening QGIS.\n\nMapping Activity 1: Add a map to the inspiration board. Name a reader and what you think they notice first.\nCreate a GitHub account, start a portfolio folder and see what you’ll make. No public posting or topic decision today.\n\nWed Jan 27. Mapping Activity 2: First-map challenge · 1 point in class.\n\nRead: Slocum, Ch 1, “Introduction.”\nRead: Harley, “Deconstructing the Map,” pp. 12–15.\nOptional: Crampton and Krygier, “An Introduction to Critical Cartography”\nMap a Baltimore neighborhood for a reader you choose. Use exactly three OpenStreetMap feature types. Choose your extent, colors and visual hierarchy.\nUse QuickOSM or the offline Mount Vernon extract. Save your layers and a style in a GeoPackage, reopen one layer and export a PNG without the basemap.\nSwap maps with a classmate. What did they notice first? Explain one design decision and name something important your map cannot show.\n\n\n\nWeek 2: Map elements, layout, and visual hierarchy\nWeek 2 readings and alternatives\nQuestion: What is figure, and who becomes ground?\nMon Feb 1. Map elements, figure and ground, visual and intellectual hierarchy.\n\nRead: DBM, pp. 2–15, and Slocum, Ch 11, “Map Elements” (figures and captions).\nRead: Axis, Visual Hierarchy. Look at Du Bois’s paired Georgia maps. Where does the key send your eye?\nLook closely: Figure 1 in The Ground Rent Machine\nLab 1 assigned\n\nWed Feb 3. Studio: print layouts. The city’s shape in the legend and the inverted polygon fill.\n\nMapping Activity 3: Organize and rename layers. Swap two layers and show what disappears. Try moving your key into a quiet part of the page, as in the Georgia pair.\nFeb 5 is the schedule adjustment deadline.\n\n\n\nWeek 3: Typography and labeling\nWeek 3 readings and alternatives\nQuestion: Who gets to name a place?\nMon Feb 8. Type on maps: hierarchy, families, and placement.\n\nRead: DBM, pp. 90–95 and 109–127. Read Stephens, Gender and the GeoWeb, abstract. Whose names enter a basemap?\nMap Object 1 due: a map with type you love or hate\n\nWed Feb 10. Studio: rule-based labeling. Comparing OpenStreetMap and Overture place names in one neighborhood.\n\nMapping Activity 4: Create and apply a type specification sheet using open-licensed fonts. Check a missing label against the source table before you call it a placement conflict. If offline, compare the City and Census names in Lab 1’s fallback.\nLab 1 draft critique\n\n\n\nWeek 4: Projections\nWeek 4 readings and alternatives\nQuestion: Which Baltimore, from where?\nMon Feb 15. What every projection distorts and why it matters. Why was the city in your legend stretched?\n\nRead: Slocum, Ch 8 (distortion examples) and Ch 9 (projection selection).\nLab 1 due\n\nWed Feb 17. Choosing projections for thematic maps. Coordinate reference systems in QGIS. GeoJSON and longitude and latitude.\n\nMapping Activity 5: Pick a projection and compare the same outline in two coordinate systems. What would you trust each one to show?\nLab 2 assigned"
   },
   {
     "objectID": "schedule/index.html#part-2-statistical-and-thematic-mapping",
@@ -109,7 +109,7 @@
     "href": "readings/index.html#week-1",
     "title": "Reading list and access guide",
     "section": "Week 1",
-    "text": "Week 1\nJanuary 25 and 27 · Who makes a map? No advance reading for Monday. Start with the Baltimore layouts. On Wednesday, ask what your first data query made impossible to see.\n\nRead by Wednesday: Slocum, Ch 1, “Introduction.” J. B. Harley (1989), “Deconstructing the Map”, Cartographica 26(2), 1–20. Read pp. 12–15, “Maps and the Exercise of Power” through the conclusion.\nAlternative: Axis, What Is a Map?, and the opening of Jeremy W. Crampton and John Krygier (2006), “An Introduction to Critical Cartography”, ACME 4(1), 11–33. The rest is optional."
+    "text": "Week 1\nJanuary 25 and 27 · Who makes a map? No advance reading for Monday. Start with the Baltimore layouts. On Wednesday, use Harley to read your first map. What did you leave out when you chose three feature types? What would you need to check before saying that OpenStreetMap left it out?\n\nRead by Wednesday: Slocum, Ch 1, “Introduction.” J. B. Harley (1989), “Deconstructing the Map”, Cartographica 26(2), 1–20. Read pp. 12–15, “Maps and the Exercise of Power” through the conclusion.\nAlternative: Axis, What Is a Map?, and the opening of Jeremy W. Crampton and John Krygier (2006), “An Introduction to Critical Cartography”, ACME 4(1), 11–33. The rest is optional."
   },
   {
     "objectID": "readings/index.html#week-2",
@@ -389,14 +389,14 @@
     "href": "index.html",
     "title": "Cartography",
     "section": "",
-    "text": "Spring 2027 · UMBC\n\n\nWhat disappears when you shade everything outside Baltimore City? In QGIS, you’ll make maps for different readers and test how color, type and boundaries change what they see.\nMon & Wed, 2:30 to 5:00 p.m. · Sondheim 007\nStart Lab 1 View the syllabus\n\n\n\n\n  \n    \n    \n  \n  \n    Black or African American alone\n    Share of tract population\n    \n      0 to &lt;20%20 to &lt;40%40 to &lt;60%\n      60 to &lt;80%80 to 100%No residents\n      Baltimore City\n    \n     Shade outside the city\n  \n\nBaltimore City and County. Follow the dark band across the northwest city line. Compare the layouts"
+    "text": "Spring 2027 · UMBC\n\n\nWhat disappears when you shade everything outside Baltimore City? In QGIS, you’ll make maps for different readers and test how color, type and boundaries change what they see.\nMon & Wed, 2:30 to 5:00 p.m. · Sondheim 007\nFirst-map challenge View the syllabus\n\n\n\n\n  \n    \n    \n  \n  \n    Black or African American alone\n    Share of tract population\n    \n      0 to &lt;20%20 to &lt;40%40 to &lt;60%\n      60 to &lt;80%80 to 100%No residents\n      Baltimore City\n    \n     Shade outside the city\n  \n\nBaltimore City and County. Follow the dark band across the northwest city line. Compare the layouts"
   },
   {
     "objectID": "index.html#one-question-two-maps",
     "href": "index.html#one-question-two-maps",
     "title": "Cartography",
     "section": "One question, two maps",
-    "text": "One question, two maps\n\n\nStart with a neighborhood\nMake a reference map for someone crossing a neighborhood boundary. Use the neighborhood’s own outline in the legend.\nGet the QGIS files\n\n\nTest a comparison\nWhere would a tenant group start organizing? Compare the number of rented homes with their share of occupied homes. See which places stand out each time.\nExplore the six labs · Mid-term project\n\n\nDesign for print and web\nChoose a reader and a question. Build your basemap in Lab 5 and your web map in Lab 6. Revise the pair after a classmate tries it.\nProject milestones and rubric"
+    "text": "One question, two maps\n\n\nStart with a neighborhood\nMake a reference map for someone crossing a neighborhood boundary. Use the neighborhood’s own outline in the legend.\nStart Lab 1 · Get the QGIS files\n\n\nTest a comparison\nWhere would a tenant group start organizing? Compare the number of rented homes with their share of occupied homes. See which places stand out each time.\nExplore the six labs · Mid-term project\n\n\nDesign for print and web\nChoose a reader and a question. Build your basemap in Lab 5 and your web map in Lab 6. Revise the pair after a classmate tries it.\nProject milestones and rubric"
   },
   {
     "objectID": "index.html#four-questions-for-every-map",
@@ -441,11 +441,81 @@
     "text": "On the web\nMapLibre has no inverted polygon renderer. The web template gets the same result by drawing the whole world as one polygon and cutting the city out of it as a hole."
   },
   {
+    "objectID": "first-map/index.html",
+    "href": "first-map/index.html",
+    "title": "Activity 2: First-map challenge",
+    "section": "",
+    "text": "Wednesday, January 27 · QGIS 4.4.0 · 1 point in class\nMake a map of a Baltimore neighborhood using exactly three OpenStreetMap feature types. Choose a reader and a question. For example, where might someone waiting for a bus find a place to sit? Decide what deserves the most attention and what you can leave out.\nDownload the offline Mount Vernon kit before class. It includes these instructions and six kinds of OpenStreetMap features."
+  },
+  {
+    "objectID": "first-map/index.html#choose-three-things-to-show",
+    "href": "first-map/index.html#choose-three-things-to-show",
+    "title": "Activity 2: First-map challenge",
+    "section": "Choose three things to show",
+    "text": "Choose three things to show\nCount kinds of places or objects, not individual records or geometry types. A hundred benches count as one type. Benches and bus stops count as two, even though both can be points. You can use streets, building footprints and parks, or choose a different combination.\n\nFrame the neighborhood. Open a blank QGIS project. Use an XYZ basemap to find a few blocks. Choose the extent yourself. You do not need a neighborhood boundary.\nGet three types. In QuickOSM, run one query at a time over the same canvas extent. For parks, enter leisure under Key and park under Value. Other examples: highway=residential, highway=bus_stop and amenity=bench. For building footprints, use building with the value blank and keep the polygons. Inspect a record. If a query returns nothing, check your extent and tags before drawing conclusions.\nKeep the data. Right-click each layer and choose Export &gt; Save Features As…. Save all three in first-map.gpkg, each with a different layer name. Add layers to the file without replacing the whole GeoPackage. Work from the saved layers, not the temporary copies."
+  },
+  {
+    "objectID": "first-map/index.html#make-and-export-the-map",
+    "href": "first-map/index.html#make-and-export-the-map",
+    "title": "Activity 2: First-map challenge",
+    "section": "Make and export the map",
+    "text": "Make and export the map\n\nTurn off the basemap and any extra layers. Make sure all three types are visible. Choose your colors, sizes and drawing order. Which feature should your reader notice first? Try reversing the emphasis.\nCheck your work. Save one style to the GeoPackage through Layer Properties &gt; Style &gt; Save Style. Save the project. Reopen one layer from the GeoPackage in the QGIS Browser and check a feature and its style. Load the saved style if needed. Keep only one copy visible.\nExport one PNG. Use Project &gt; Import/Export &gt; Export Map to Image…. Include this credit on the image or beside it when you share: © OpenStreetMap contributors, openstreetmap.org/copyright. No print layout is required."
+  },
+  {
+    "objectID": "first-map/index.html#let-your-reader-go-first",
+    "href": "first-map/index.html#let-your-reader-go-first",
+    "title": "Activity 2: First-map challenge",
+    "section": "Let your reader go first",
+    "text": "Let your reader go first\nSwap images with a classmate without explaining your map. Ask, “What did you notice first? What would you use this map for?” Then explain one design decision and name something important about the neighborhood that your map cannot communicate. Who would need to know it?\nFor instance, a bench near a bus stop tells you little about whether someone can rest there undisturbed. Did your selection, the way you drew the map or a gap in the records limit what your reader could learn? What evidence would help you tell?\nShow your attempt (0.5) and one observation (0.5) in class, or post them on Blackboard by the end of the meeting. A screenshot, sketch or accessible equivalent works. A failed attempt with a thoughtful observation can earn the full point. No memo or separate deadline. Keep the image for comparison when Lab 1 starts February 1."
+  },
+  {
+    "objectID": "first-map/index.html#fallback",
+    "href": "first-map/index.html#fallback",
+    "title": "Activity 2: First-map challenge",
+    "section": "Fallback",
+    "text": "Fallback\nIf QuickOSM or the tiles fail, unzip the Mount Vernon kit. Open any three GeoJSON files in QGIS: streets, buildings, parks, crossings, bus stops or benches. Zoom to the layers and choose your frame. Start at Keep the data above. The export, exchange, credit and scoring stay the same.\nThis is a small extract around Mount Vernon, not a neighborhood boundary or a complete inventory. See START.txt for the selection rules and OpenStreetMap data license."
+  },
+  {
+    "objectID": "comparison/index.html",
+    "href": "comparison/index.html",
+    "title": "What happens at the Baltimore City line?",
+    "section": "",
+    "text": "Course home · Syllabus · Week 2 · Lab 2\nOpen the QGIS demo and its data. Choose Project &gt; Layouts &gt; 1 Outline only. Before you read the legend, point to a pattern. Does it stop at the city line?"
+  },
+  {
+    "objectID": "comparison/index.html#one-outline-two-jobs",
+    "href": "comparison/index.html#one-outline-two-jobs",
+    "title": "What happens at the Baltimore City line?",
+    "section": "One outline, two jobs",
+    "text": "One outline, two jobs\nIn the layout, the boundary locates the city. In the legend, the same geometry identifies the line. The five statistical classes keep ordinary rectangles because they encode values, not places. Compare Figure 1 in Jurjevich and Mahmoudi’s The Ground Rent Machine with this updated example.\nTry making the legend patch. Use Maryland State Plane meters (EPSG:26985). Pasting coordinates in degrees instead changes the proportions. Then compare city_legal with city_shoreline. Which version of the harbor belongs in a map of a legal jurisdiction? What if you’re showing where people live?"
+  },
+  {
+    "objectID": "comparison/index.html#same-tracts-different-foreground",
+    "href": "comparison/index.html#same-tracts-different-foreground",
+    "title": "What happens at the Baltimore City line?",
+    "section": "Same tracts, different foreground",
+    "text": "Same tracts, different foreground\nOpen layout 2 City highlighted. The inverted polygon fill shades the area outside the city. It does not filter out a single tract.\n\n\n\nThe same data and breaks with a gray mask over the county. The band crossing the northwest line is harder to follow. The statistical legend now describes the unshaded part of the map.\n\n\nFollow one tract across the two layouts. Does its color still match its legend entry? If the county remains part of the comparison, try a different line weight, a label or a second view instead of shading it.\nTry the mask on the web and inspect a tract on either side of the line."
+  },
+  {
+    "objectID": "comparison/index.html#check-the-argument",
+    "href": "comparison/index.html#check-the-argument",
+    "title": "What happens at the Baltimore City line?",
+    "section": "Check the argument",
+    "text": "Check the argument\nIn the course GeoPackage, group the tract layer by place and sum the field black. This is the 2020–2024 ACS B02001 estimate for one Census race category, “Black or African American alone.” It is not a count of everyone who identifies as Black.\n\n\n\nTract group\nSum of estimates\n\n\n\n\nBaltimore City\n339,623\n\n\nBaltimore County\n260,785\n\n\nBoth jurisdictions\n600,408\n\n\n\nAbout 43 percent of that combined estimate is in the county. We divided the county sum by the combined sum. We did not average the tract percentages, count dark polygons or measure their area. These are survey estimates, not exact totals.\nA city agency may need to see precisely where its jurisdiction ends. A regional housing coalition may need to see where that line interrupts a pattern. Neither map tells us who sets rents or who has the power to move. What would you need to add, withhold or investigate before making that claim?\nTry it in your own project: Hold the data still and change one decision. Let someone else describe the difference. Save the version that best serves the reader, even if it uses the simpler technique."
+  },
+  {
     "objectID": "data/index.html",
     "href": "data/index.html",
     "title": "Data and field guide",
     "section": "",
     "text": "Labs · Syllabus · Baltimore demo\nDownload the studio kit and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems."
+  },
+  {
+    "objectID": "data/index.html#activity-2-mount-vernon",
+    "href": "data/index.html#activity-2-mount-vernon",
+    "title": "Data and field guide",
+    "section": "Activity 2: Mount Vernon",
+    "text": "Activity 2: Mount Vernon\nThe first-map kit includes the challenge and six unstyled GeoJSON files in EPSG:4326. Pick any three. The OpenStreetMap extract covers a rectangle around Mount Vernon, not an official boundary. We selected tags and fields and clipped the features. The extract omits relations, so some complex features are missing. See START.txt and the build script for the exact choices.\nData © OpenStreetMap contributors. The six data files retain the Open Database License 1.0, separate from the course text license."
   },
   {
     "objectID": "data/index.html#marylandgpkg",
@@ -495,34 +565,6 @@
     "title": "Data and field guide",
     "section": "Rebuild",
     "text": "Rebuild\nRun these with the Python that comes with QGIS:\npython data_prep/build_baltimore_gpkg.py\npython data_prep/build_demo_project.py\npython data_prep/build_maryland_gpkg.py\npython data_prep/build_patapsco.py\nTo rebuild the two additional offline ZIPs, use build_fallbacks.py in QGIS 4.4.0 Python with the parent of the cartogram3 4.0.2 plugin directory on PYTHONPATH. The first run retrieves data and library files. Review the source notes, extents, license files and feature counts before replacing a teaching release."
-  },
-  {
-    "objectID": "comparison/index.html",
-    "href": "comparison/index.html",
-    "title": "What happens at the Baltimore City line?",
-    "section": "",
-    "text": "Course home · Syllabus · Week 2 · Lab 2\nOpen the QGIS demo and its data. Choose Project &gt; Layouts &gt; 1 Outline only. Before you read the legend, point to a pattern. Does it stop at the city line?"
-  },
-  {
-    "objectID": "comparison/index.html#one-outline-two-jobs",
-    "href": "comparison/index.html#one-outline-two-jobs",
-    "title": "What happens at the Baltimore City line?",
-    "section": "One outline, two jobs",
-    "text": "One outline, two jobs\nIn the layout, the boundary locates the city. In the legend, the same geometry identifies the line. The five statistical classes keep ordinary rectangles because they encode values, not places. Compare Figure 1 in Jurjevich and Mahmoudi’s The Ground Rent Machine with this updated example.\nTry making the legend patch. Use Maryland State Plane meters (EPSG:26985). Pasting coordinates in degrees instead changes the proportions. Then compare city_legal with city_shoreline. Which version of the harbor belongs in a map of a legal jurisdiction? What if you’re showing where people live?"
-  },
-  {
-    "objectID": "comparison/index.html#same-tracts-different-foreground",
-    "href": "comparison/index.html#same-tracts-different-foreground",
-    "title": "What happens at the Baltimore City line?",
-    "section": "Same tracts, different foreground",
-    "text": "Same tracts, different foreground\nOpen layout 2 City highlighted. The inverted polygon fill shades the area outside the city. It does not filter out a single tract.\n\n\n\nThe same data and breaks with a gray mask over the county. The band crossing the northwest line is harder to follow. The statistical legend now describes the unshaded part of the map.\n\n\nFollow one tract across the two layouts. Does its color still match its legend entry? If the county remains part of the comparison, try a different line weight, a label or a second view instead of shading it.\nTry the mask on the web and inspect a tract on either side of the line."
-  },
-  {
-    "objectID": "comparison/index.html#check-the-argument",
-    "href": "comparison/index.html#check-the-argument",
-    "title": "What happens at the Baltimore City line?",
-    "section": "Check the argument",
-    "text": "Check the argument\nIn the course GeoPackage, group the tract layer by place and sum the field black. This is the 2020–2024 ACS B02001 estimate for one Census race category, “Black or African American alone.” It is not a count of everyone who identifies as Black.\n\n\n\nTract group\nSum of estimates\n\n\n\n\nBaltimore City\n339,623\n\n\nBaltimore County\n260,785\n\n\nBoth jurisdictions\n600,408\n\n\n\nAbout 43 percent of that combined estimate is in the county. We divided the county sum by the combined sum. We did not average the tract percentages, count dark polygons or measure their area. These are survey estimates, not exact totals.\nA city agency may need to see precisely where its jurisdiction ends. A regional housing coalition may need to see where that line interrupts a pattern. Neither map tells us who sets rents or who has the power to move. What would you need to add, withhold or investigate before making that claim?\nTry it in your own project: Hold the data still and change one decision. Let someone else describe the difference. Save the version that best serves the reader, even if it uses the simpler technique."
   },
   {
     "objectID": "guides/legend/index.html",
@@ -830,7 +872,7 @@
     "href": "resources/index.html#readings-and-studio-exercises",
     "title": "Data and guides",
     "section": "Readings and studio exercises",
-    "text": "Readings and studio exercises\nUse the weekly reading list for passages and alternatives. In Reading a map before making one, study Du Bois’s Georgia pair and city–rural spiral, then test what changes when you switch basemaps."
+    "text": "Readings and studio exercises\nFor the first-map challenge, download the Mount Vernon OpenStreetMap extract before class. If QuickOSM is unavailable, choose three of the six feature types in the ZIP.\nUse the weekly reading list for passages and alternatives. In Reading a map before making one, study Du Bois’s Georgia pair and city–rural spiral, then test what changes when you switch basemaps."
   },
   {
     "objectID": "resources/index.html#if-a-tool-or-service-fails",

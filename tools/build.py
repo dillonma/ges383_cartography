@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
     'README.md':'', 'SYLLABUS.md':'syllabus', 'SCHEDULE.md':'schedule',
     'READINGS.md':'readings', 'guides/reading_maps.md':'guides/reading',
+    'guides/first_map.md':'first-map',
     'labs/README.md':'labs', 'midterm/README.md':'midterm', 'final_project_spec.md':'project',
     'course_outline.md':'comparison', 'data/README.md':'data',
     'guides/city_in_the_legend.md':'guides/legend',
@@ -171,13 +172,21 @@ def build(stage):
         assert sorted(z.namelist())==['READ_ME.txt','check_50m.tif','crossings.geojson','patapsco_10m.tif','river.geojson']
         assert z.read('READ_ME.txt')==(ROOT/'midterm/READ_ME.txt').read_bytes()
     cp(ROOT/'downloads'/park,d/park)
+    first='ges383-first-map.zip'
+    with ZipFile(ROOT/'downloads'/first) as z:
+        assert z.testzip() is None and z.read('FIRST_MAP.md')==(ROOT/'guides/first_map.md').read_bytes()
+        assert set(z.namelist())=={'START.txt','FIRST_MAP.md','streets.geojson','buildings.geojson',
+                                   'parks.geojson','crossings.geojson','benches.geojson','bus_stops.geojson'}
+        assert b'ODbL' in z.read('START.txt')
+    cp(ROOT/'downloads'/first,d/first)
     for kit,notes in [('ges383-fallbacks.zip','data/FALLBACKS.txt'),
                       ('ges383-offline-web.zip','web_template/OFFLINE.txt')]:
         with ZipFile(ROOT/'downloads'/kit) as z:
             assert z.testzip() is None and z.read('START.txt')==(ROOT/notes).read_bytes()
         cp(ROOT/'downloads'/kit,d/kit)
     for item in ['styles/ge383_styles.xml','data/maryland.gpkg','LICENSE','data_prep/build_maryland_gpkg.py',
-                 'data_prep/build_patapsco.py','data/FALLBACKS.txt','data_prep/build_fallbacks.py']:
+                 'data_prep/build_patapsco.py','data/FALLBACKS.txt','data_prep/build_fallbacks.py',
+                 'data_prep/build_first_map.py']:
         cp(ROOT/item,d/('license.txt' if item=='LICENSE' else Path(item).name+('.txt' if item.endswith('.py') else '')))
     for src,dest in PAGES.items():
         if dest:stage_page(src,dest,stage)

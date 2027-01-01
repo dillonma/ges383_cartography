@@ -12,7 +12,7 @@ Make a map of Baltimore City and County. Now shade everything outside the city. 
 
 ## Start here
 
-Read the [syllabus](SYLLABUS.md), then open [Week 1](SCHEDULE.md#week-1-what-is-a-map). Bring a map you want someone else to see. We'll open the [Baltimore demo](data/README.md) in QGIS and compare the two layouts.
+Read the [syllabus](SYLLABUS.md), then open [Week 1](SCHEDULE.md#week-1-what-is-a-map). On Monday, bring a map you want someone else to see and compare the two [Baltimore layouts](data/README.md). On Wednesday, take the [first-map challenge](guides/first_map.md): map a neighborhood in QGIS with exactly three OpenStreetMap feature types.
 
 ## How the course fits together
 
