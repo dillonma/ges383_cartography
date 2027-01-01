@@ -4,7 +4,7 @@
 
 [Monday lecture and Wednesday lab, 2:30 to 5:00 p.m.](https://umbc.edu/academics/courses/ges-383/) · Sondheim 007
 
-[Syllabus](SYLLABUS.md) · [Class schedule and readings](SCHEDULE.md) · [Six labs and rubric](labs/README.md) · [Final project](final_project_spec.md)
+[Course website](https://dillonma.github.io/ges383_cartography/) · [Syllabus](SYLLABUS.md) · [Class schedule and readings](SCHEDULE.md) · [Six labs and rubric](labs/README.md) · [Final project](final_project_spec.md)
 
 Make a map of Baltimore City and County. Now shade everything outside the city. The numbers haven't changed. Does the map still tell the same story?
 
@@ -49,7 +49,7 @@ Download the [studio kit](downloads/ges383-studio.zip) or just the [web starter]
 
 ## Course website
 
-The student site follows [GES 486](https://dillonma.github.io/ges486_advgis/). Its GitHub Pages source is designed for `main`, folder `/docs`. Preparing the site does not publish it. The [release checklist](FLOWS.md) covers previews and publication.
+The [GES 383 website](https://dillonma.github.io/ges383_cartography/) follows [GES 486](https://dillonma.github.io/ges486_advgis/). GitHub Pages publishes the contents of `/docs` on `main`. Rebuild the site before pushing material you want students to see. The [release checklist](FLOWS.md) covers previews and publication.
 
 Edit the Markdown files linked here, not their HTML copies. The homepage and downloads page use `index.qmd` and `resources/index.qmd`. Update `_variables.yml` and the schedule, syllabus, lab dates and project calendar together when the term changes. Check the final gallery time on Blackboard.
 
