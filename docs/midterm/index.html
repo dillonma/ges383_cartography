@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../syllabus/index.html"> 
+    <a class="nav-link" href="../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../schedule/index.html"> 
+    <a class="nav-link" href="../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../labs/index.html"> 
+    <a class="nav-link" href="../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link active" href="../midterm/index.html" aria-current="page"> 
+    <a class="nav-link active" href="../midterm/index.html" aria-current="page">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../project/index.html"> 
+    <a class="nav-link" href="../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../resources/index.html"> 
+    <a class="nav-link" href="../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,11 +138,13 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#a-visitor-stops-at-orange-grove" id="toc-a-visitor-stops-at-orange-grove" class="nav-link active" data-scroll-target="#a-visitor-stops-at-orange-grove">A visitor stops at Orange Grove</a></li>
   <li><a href="#make-the-map-in-qgis-4.4.0" id="toc-make-the-map-in-qgis-4.4.0" class="nav-link" data-scroll-target="#make-the-map-in-qgis-4.4.0">Make the map in QGIS 4.4.0</a></li>
+  <li><a href="#fallback" id="toc-fallback" class="nav-link" data-scroll-target="#fallback">Fallback</a></li>
   <li><a href="#what-goes-on-the-page" id="toc-what-goes-on-the-page" class="nav-link" data-scroll-target="#what-goes-on-the-page">What goes on the page</a></li>
+  <li><a href="#resubmission" id="toc-resubmission" class="nav-link" data-scroll-target="#resubmission">Resubmission</a></li>
   <li><a href="#studio-dates" id="toc-studio-dates" class="nav-link" data-scroll-target="#studio-dates">Studio dates</a></li>
   <li><a href="#mid-term-rubric" id="toc-mid-term-rubric" class="nav-link" data-scroll-target="#mid-term-rubric">Mid-term rubric</a></li>
   </ul>
@@ -156,11 +162,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -186,6 +192,11 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Hold the comparison still.</strong> Save two map themes in the Layers panel, one for each raster with the same overlays. In Print Layout, make a map frame and duplicate it. In each frame’s Item Properties, choose Follow map theme and select the appropriate theme. Keep the frame sizes, extent, scale and orientation identical. Label the cell sizes. Check the exported PDF at reading size: can someone follow the comparison without you?</li>
 </ol>
 </section>
+<section id="fallback" class="level2">
+<h2 data-anchor-id="fallback">Fallback</h2>
+<p>If GDAL Warp is unavailable, use <code>check_50m.tif</code> from the <a href="../downloads/ges383-patapsco.zip">Patapsco ZIP</a> for full credit. Identify it in the credit block. Check one 5 × 5 block of the fine grid against its coarse cell and explain why the most frequent category, rather than the mean of the codes, is meaningful. Style both grids yourself. No online basemap is needed.</p>
+<p>If the history page is unavailable, use this source note: earlier suspension footbridges let Orange Grove residents cross the Patapsco to work in the flour mill on the Baltimore County side. The mill burned in 1905. Credit <a href="https://dnr.maryland.gov/publiclands/Pages/central/PatapscoValley/Avalon/Historic-Sites.aspx" target="_blank" rel="noopener noreferrer">Maryland DNR, “The Swinging Bridge”</a>. Do not date the present bridge from this account.</p>
+</section>
 <section id="what-goes-on-the-page" class="level2">
 <h2 data-anchor-id="what-goes-on-the-page">What goes on the page</h2>
 <ul>
@@ -194,6 +205,10 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>A short credit block.</strong> Include your name, year of land cover, the 5 × 5 mode method and the <a href="READ_ME.txt">WorldCover credit</a>. Credit Maryland DNR for the history, the two point sources and Census TIGER/Line if shown. Label this a student interpretation, not a trail guide. The study window includes land outside the park. The points are approximate and say nothing about access or safety.</li>
 </ul>
 <p>Submit <strong>one page only</strong>. No lab memo, separate critique submission, field visit or public posting. This project is independent of the <a href="../project/index.html#proposal">March 10 final-project proposal</a>. You can reuse a comparison technique without choosing a park for the final.</p>
+</section>
+<section id="resubmission" class="level2">
+<h2 data-anchor-id="resubmission">Resubmission</h2>
+<p>If you submitted on time, you may resubmit the one-page PDF <strong>once, within one week of return</strong>. The two scores out of five are averaged. If feedback arrives before March 22, the week starts March 22. Nothing is due over spring break. See the <a href="../syllabus/index.html#submitting-and-revising-work">syllabus</a>.</p>
 </section>
 <section id="studio-dates" class="level2">
 <h2 data-anchor-id="studio-dates">Studio dates</h2>
@@ -274,7 +289,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -294,11 +309,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -380,7 +395,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -455,7 +470,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -483,7 +498,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -507,7 +522,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -547,7 +562,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -673,7 +688,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -683,17 +698,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

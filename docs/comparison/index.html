@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../syllabus/index.html"> 
+    <a class="nav-link" href="../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../schedule/index.html"> 
+    <a class="nav-link" href="../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../labs/index.html"> 
+    <a class="nav-link" href="../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../midterm/index.html"> 
+    <a class="nav-link" href="../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../project/index.html"> 
+    <a class="nav-link" href="../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../resources/index.html"> 
+    <a class="nav-link" href="../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,7 +138,7 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#one-outline-two-jobs" id="toc-one-outline-two-jobs" class="nav-link active" data-scroll-target="#one-outline-two-jobs">One outline, two jobs</a></li>
   <li><a href="#same-tracts-different-foreground" id="toc-same-tracts-different-foreground" class="nav-link" data-scroll-target="#same-tracts-different-foreground">Same tracts, different foreground</a></li>
@@ -154,11 +158,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -168,7 +172,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Open <a href="../data/index.html">the QGIS demo and its data</a>. Choose Project &gt; Layouts &gt; 1 Outline only. Before you read the legend, point to a pattern. Does it stop at the city line?</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../guides/img/legend_city_outline.png" class="img-fluid figure-img"></p>
+<p><img src="../guides/img/legend_city_outline.png" class="img-fluid figure-img" alt="Baltimore City and County tract map with an outline-shaped boundary key."></p>
 <figcaption>Unmasked choropleth of the percentage of residents classified by the ACS as Black or African American alone. Several adjacent high-percentage tracts extend northwest from Baltimore City into Baltimore County.</figcaption>
 </figure>
 </div>
@@ -182,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Open layout 2 City highlighted. The <a href="../guides/mask/index.html">inverted polygon fill</a> shades the area outside the city. It does not filter out a single tract.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../guides/img/inverted_polygon_mask.png" class="img-fluid figure-img"></p>
+<p><img src="../guides/img/inverted_polygon_mask.png" class="img-fluid figure-img" alt="Baltimore tract map shaded outside the city boundary."></p>
 <figcaption>The same data and breaks with a gray mask over the county. The band crossing the northwest line is harder to follow. The statistical legend now describes the unshaded part of the map.</figcaption>
 </figure>
 </div>
@@ -226,7 +230,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -246,11 +250,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -332,7 +336,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -407,7 +411,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -435,7 +439,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -459,7 +463,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -499,7 +503,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -625,7 +629,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -635,17 +639,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

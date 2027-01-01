@@ -14,6 +14,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
     'README.md':'', 'SYLLABUS.md':'syllabus', 'SCHEDULE.md':'schedule',
+    'READINGS.md':'readings', 'guides/reading_maps.md':'guides/reading',
     'labs/README.md':'labs', 'midterm/README.md':'midterm', 'final_project_spec.md':'project',
     'course_outline.md':'comparison', 'data/README.md':'data',
     'guides/city_in_the_legend.md':'guides/legend',
@@ -24,10 +25,13 @@ for n in range(1,7):
     [brief] = (ROOT/'labs').glob(slug+'_*.md')
     PAGES['labs/'+brief.name] = 'labs/'+slug
 IMAGES = ['guides/img/'+n+'.png' for n in ['legend_city_outline','inverted_polygon_mask']]
+IMAGES += ['assets/georgia-counties.jpg','assets/city-rural.jpg']
+FONTS = ['assets/source-sans-pro-'+f for f in ['regular.woff','semibold.woff','license.txt']]
 WEB = ['web_template/'+f for f in ['index.html','tracts.geojson','city_legal.geojson']]
 KIT = ['data/baltimore.gpkg','data/legend_and_mask_demo.qgz','data/maryland.gpkg',
        'styles/ge383_styles.xml','LICENSE']
 ALIASES = {'data':'data/README.md','web_template':'web_template/README.md',
+           'data/FALLBACKS.txt':'downloads/FALLBACKS.txt',
            'LICENSE':'downloads/license.txt','data/maryland.gpkg':'downloads/maryland.gpkg',
            'styles/ge383_styles.xml':'downloads/ge383_styles.xml','web_template/index.html':'map/index.html'}
 
@@ -82,6 +86,15 @@ def stage_page(src, dest, stage):
         else: target=key
         return ']('+posixpath.relpath(target,dest)+sep+frag+')'
     body=re.sub(r'\]\(([^)\n]+)\)', rewrite,body)
+    # Quarto treats Markdown descriptions as captions. Give each image an
+    # accessible name in addition to the longer visible description.
+    for name,alt in {
+        'georgia-counties.jpg':'Du Bois: Black population counts by Georgia county in 1870 and 1880.',
+        'city-rural.jpg':'Du Bois: the red country and villages segment coils beneath three shorter urban segments.',
+        'legend_city_outline.png':'Baltimore City and County tract map with an outline-shaped boundary key.',
+        'inverted_polygon_mask.png':'Baltimore tract map shaded outside the city boundary.'
+    }.items():
+        body=body.replace(name+')',name+'){fig-alt="'+alt+'"}')
     head = '---\ntitle: '+json.dumps(title)+'\n'+('toc-depth: 3\n' if dest=='schedule' else '')+'---\n'
     page=stage/dest/'index.qmd'
     page.parent.mkdir(exist_ok=True,parents=True)
@@ -113,7 +126,8 @@ def finish_html(html):
         s=a[0]
         if 'target=' not in s: s=s[:-1]+' target="_blank">'
         return re.sub(' rel="[^"]*"','',s)[:-1]+' rel="noopener noreferrer">'
-    return re.sub('<a [^>]*href="https?://[^>]+>',external,html)
+    html=re.sub('<a [^>]*href="https?://[^>]+>',external,html)
+    return re.sub(r'(?m)[ \t]+$', '', html)
 
 def verify(out):
     pages={}
@@ -143,7 +157,7 @@ def verify(out):
 
 def build(stage):
     for item in ['_quarto.yml','_variables.yml','index.qmd','resources/index.qmd',
-                 'styles.css','base.css','assets/city.png','assets/region.png','assets/focus.png',*IMAGES]:
+                 'styles.css','base.css','assets/city.png','assets/region.png','assets/focus.png',*IMAGES,*FONTS]:
         cp(ROOT/item,stage/item)
     questions=(ROOT/'README.md').read_text().split('## Four questions for every map')[1].split('## Software')[0]
     (stage/'_questions.md').write_text(questions.strip()+'\n')
@@ -157,13 +171,22 @@ def build(stage):
         assert sorted(z.namelist())==['READ_ME.txt','check_50m.tif','crossings.geojson','patapsco_10m.tif','river.geojson']
         assert z.read('READ_ME.txt')==(ROOT/'midterm/READ_ME.txt').read_bytes()
     cp(ROOT/'downloads'/park,d/park)
+    for kit,notes in [('ges383-fallbacks.zip','data/FALLBACKS.txt'),
+                      ('ges383-offline-web.zip','web_template/OFFLINE.txt')]:
+        with ZipFile(ROOT/'downloads'/kit) as z:
+            assert z.testzip() is None and z.read('START.txt')==(ROOT/notes).read_bytes()
+        cp(ROOT/'downloads'/kit,d/kit)
     for item in ['styles/ge383_styles.xml','data/maryland.gpkg','LICENSE','data_prep/build_maryland_gpkg.py',
-                 'data_prep/build_patapsco.py']:
+                 'data_prep/build_patapsco.py','data/FALLBACKS.txt','data_prep/build_fallbacks.py']:
         cp(ROOT/item,d/('license.txt' if item=='LICENSE' else Path(item).name+('.txt' if item.endswith('.py') else '')))
     for src,dest in PAGES.items():
         if dest:stage_page(src,dest,stage)
     subprocess.run(['quarto','render','--quiet'],cwd=stage,check=True)
     out=stage/'docs'
+    for css in (out/'site_libs/bootstrap').glob('bootstrap-*.min.css'):
+        # Cosmo requests a web font by default. Ship the OFL faces locally.
+        css.write_text(re.sub(r'@import\s*"https://fonts\.googleapis\.com/[^"]+";', '', css.read_text()))
+    assert all((out/f).is_file() for f in FONTS)
     cp(ROOT/'midterm/READ_ME.txt',out/'midterm/READ_ME.txt')
     for item in WEB: cp(ROOT/item,out/'map'/Path(item).name)
     # Keep explicit index files on hosts without directory-index support.

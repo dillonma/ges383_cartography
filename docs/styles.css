@@ -1,4 +1,8 @@
+@font-face{font-family:"Source Sans Pro";src:url("assets/source-sans-pro-regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans Pro";src:url("assets/source-sans-pro-semibold.woff") format("woff");font-weight:600 700;font-display:swap}
 :root{--rule:1px solid var(--line);--action:var(--green);--radius-sm:4px}
+#two-georgias figure,#the-spiral figure{max-width:min(100%,34rem);margin:1rem auto}
+#two-georgias figure img,#the-spiral figure img{max-height:72vh;width:auto}
 .opening{grid-template-columns:43fr 57fr;gap:4%;padding-block:2.4rem 2rem}
 .intro-copy p:has(.meeting){margin:.4rem 0;line-height:1.4}
 .meeting,.key-unit,.mapnote{font-size:var(--small-size);color:var(--muted)}

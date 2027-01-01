@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../index.html"> 
+    <a class="nav-link" href="../../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../syllabus/index.html"> 
+    <a class="nav-link" href="../../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../schedule/index.html"> 
+    <a class="nav-link" href="../../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../labs/index.html"> 
+    <a class="nav-link" href="../../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../midterm/index.html"> 
+    <a class="nav-link" href="../../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../project/index.html"> 
+    <a class="nav-link" href="../../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../resources/index.html"> 
+    <a class="nav-link" href="../../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,9 +138,12 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#make-the-map" id="toc-make-the-map" class="nav-link active" data-scroll-target="#make-the-map">Make the map</a></li>
+  <li><a href="#studio-move-the-key" id="toc-studio-move-the-key" class="nav-link" data-scroll-target="#studio-move-the-key">Studio: move the key</a></li>
+  <li><a href="#fallback" id="toc-fallback" class="nav-link" data-scroll-target="#fallback">Fallback</a></li>
+  <li><a href="#critique-and-submission" id="toc-critique-and-submission" class="nav-link" data-scroll-target="#critique-and-submission">Critique and submission</a></li>
   <li><a href="#three-method-checks" id="toc-three-method-checks" class="nav-link" data-scroll-target="#three-method-checks">Three method checks</a></li>
   </ul>
 </nav>
@@ -153,11 +160,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -173,8 +180,19 @@ ul.task-list li input[type="checkbox"] {
 <li>Work in Maryland State Plane meters (EPSG:26985). Filter to one neighborhood before making the mask. Keep enough context to see what the boundary cuts through.</li>
 <li>Style separate copies of that feature as a line and an <a href="../../guides/mask/index.html">inverted polygon fill</a>. Shade the outside. Keep the mask out of the key.</li>
 <li>Build the layout. Make your own <a href="../../guides/legend/index.html">legend patch</a> from the projected neighborhood geometry. Simplify a copy only if needed. Use the actual outline for the boundary entry alone, not as the patch for every polygon.</li>
-<li>Apply labels by feature class. On your type sheet list the open-licensed face, weight, size, color and placement for each level. Test the smallest label at the final page size. Include <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap attribution</a>.</li>
+<li>Apply labels by feature class. On your type sheet list the open-licensed face, weight, size, color and placement for each level. Test the smallest label at the final page size. Include <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap attribution</a> if you use OSM.</li>
 </ol>
+</section>
+<section id="studio-move-the-key" class="level2">
+<h2 data-anchor-id="studio-move-the-key">Studio: move the key</h2>
+<p>Look at <a href="../../guides/reading/index.html#two-georgias">how Du Bois fits a key around Georgia</a>. In a copy of your layout, set a short, widely spaced uppercase heading and put the boundary key in a quiet part of the page. Try a second arrangement with the key beside the map. Which lets a reader cross the edge without losing the street name? Keep the stronger version, even if you reject the historical treatment.</p>
+</section>
+<section id="fallback" class="level2">
+<h2 data-anchor-id="fallback">Fallback</h2>
+<p>If QuickOSM or the tile service stops responding, open <code>01/roads.gpkg</code> and <code>01/water.gpkg</code> from the <a href="../../downloads/ges383-fallbacks.zip">local GIS kit</a> with <code>neighborhoods</code> from the <a href="../../downloads/ges383-studio.zip">studio kit</a>. Pick an interior neighborhood. Use a named intersection as a destination and label streets with <code>FULLNAME</code>. Credit Census TIGER/Line 2024 and City Planning. A centerline does not establish pedestrian access. Still make the mask, patch and type sheet yourself.</p>
+</section>
+<section id="critique-and-submission" class="level2">
+<h2 data-anchor-id="critique-and-submission">Critique and submission</h2>
 <p><strong>Bring:</strong> A draft layout with the outline, mask and sample labels. Ask a reader to find one destination and describe the route across the edge before you explain it.</p>
 <p><strong>Submit:</strong> One map page, the type sheet from Activity 4 and <a href="../../labs/index.html#what-to-bring-and-submit">one memo</a>. Save the styles and layout for later use.</p>
 </section>
@@ -196,7 +214,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -216,11 +234,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -302,7 +320,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -377,7 +395,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -405,7 +423,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -429,7 +447,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -469,7 +487,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -595,7 +613,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -605,17 +623,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

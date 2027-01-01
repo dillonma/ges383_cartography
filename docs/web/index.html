@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 /* CSS for syntax highlighting */
@@ -128,33 +128,37 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../syllabus/index.html"> 
+    <a class="nav-link" href="../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../schedule/index.html"> 
+    <a class="nav-link" href="../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../labs/index.html"> 
+    <a class="nav-link" href="../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../midterm/index.html"> 
+    <a class="nav-link" href="../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../project/index.html"> 
+    <a class="nav-link" href="../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../resources/index.html"> 
+    <a class="nav-link" href="../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -169,9 +173,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#try-it" id="toc-try-it" class="nav-link active" data-scroll-target="#try-it">Try it</a></li>
+  <li><a href="#offline-option" id="toc-offline-option" class="nav-link" data-scroll-target="#offline-option">Offline option</a></li>
   <li><a href="#make-it-yours" id="toc-make-it-yours" class="nav-link" data-scroll-target="#make-it-yours">Make it yours</a></li>
   <li><a href="#add-your-xyz-basemap" id="toc-add-your-xyz-basemap" class="nav-link" data-scroll-target="#add-your-xyz-basemap">Add your XYZ basemap</a></li>
   <li><a href="#turn-it-in" id="toc-turn-it-in" class="nav-link" data-scroll-target="#turn-it-in">Turn it in</a></li>
@@ -191,11 +196,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -212,6 +217,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Go to <code>http://localhost:8000</code>.</li>
 </ol>
 <p>For a PMTiles archive, use the plugin’s viewer or a server that supports <a href="https://docs.protomaps.com/pmtiles/cloud-storage" target="_blank" rel="noopener noreferrer">HTTP range requests</a>. The raster page works with the local instructions above.</p>
+</section>
+<section id="offline-option" class="level2">
+<h2 data-anchor-id="offline-option">Offline option</h2>
+<p>If the campus network or library host is unavailable, use the <a href="../downloads/ges383-offline-web.zip">offline starter ZIP</a> and the same local server steps. It contains matching local MapLibre scripts, worker, CSS and license. Keep the <code>lib</code> folder with the page. Use relative paths for your data and tiles. A local server does not make remote layers available offline.</p>
 </section>
 <section id="make-it-yours" class="level2">
 <h2 data-anchor-id="make-it-yours">Make it yours</h2>
@@ -257,7 +266,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -277,11 +286,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -363,7 +372,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -438,7 +447,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -466,7 +475,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -490,7 +499,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -530,7 +539,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -656,7 +665,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -666,17 +675,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="nav-link" href="../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

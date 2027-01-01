@@ -18,7 +18,16 @@ Make the working web version of your project from [Lab 5](lab05_terrain_and_base
 
 Export just the vector context for that small area with [QGIS2VectorTiles](https://gallpeters.github.io/QGIS2VectorTiles/). Inspect its PMTiles archive in the generated viewer. Compare one label, line or polygon with the raster version at the same zoom. A hillshade raster does not become a vector layer. Note what the style must redraw.
 
-If the plugin fails, use QGIS's [Write vector tiles (MBTiles)](https://docs.qgis.org/4.4/en/docs/user_manual/processing_algs/qgis/vectortiles.html) and inspect a feature from the local vector tiles. If a lab machine blocks both, document the error and use a working classmate's export with credit for the comparison. Your Part A map must still be your own.
+## Studio: follow a missing name
+
+Return to [your basemap test](../guides/reading_maps.md#two-bases-one-question). Pick one name or line that changes at a zoom threshold. Check the input, QGIS styling, PNG and vector attributes. Can a reader restyle it, or would you need to regenerate the tiles? In the existing memo, connect the result to the [difference between contributing data and running a service](../READINGS.md#week-13).
+
+## Fallback
+
+- **No plugin or hosting:** Use QGIS’s [Write vector tiles (MBTiles)](https://docs.qgis.org/4.4/en/docs/user_manual/processing_algs/qgis/vectortiles.html) and open the archive as a vector tile layer in QGIS. Use XYZ for the web page. No public hosting is required.
+- **Both vector exporters blocked:** In the [local GIS kit](../downloads/ges383-fallbacks.zip), add `06/roads.mbtiles` as vector tiles. Make a small matching raster test from `01/roads.gpkg` near longitude −76.617, latitude 39.298, zoom 12, 13 or 14. Compare the same line at the same zoom. Credit this Part B test separately. It does not replace Part A.
+- **No internet or CDN:** Extract the [offline web starter](../downloads/ges383-offline-web.zip). Keep `lib` and both licenses, start the local server in `START.txt` and follow the [XYZ instructions](../web_template/README.md#add-your-xyz-basemap). Move your edited data, styles and tiles into that copy. The starter alone has no XYZ tiles. Test with the network off.
+- **No WebGL or permission to run a local server:** Save the launch error and check your tiles in QGIS. Bring the folder to studio for a test on another machine. A screenshot alone cannot test the interaction.
 
 **Keep the version that works.** A working XYZ page plus the vector comparison can earn full credit. You do not have to host both versions. If [PMTiles hosting](https://docs.protomaps.com/pmtiles/cloud-storage) fails, document the test and use XYZ. Private submission is equivalent to public hosting.
 

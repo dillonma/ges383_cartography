@@ -74,6 +74,18 @@ Margins of error are at the 90 percent confidence level. Some are large. In one 
 
 A QGIS 4.4 project with two print layouts: the city's shape in the legend, and the city highlighted with an inverted polygon fill. Keep it in the same folder as `baltimore.gpkg`.
 
+## Local alternatives
+
+Extract the [local GIS kit](../downloads/ges383-fallbacks.zip) beside the studio kit. The numbered folders match the [fallback instructions in the six briefs](../labs/README.md#if-a-tool-or-service-fails). The [source and transformation log](FALLBACKS.txt) travels inside the ZIP as `START.txt`. Do not replace working project data without checking units, dates and extent.
+
+- **01 and 06:** Baltimore City [2024 TIGER/Line roads](https://www2.census.gov/geo/tiger/TIGER2024/ROADS/tl_2024_24510_roads.zip) and [area water](https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_24510_areawater.zip), EPSG:26985. A small vector MBTiles extract of the roads covers central Baltimore at zooms 12–14.
+- **02 and 03:** The Maryland inputs in separate files, then an [Open Baltimore building footprint extract](https://data.baltimorecity.gov/maps/buildings-footprint). The latter is for the four tracts named in Lab 3 only. A footprint cannot tell you who lives there.
+- **04:** A 20-tract geometry-only [cartogram3](https://plugins.qgis.org/plugins/cartogram3/) run. Join your own fields. Do not use it for distances or for the redlining exercise.
+- **Activity 8 only:** `04/holc-baltimore.geojson` contains 60 Baltimore records selected from [Mapping Inequality](https://dsl.richmond.edu/panorama/redlining/data), American Panorama, University of Richmond, [Nelson and team](https://dsl.richmond.edu/panorama/redlining/about). In Single Symbol, set the fill color’s data-defined override to the field `fill`. Duplicate the layer and categorize by `grade` using different colors. These are historical appraisers’ judgments, not measures of residents. Credit the project and identify any changes. These spatial data retain [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/).
+- **05:** [USGS 3DEP](https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/historical/n40w077/USGS_13_n40w077_20250507.tif) cropped and resampled to 10 m in EPSG:26985. This is elevation, not shaded relief or the mid-term land-cover grid.
+
+The [offline web starter](../downloads/ges383-offline-web.zip) is separate. It packages MapLibre GL JS with its license and worker. Still serve the folder locally and supply your own tiles. Keep the [Patapsco project files](../downloads/ges383-patapsco.zip) separate too.
+
 ## Terms
 
 Census Bureau data are in the public domain. Baltimore’s [Open Data Portal ordinance, § 9-8(b)](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8) permits copying, publication, redistribution, modification and reuse of datasets published through Open Baltimore. Credit the City Department of Planning for the neighborhood layer and cite the service you used. Other services, imagery and tiles may have different terms.
@@ -88,3 +100,5 @@ python data_prep/build_demo_project.py
 python data_prep/build_maryland_gpkg.py
 python data_prep/build_patapsco.py
 ```
+
+To rebuild the two additional offline ZIPs, use [build_fallbacks.py](../data_prep/build_fallbacks.py) in QGIS 4.4.0 Python with the parent of the cartogram3 4.0.2 plugin directory on `PYTHONPATH`. The first run retrieves data and library files. Review the source notes, extents, license files and feature counts before replacing a teaching release.

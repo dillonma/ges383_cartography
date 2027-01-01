@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../index.html"> 
+    <a class="nav-link" href="../../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../syllabus/index.html"> 
+    <a class="nav-link" href="../../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../schedule/index.html"> 
+    <a class="nav-link" href="../../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../labs/index.html"> 
+    <a class="nav-link" href="../../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../midterm/index.html"> 
+    <a class="nav-link" href="../../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../project/index.html"> 
+    <a class="nav-link" href="../../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../resources/index.html"> 
+    <a class="nav-link" href="../../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,10 +138,13 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#page-1-one-measure-three-classifications" id="toc-page-1-one-measure-three-classifications" class="nav-link active" data-scroll-target="#page-1-one-measure-three-classifications">Page 1: One measure, three classifications</a></li>
   <li><a href="#page-2-one-classification-two-frames" id="toc-page-2-one-classification-two-frames" class="nav-link" data-scroll-target="#page-2-one-classification-two-frames">Page 2: One classification, two frames</a></li>
+  <li><a href="#studio-what-can-a-pair-show" id="toc-studio-what-can-a-pair-show" class="nav-link" data-scroll-target="#studio-what-can-a-pair-show">Studio: what can a pair show?</a></li>
+  <li><a href="#fallback" id="toc-fallback" class="nav-link" data-scroll-target="#fallback">Fallback</a></li>
+  <li><a href="#critique-and-submission" id="toc-critique-and-submission" class="nav-link" data-scroll-target="#critique-and-submission">Critique and submission</a></li>
   <li><a href="#three-method-checks" id="toc-three-method-checks" class="nav-link" data-scroll-target="#three-method-checks">Three method checks</a></li>
   </ul>
 </nav>
@@ -154,11 +161,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -177,6 +184,17 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="page-2-one-classification-two-frames">Page 2: One classification, two frames</h2>
 <p>Use <code>tracts</code> and <code>city_legal</code> in <a href="../../data/index.html">baltimore.gpkg</a>. Map <code>pct_black</code> for the city and county. Name the ACS race category as published. Show a tract estimate and its <code>pct_black_moe</code> in percentage points. Distinguish a zero from an undefined share.</p>
 <p>Keep class swatches rectangular. Use <a href="../../guides/legend/index.html">the city’s shape</a> only for the boundary. Duplicate the map frame. Apply an <a href="../../guides/mask/index.html">inverted polygon fill</a> to just one view. Use separate map themes or lock styles so the first view stays unchanged. Keep data, breaks, scale and extent identical. Tell readers how to read colors under the gray.</p>
+</section>
+<section id="studio-what-can-a-pair-show" class="level2">
+<h2 data-anchor-id="studio-what-can-a-pair-show">Studio: what can a pair show?</h2>
+<p>Read <a href="../../guides/reading/index.html#two-georgias">Du Bois’s Georgia pair</a> from one year to the next. Those colors encode counts. What claim would change if you called them percentages? In a scratch layout offset your Baltimore frames diagonally and anchor each with a direct heading. Try one shared key. Have a partner find the same tract twice, then choose between this and a level pair. Retain your accessible sequential ramp. Georgia compares dates; Baltimore compares framing, not population change.</p>
+</section>
+<section id="fallback" class="level2">
+<h2 data-anchor-id="fallback">Fallback</h2>
+<p>If the Maryland GeoPackage will not open, extract folder <code>02</code> of the <a href="../../downloads/ges383-fallbacks.zip">local GIS kit</a>. Add <code>md_tracts.fgb</code> and drag <code>acs_counts.csv</code> into QGIS with its <code>.csvt</code> alongside it. Check that <code>GEOID</code> and <code>geoid</code> are text and the eight measures are numeric, then <a href="../../data/index.html#join-once-and-keep-the-result">do both join checks</a>. Save your own joined copy. Page 2 uses the separate <code>baltimore.gpkg</code> in the <a href="../../downloads/ges383-studio.zip">studio kit</a>.</p>
+</section>
+<section id="critique-and-submission" class="level2">
+<h2 data-anchor-id="critique-and-submission">Critique and submission</h2>
 <p><strong>Bring:</strong> All three classifications and at least the unmasked city/county frame. Ask a partner to locate the same tract across the classifications.</p>
 <p><strong>Submit:</strong> Two pages of maps and <a href="../../labs/index.html#what-to-bring-and-submit">one memo</a>. Include the join checks and one comparison of estimates and uncertainty in captions or prose.</p>
 </section>
@@ -198,7 +216,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -218,11 +236,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -304,7 +322,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -379,7 +397,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -407,7 +425,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -431,7 +449,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -471,7 +489,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -597,7 +615,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -607,17 +625,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

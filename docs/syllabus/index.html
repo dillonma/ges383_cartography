@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link active" href="../syllabus/index.html" aria-current="page"> 
+    <a class="nav-link active" href="../syllabus/index.html" aria-current="page">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../schedule/index.html"> 
+    <a class="nav-link" href="../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../labs/index.html"> 
+    <a class="nav-link" href="../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../midterm/index.html"> 
+    <a class="nav-link" href="../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../project/index.html"> 
+    <a class="nav-link" href="../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../resources/index.html"> 
+    <a class="nav-link" href="../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,7 +138,7 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#what-does-a-boundary-do" id="toc-what-does-a-boundary-do" class="nav-link active" data-scroll-target="#what-does-a-boundary-do">What does a boundary do?</a></li>
   <li><a href="#what-you-will-learn" id="toc-what-you-will-learn" class="nav-link" data-scroll-target="#what-you-will-learn">What you will learn</a></li>
@@ -159,11 +163,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -205,7 +209,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="what-does-a-boundary-do">What does a boundary do?</h2>
 <p>Look at the <a href="../comparison/index.html">two Baltimore maps</a>. In one, you can follow a band of tracts across the city line. In the other, the county recedes into gray. Which would you bring to a City Council hearing? Which would you bring to a meeting of tenants organizing on both sides of the line? What would you have to know before taking either map to that meeting?</p>
 <p>We’ll learn cartography by making choices like this in QGIS and putting the results in front of other people. A map of households who rent might help an organizer decide where to knock on doors. It tells us little about who owns the buildings, sets the rents or does the work of keeping those homes livable. Sometimes the most important design decision is to change the subject of the map.</p>
-<p>We’ll read critical, feminist and Black geographers alongside cartographers. When we study color, we’ll ask what it means to make one population the darkest thing on the page. When we make tiles, we’ll trace whose labor puts a street on a supposedly free basemap. Your job is to show how an answer changes the map you make.</p>
+<p>We’ll read critical, feminist and Black geographers alongside cartographers. With <a href="../guides/reading/index.html">W. E. B. Du Bois and the Atlanta University team</a>, we’ll ask how a pair of maps could challenge a racist account of Black life. We’ll try their use of space, lettering and color, then test where the comparison breaks down. When we make tiles, we’ll trace whose labor puts a street on a supposedly free basemap and which places disappear at the next zoom. Your job is to show how an answer changes the map you make.</p>
 </section>
 <section id="what-you-will-learn" class="level2">
 <h2 data-anchor-id="what-you-will-learn">What you will learn</h2>
@@ -272,7 +276,8 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Week 1:</strong> <a href="https://qgis.org/download/" target="_blank" rel="noopener noreferrer">QGIS 4.4</a> (4.4.0 in Sondheim 007 and 001), a plain text editor and a GitHub account for the repository exercises. Download and unzip the course files; keep the <a href="../data/index.html">demo project and GeoPackage</a> together. Start your own portfolio folder. Do not turn on public hosting just to submit a lab.</li>
 <li><strong>In studio:</strong> We’ll add QuickOSM, qgis2web, GeoParquet Downloader, Bivariate Renderer, cartogram3 and QGIS2VectorTiles as we need them. Use open-licensed fonts. Check color in the QGIS preview. We’ll practice GeoPackage, GeoJSON, XYZ and PMTiles, and try GeoParquet, FlatGeobuf and cloud-hosted elevation where they’re useful. You can adapt the <a href="../web/index.html">provided web page</a>.</li>
-<li><strong>Assigned chapters on Blackboard:</strong> Slocum, McMaster, Kessler and Howard, Thematic Cartography and Geovisualization (4th ed., CRC Press); Brewer, Designing Better Maps: A Guide for GIS Users (2nd ed., Esri Press). Readings and links appear <a href="../schedule/index.html">with each class</a>. Optional means optional.</li>
+<li><strong>Reading list:</strong> Use the <a href="../readings/index.html">weekly guide</a> for selections, links and alternatives. The <a href="../schedule/index.html">schedule</a> says when to read. For books and subscription articles, check Blackboard or the library. If access fails, use the listed alternative and let me know. Do not buy a text or pay for an article.</li>
+<li><strong>Offline work:</strong> Keep the <a href="../labs/index.html#if-a-tool-or-service-fails">local GIS kit and web starter</a> with your course files. Each lab and the mid-term have a Fallback section. An equivalent workflow earns the same credit.</li>
 <li><strong>Keep handy:</strong> <a href="https://www.axismaps.com/guide" target="_blank" rel="noopener noreferrer">Axis Maps Cartography Guide</a>, <a href="https://data-feminism.mitpress.mit.edu/" target="_blank" rel="noopener noreferrer">Data Feminism</a> and the <a href="https://docs.qgis.org/4.4/en/docs/user_manual/" target="_blank" rel="noopener noreferrer">QGIS user manual</a>. Graser and Peterson’s QGIS Map Design (2nd ed., Locate Press) is a useful extra reference.</li>
 </ul>
 </section>
@@ -340,7 +345,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>When and where:</strong> Submit on Blackboard by the start of class on the listed date unless an activity or brief specifies otherwise. Bring drafts ready to open. The final portfolio is due at the start of our gallery. Use Eastern time. I’ll announce changes on Blackboard and update the schedule; follow the most recent announcement if they differ.</li>
 <li><strong>Extensions and late work:</strong> Ask before the deadline if you need more time. If something unexpected prevents that, contact me as soon as you can. Without advance permission, late assignments lose one letter grade per day. Approved accommodations apply.</li>
-<li><strong>Lab revision:</strong> You may resubmit an on-time lab once, within one week of its return. The lab grade is the average of the two scores. Improving an older piece for the portfolio does not reopen its lab grade.</li>
+<li><strong>Lab and mid-term revision:</strong> You may resubmit each on-time lab and the on-time mid-term project once, within one week of its return. The grade for that assignment is the average of the original and revised scores. For the mid-term, the week starts on March 22 or the date feedback is returned, whichever is later. Nothing is due over spring break. Improving an older piece for the portfolio does not reopen its lab grade.</li>
 <li><strong>Sharing is your decision:</strong> Use GitHub Pages for public work or submit the same working site privately as a ZIP on Blackboard, with instructions to open it. Both earn the same credit. A pseudonym is fine. Tell me if access to a platform is a barrier. Never put sensitive data, restricted files or keys in a public repository, even temporarily.</li>
 </ul>
 </section>
@@ -369,7 +374,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -389,11 +394,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -475,7 +480,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -550,7 +555,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -578,7 +583,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -602,7 +607,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -642,7 +647,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -768,7 +773,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -778,17 +783,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

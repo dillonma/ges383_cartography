@@ -14,6 +14,10 @@ A browser will not load the data if you double-click `index.html`. Start a small
 
 For a PMTiles archive, use the plugin's viewer or a server that supports [HTTP range requests](https://docs.protomaps.com/pmtiles/cloud-storage). The raster page works with the local instructions above.
 
+## Offline option
+
+If the campus network or library host is unavailable, use the [offline starter ZIP](../downloads/ges383-offline-web.zip) and the same local server steps. It contains matching local MapLibre scripts, worker, CSS and license. Keep the `lib` folder with the page. Use relative paths for your data and tiles. A local server does not make remote layers available offline.
+
 ## Make it yours
 
 1. Copy this folder to your own working folder. For an initial test, use the provided data. Keep an unedited copy.

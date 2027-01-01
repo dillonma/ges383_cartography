@@ -14,6 +14,20 @@ Bring your April 5 thematic layer. Design the context a reader needs to interpre
 
 If the project is outside the US, largely flat or entirely regional, do the terrain test on a separate small US sample. Use the actual project geography for your two layouts. If your subject layer is not ready, use a safe placeholder over the right extent and arrange a data check before Lab 6.
 
+## Studio: whose landmarks?
+
+Try the [same-place basemap test](../guides/reading_maps.md#two-bases-one-question). Make one temporary theme that gives priority to major roads and official names. Make another that foregrounds a different geography, such as pedestrian crossings, bus stops or places of care. Use documented features. Keep the subject, scale and extent fixed. Ask a reader to locate the same place on both and check one apparent absence against the attributes and label rules.
+
+Use [Stephens and Quinn & Tucker](../READINGS.md#week-11) to distinguish a missing record from a naming or display decision. Carry one decision into the existing memo. Submit just the chosen base and its overlay, not the two experiments.
+
+## Fallback
+
+If the elevation service stalls, use `05/baltimore-10m.tif` in the [local GIS kit](../downloads/ges383-fallbacks.zip) for all three lighting tests. This is an unstyled USGS 3DEP extract, EPSG:26985, with horizontal and vertical units in meters. Generate your own contours and hillshades. If your project is elsewhere, keep this example on the terrain sheet only.
+
+If online basemaps fail, compare two styles of one permitted local layer. For example, give different road classes label priority using `01/roads.gpkg`. Do not invent bus stops from street intersections. Build your submitted Base and Print themes over your actual project extent.
+
+## Critique and submission
+
 **Bring:** The basemap with and without your overlay. Ask a partner to find a place and describe the main pattern. Note the first label or feature that distracts them.
 
 **Submit:** Two matched views (base alone and base with your theme), the terrain sheet with three small tests and [one memo](README.md#what-to-bring-and-submit). The pair may share a page if legible. The overlay is a test, not a separately scored final map.

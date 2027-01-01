@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../index.html"> 
+    <a class="nav-link" href="../../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../syllabus/index.html"> 
+    <a class="nav-link" href="../../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../schedule/index.html"> 
+    <a class="nav-link" href="../../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../labs/index.html"> 
+    <a class="nav-link" href="../../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../midterm/index.html"> 
+    <a class="nav-link" href="../../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../project/index.html"> 
+    <a class="nav-link" href="../../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../resources/index.html"> 
+    <a class="nav-link" href="../../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,9 +138,12 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#make-the-basemap" id="toc-make-the-basemap" class="nav-link active" data-scroll-target="#make-the-basemap">Make the basemap</a></li>
+  <li><a href="#studio-whose-landmarks" id="toc-studio-whose-landmarks" class="nav-link" data-scroll-target="#studio-whose-landmarks">Studio: whose landmarks?</a></li>
+  <li><a href="#fallback" id="toc-fallback" class="nav-link" data-scroll-target="#fallback">Fallback</a></li>
+  <li><a href="#critique-and-submission" id="toc-critique-and-submission" class="nav-link" data-scroll-target="#critique-and-submission">Critique and submission</a></li>
   <li><a href="#three-method-checks" id="toc-three-method-checks" class="nav-link" data-scroll-target="#three-method-checks">Three method checks</a></li>
   </ul>
 </nav>
@@ -153,11 +160,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -174,6 +181,19 @@ ul.task-list li input[type="checkbox"] {
 <li>Generalize context such as water, roads, transit and place labels. Save a <strong>Base</strong> theme with only your context and a <strong>Print</strong> theme with your own thematic data above it. Test at both scales. If terrain hides the pattern or suggests a false explanation, omit it from the final base. The sheet still demonstrates the technique.</li>
 </ol>
 <p>If the project is outside the US, largely flat or entirely regional, do the terrain test on a separate small US sample. Use the actual project geography for your two layouts. If your subject layer is not ready, use a safe placeholder over the right extent and arrange a data check before Lab 6.</p>
+</section>
+<section id="studio-whose-landmarks" class="level2">
+<h2 data-anchor-id="studio-whose-landmarks">Studio: whose landmarks?</h2>
+<p>Try the <a href="../../guides/reading/index.html#two-bases-one-question">same-place basemap test</a>. Make one temporary theme that gives priority to major roads and official names. Make another that foregrounds a different geography, such as pedestrian crossings, bus stops or places of care. Use documented features. Keep the subject, scale and extent fixed. Ask a reader to locate the same place on both and check one apparent absence against the attributes and label rules.</p>
+<p>Use <a href="../../readings/index.html#week-11">Stephens and Quinn &amp; Tucker</a> to distinguish a missing record from a naming or display decision. Carry one decision into the existing memo. Submit just the chosen base and its overlay, not the two experiments.</p>
+</section>
+<section id="fallback" class="level2">
+<h2 data-anchor-id="fallback">Fallback</h2>
+<p>If the elevation service stalls, use <code>05/baltimore-10m.tif</code> in the <a href="../../downloads/ges383-fallbacks.zip">local GIS kit</a> for all three lighting tests. This is an unstyled USGS 3DEP extract, EPSG:26985, with horizontal and vertical units in meters. Generate your own contours and hillshades. If your project is elsewhere, keep this example on the terrain sheet only.</p>
+<p>If online basemaps fail, compare two styles of one permitted local layer. For example, give different road classes label priority using <code>01/roads.gpkg</code>. Do not invent bus stops from street intersections. Build your submitted Base and Print themes over your actual project extent.</p>
+</section>
+<section id="critique-and-submission" class="level2">
+<h2 data-anchor-id="critique-and-submission">Critique and submission</h2>
 <p><strong>Bring:</strong> The basemap with and without your overlay. Ask a partner to find a place and describe the main pattern. Note the first label or feature that distracts them.</p>
 <p><strong>Submit:</strong> Two matched views (base alone and base with your theme), the terrain sheet with three small tests and <a href="../../labs/index.html#what-to-bring-and-submit">one memo</a>. The pair may share a page if legible. The overlay is a test, not a separately scored final map.</p>
 </section>
@@ -195,7 +215,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -215,11 +235,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -301,7 +321,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -376,7 +396,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -404,7 +424,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -428,7 +448,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -468,7 +488,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -594,7 +614,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -604,17 +624,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

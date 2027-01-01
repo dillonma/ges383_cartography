@@ -23,6 +23,12 @@ Read the short section on [the Swinging Bridge in Maryland DNR’s account of th
 5. **Find the river.** Look at the rasters alone. Now add `river.geojson` and `crossings.geojson`. Label the points using `name`. Where does the line go through cells you would not have called water? Try the line on and off. If you keep it, distinguish it from the water class in the key and use it the same way in both frames. It traces a course, not a width.
 6. **Hold the comparison still.** Save two map themes in the Layers panel, one for each raster with the same overlays. In Print Layout, make a map frame and duplicate it. In each frame’s Item Properties, choose Follow map theme and select the appropriate theme. Keep the frame sizes, extent, scale and orientation identical. Label the cell sizes. Check the exported PDF at reading size: can someone follow the comparison without you?
 
+## Fallback
+
+If GDAL Warp is unavailable, use `check_50m.tif` from the [Patapsco ZIP](../downloads/ges383-patapsco.zip) for full credit. Identify it in the credit block. Check one 5 × 5 block of the fine grid against its coarse cell and explain why the most frequent category, rather than the mean of the codes, is meaningful. Style both grids yourself. No online basemap is needed.
+
+If the history page is unavailable, use this source note: earlier suspension footbridges let Orange Grove residents cross the Patapsco to work in the flour mill on the Baltimore County side. The mill burned in 1905. Credit [Maryland DNR, “The Swinging Bridge”](https://dnr.maryland.gov/publiclands/Pages/central/PatapscoValley/Avalon/Historic-Sites.aspx). Do not date the present bridge from this account.
+
 ## What goes on the page
 
 - **A title and paired maps.** Show the Swinging Bridge and Thomas Viaduct, a shared key and a scale bar. Use an open-licensed typeface. A landscape letter or A4 page is enough.
@@ -30,6 +36,10 @@ Read the short section on [the Swinging Bridge in Maryland DNR’s account of th
 - **A short credit block.** Include your name, year of land cover, the 5 × 5 mode method and the [WorldCover credit](READ_ME.txt). Credit Maryland DNR for the history, the two point sources and Census TIGER/Line if shown. Label this a student interpretation, not a trail guide. The study window includes land outside the park. The points are approximate and say nothing about access or safety.
 
 Submit **one page only**. No lab memo, separate critique submission, field visit or public posting. This project is independent of the [March 10 final-project proposal](../final_project_spec.md#proposal). You can reuse a comparison technique without choosing a park for the final.
+
+## Resubmission
+
+If you submitted on time, you may resubmit the one-page PDF **once, within one week of return**. The two scores out of five are averaged. If feedback arrives before March 22, the week starts March 22. Nothing is due over spring break. See the [syllabus](../SYLLABUS.md#submitting-and-revising-work).
 
 ## Studio dates
 

@@ -25,6 +25,10 @@ The [two Baltimore layouts](course_outline.md) show what we mean by a cartograph
 
 ## Working files
 
+- [Complete reading list](READINGS.md): assigned selections and open alternatives by meeting
+- [Reading a map before making one](guides/reading_maps.md): two Du Bois plates and a test of competing basemaps
+- [Local GIS kit](downloads/ges383-fallbacks.zip) and [offline web starter](downloads/ges383-offline-web.zip): follow each [lab’s fallback instructions](labs/README.md#if-a-tool-or-service-fails)
+
 - [`guides/`](guides/): step-by-step techniques
   - [The city's shape in the legend](guides/city_in_the_legend.md)
   - [Highlighting with an inverted polygon fill](guides/inverted_polygon_fill.md)

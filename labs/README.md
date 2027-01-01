@@ -4,7 +4,7 @@
 
 Six labs at 7.5 course points each. The first four are common exercises. Do them in order, but don't try to make every method fit your final question. The last two build the basemap and working web page for that question.
 
-The [mid-term project](../midterm/README.md) is separate: one Patapsco Valley panel, February 26 to March 12. Use its own five-point rubric, not the lab memo or critique requirements below.
+The [mid-term project](../midterm/README.md) is separate: one Patapsco Valley panel, February 26 to March 12. It uses its own five-point rubric and the same [one-time revision policy](../SYLLABUS.md#submitting-and-revising-work) as the labs.
 
 | Lab | Assigned | Critique | Due | Keep for later |
 |:--|:--|:--|:--|:--|
@@ -14,6 +14,12 @@ The [mid-term project](../midterm/README.md) is separate: one Patapsco Valley pa
 | [4. Multivariate maps and cartograms](lab04_multivariate_and_cartograms.md) | Mar 29 | Apr 7 | Apr 12 | A key someone else can read and a claim you can defend |
 | [5. Terrain and project basemap](lab05_terrain_and_basemap.md) | Apr 12 | Apr 21 | Apr 26 | Your actual basemap and the start of your print draft |
 | [6. Tiles for the web](lab06_tiles_for_the_web.md) | Apr 19 | Apr 28 (Part A) | May 3 | Your actual web draft |
+
+## If a tool or service fails
+
+Download the [local GIS kit](../downloads/ges383-fallbacks.zip) and [offline web starter](../downloads/ges383-offline-web.zip) before you need them. Unzip first. The numbered folders match the labs. Keep the original [studio kit](../downloads/ges383-studio.zip) too. Each **Fallback** section explains what changes and what to keep doing. Use the same rubric. Identify the substitute and one consequence in your existing caption or memo, not a separate report.
+
+[1: QuickOSM](lab01_layout_hierarchy_type.md#fallback) · [2: Join](lab02_choropleths_in_series.md#fallback) · [3: Footprints](lab03_counting_people_and_things.md#fallback) · [4: Cartogram](lab04_multivariate_and_cartograms.md#fallback) · [5: Elevation](lab05_terrain_and_basemap.md#fallback) · [6: Tiles and web](lab06_tiles_for_the_web.md#fallback) · [Mid-term: Warp](../midterm/README.md#fallback)
 
 ## What to bring and submit
 

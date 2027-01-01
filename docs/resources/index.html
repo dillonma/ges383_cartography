@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../syllabus/index.html"> 
+    <a class="nav-link" href="../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../schedule/index.html"> 
+    <a class="nav-link" href="../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../labs/index.html"> 
+    <a class="nav-link" href="../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../midterm/index.html"> 
+    <a class="nav-link" href="../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../project/index.html"> 
+    <a class="nav-link" href="../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link active" href="../resources/index.html" aria-current="page"> 
+    <a class="nav-link active" href="../resources/index.html" aria-current="page">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,9 +138,11 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
-  <li><a href="#baltimore-in-qgis" id="toc-baltimore-in-qgis" class="nav-link active" data-scroll-target="#baltimore-in-qgis">Baltimore in QGIS</a></li>
+  <li><a href="#readings-and-studio-exercises" id="toc-readings-and-studio-exercises" class="nav-link active" data-scroll-target="#readings-and-studio-exercises">Readings and studio exercises</a></li>
+  <li><a href="#if-a-tool-or-service-fails" id="toc-if-a-tool-or-service-fails" class="nav-link" data-scroll-target="#if-a-tool-or-service-fails">If a tool or service fails</a></li>
+  <li><a href="#baltimore-in-qgis" id="toc-baltimore-in-qgis" class="nav-link" data-scroll-target="#baltimore-in-qgis">Baltimore in QGIS</a></li>
   <li><a href="#maryland-tracts-and-acs-estimates" id="toc-maryland-tracts-and-acs-estimates" class="nav-link" data-scroll-target="#maryland-tracts-and-acs-estimates">Maryland tracts and ACS estimates</a></li>
   <li><a href="#patapsco-valley-land-cover" id="toc-patapsco-valley-land-cover" class="nav-link" data-scroll-target="#patapsco-valley-land-cover">Patapsco Valley land cover</a></li>
   <li><a href="#from-print-to-web" id="toc-from-print-to-web" class="nav-link" data-scroll-target="#from-print-to-web">From print to web</a></li>
@@ -156,11 +162,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -168,6 +174,19 @@ ul.task-list li input[type="checkbox"] {
 
 <p><a href="../downloads/ges383-studio.zip" class="primary-action">Download the studio kit</a> <a href="../downloads/ges383-web.zip" class="next-action">Web starter only</a></p>
 <p>Unzip the kit. In QGIS 4.4.0, open <code>data/legend_and_mask_demo.qgz</code> without moving it away from <code>baltimore.gpkg</code>. Choose <strong>Project &gt; Layouts</strong>. Look at the outline first and the shaded version second. Follow one group of tracts across the northwest city line.</p>
+<section id="readings-and-studio-exercises" class="level2">
+<h2 data-anchor-id="readings-and-studio-exercises">Readings and studio exercises</h2>
+<p>Use the <a href="../readings/index.html">weekly reading list</a> for passages and alternatives. In <a href="../guides/reading/index.html">Reading a map before making one</a>, study Du Bois’s Georgia pair and city–rural spiral, then test what changes when you switch basemaps.</p>
+</section>
+<section id="if-a-tool-or-service-fails" class="level2">
+<h2 data-anchor-id="if-a-tool-or-service-fails">If a tool or service fails</h2>
+<p>Download these before an outage. Follow the <a href="../labs/index.html#if-a-tool-or-service-fails">Fallback section for your lab</a> for the comparison you still need to make.</p>
+<ul>
+<li><a href="../downloads/ges383-fallbacks.zip">Local GIS kit</a>: streets, water, alternate join files, building outlines, cartogram geometry, HOLC areas, elevation and vector tiles. <a href="../data/index.html#local-alternatives">Credits and limits</a>.</li>
+<li><a href="../downloads/ges383-offline-web.zip">Offline web starter</a>: local MapLibre library, worker and sample data. Run it on a local server.</li>
+<li><a href="../downloads/ges383-patapsco.zip">Patapsco ZIP</a>: the <a href="../midterm/index.html#fallback">mid-term fallback</a> is included with the original grids.</li>
+</ul>
+</section>
 <section id="baltimore-in-qgis" class="level2">
 <h2 data-anchor-id="baltimore-in-qgis">Baltimore in QGIS</h2>
 <ul>
@@ -192,7 +211,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="credits-and-use" class="level2">
 <h2 data-anchor-id="credits-and-use">Credits and use</h2>
-<p>Course materials © Dillon Mahmoudi, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>. Code is also available under the MIT license. Read the <a href="../downloads/license.txt">complete terms</a> and the <a href="../data/index.html#terms">data credits</a>. Assigned chapters stay on Blackboard.</p>
+<p>The site serves Source Sans Pro locally under the <a href="../assets/source-sans-pro-license.txt">SIL Open Font License</a>. Use open-licensed faces for your maps. In the campus labs, check that the font you chose is installed before exporting.</p>
+<p>Course materials © Dillon Mahmoudi, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>. Code is also available under the MIT license. Read the <a href="../downloads/license.txt">complete terms</a> and the <a href="../data/index.html#terms">data credits</a>. Third-party images, data, software and readings keep their own terms.</p>
 
 
 </section>
@@ -202,7 +222,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -222,11 +242,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -308,7 +328,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -383,7 +403,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -411,7 +431,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -435,7 +455,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -475,7 +495,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -601,7 +621,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -611,17 +631,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

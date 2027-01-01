@@ -14,6 +14,22 @@ Where does a dot put a household? Compare three views of **one count** in a smal
 
 If a tract has a positive count and no eligible footprint, mark it as unallocated and report the count. Never assign the full tract total to each building. For one tract, show count, dot value, dots drawn and rounding difference. Flag any unallocated total separately. A roof is not evidence of a renter.
 
+## Studio: where does the eye stop?
+
+Trace [Du Bois’s spiral](../guides/reading_maps.md#the-spiral) before reading the numbers. Try its combination of a strong accent and a number placed beside the mark on one circle. Ask which comparison the reader remembers and which they can verify. Keep area proportional. A spiral is not a fourth required map or a way to locate households.
+
+## Fallback
+
+If GeoParquet or OSM fails, use `03/footprints.gpkg` in the [local GIS kit](../downloads/ges383-fallbacks.zip). Filter your joined tract layer with the following expression. Use the same subset for all three panels, then intersect, dissolve and rejoin as above.
+
+```text
+"GEOID" IN ('24510040100','24510040200','24510110100','24510110200')
+```
+
+Credit [Open Baltimore, Buildings Footprint](https://data.baltimorecity.gov/maps/buildings-footprint). The City warns that comprehensive review is dated. Treat these outlines as a historical proxy, not evidence that a building still stands or contains housing. If you lack a saved join, start with [Lab 2’s alternate inputs](lab02_choropleths_in_series.md#fallback).
+
+## Critique and submission
+
 **Bring:** The circles, unconstrained dots and a footprint test for one tract. Ask a reader what they think a dot locates.
 
 **Submit:** One page with three panels at a shared extent and scale, keys and a short caption with your check, plus [one memo](README.md#what-to-bring-and-submit). Use a sufficiently large page or a smaller study area if the dots merge.

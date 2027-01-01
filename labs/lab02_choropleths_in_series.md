@@ -20,6 +20,16 @@ Use `tracts` and `city_legal` in [baltimore.gpkg](../data/README.md). Map `pct_b
 
 Keep class swatches rectangular. Use [the city's shape](../guides/city_in_the_legend.md) only for the boundary. Duplicate the map frame. Apply an [inverted polygon fill](../guides/inverted_polygon_fill.md) to just one view. Use separate map themes or lock styles so the first view stays unchanged. Keep data, breaks, scale and extent identical. Tell readers how to read colors under the gray.
 
+## Studio: what can a pair show?
+
+Read [Du Bois’s Georgia pair](../guides/reading_maps.md#two-georgias) from one year to the next. Those colors encode counts. What claim would change if you called them percentages? In a scratch layout offset your Baltimore frames diagonally and anchor each with a direct heading. Try one shared key. Have a partner find the same tract twice, then choose between this and a level pair. Retain your accessible sequential ramp. Georgia compares dates; Baltimore compares framing, not population change.
+
+## Fallback
+
+If the Maryland GeoPackage will not open, extract folder `02` of the [local GIS kit](../downloads/ges383-fallbacks.zip). Add `md_tracts.fgb` and drag `acs_counts.csv` into QGIS with its `.csvt` alongside it. Check that `GEOID` and `geoid` are text and the eight measures are numeric, then [do both join checks](../data/README.md#join-once-and-keep-the-result). Save your own joined copy. Page 2 uses the separate `baltimore.gpkg` in the [studio kit](../downloads/ges383-studio.zip).
+
+## Critique and submission
+
 **Bring:** All three classifications and at least the unmasked city/county frame. Ask a partner to locate the same tract across the classifications.
 
 **Submit:** Two pages of maps and [one memo](README.md#what-to-bring-and-submit). Include the join checks and one comparison of estimates and uncertainty in captions or prose.

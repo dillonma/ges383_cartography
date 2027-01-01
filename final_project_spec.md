@@ -63,6 +63,8 @@ If a download fails, the units don't fit or sharing would expose someone, change
 
 Give the review to your partner. Submit the review and your decision on Blackboard by the end of class. Each row earns 1 for complete evidence, 0.5 for partial and 0 for missing. If you can't join the exchange, contact me for a partner or sample map. You are graded on your own work, not your partner's availability.
 
+For the existing misreading prompt, try hiding the subject or changing zoom. Which place can you still find, and whose landmark has disappeared? Consider an edit to the base rather than to the data colors. You can also try a [direct label or paired layout](guides/reading_maps.md) if it helps the comparison.
+
 ## Final maps and portfolio
 
 **Start of the [scheduled gallery](SCHEDULE.md#finals-map-gallery) · 20 points.** Use one landing page. A plain page with descriptive links is enough. Submit its working URL or a private ZIP on Blackboard. In the ZIP, put `index.html` at the top level and include all permitted local files and a short note on how to start the site. Check a freshly extracted copy or a signed-out browser. Do not submit a repository edit screen.

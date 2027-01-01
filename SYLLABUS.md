@@ -18,7 +18,7 @@ Look at the [two Baltimore maps](course_outline.md). In one, you can follow a ba
 
 We'll learn cartography by making choices like this in QGIS and putting the results in front of other people. A map of households who rent might help an organizer decide where to knock on doors. It tells us little about who owns the buildings, sets the rents or does the work of keeping those homes livable. Sometimes the most important design decision is to change the subject of the map.
 
-We'll read critical, feminist and Black geographers alongside cartographers. When we study color, we'll ask what it means to make one population the darkest thing on the page. When we make tiles, we'll trace whose labor puts a street on a supposedly free basemap. Your job is to show how an answer changes the map you make.
+We'll read critical, feminist and Black geographers alongside cartographers. With [W. E. B. Du Bois and the Atlanta University team](guides/reading_maps.md), we'll ask how a pair of maps could challenge a racist account of Black life. We'll try their use of space, lettering and color, then test where the comparison breaks down. When we make tiles, we'll trace whose labor puts a street on a supposedly free basemap and which places disappear at the next zoom. Your job is to show how an answer changes the map you make.
 
 ## What you will learn
 
@@ -60,7 +60,8 @@ You do not need to buy a book, typeface, software license or web hosting. Use a 
 
 - **Week 1:** [QGIS 4.4](https://qgis.org/download/) (4.4.0 in Sondheim 007 and 001), a plain text editor and a GitHub account for the repository exercises. Download and unzip the course files; keep the [demo project and GeoPackage](data/README.md) together. Start your own portfolio folder. Do not turn on public hosting just to submit a lab.
 - **In studio:** We'll add QuickOSM, qgis2web, GeoParquet Downloader, Bivariate Renderer, cartogram3 and QGIS2VectorTiles as we need them. Use open-licensed fonts. Check color in the QGIS preview. We'll practice GeoPackage, GeoJSON, XYZ and PMTiles, and try GeoParquet, FlatGeobuf and cloud-hosted elevation where they're useful. You can adapt the [provided web page](web_template/README.md).
-- **Assigned chapters on Blackboard:** Slocum, McMaster, Kessler and Howard, Thematic Cartography and Geovisualization (4th ed., CRC Press); Brewer, Designing Better Maps: A Guide for GIS Users (2nd ed., Esri Press). Readings and links appear [with each class](SCHEDULE.md). Optional means optional.
+- **Reading list:** Use the [weekly guide](READINGS.md) for selections, links and alternatives. The [schedule](SCHEDULE.md) says when to read. For books and subscription articles, check Blackboard or the library. If access fails, use the listed alternative and let me know. Do not buy a text or pay for an article.
+- **Offline work:** Keep the [local GIS kit and web starter](labs/README.md#if-a-tool-or-service-fails) with your course files. Each lab and the mid-term have a Fallback section. An equivalent workflow earns the same credit.
 - **Keep handy:** [Axis Maps Cartography Guide](https://www.axismaps.com/guide), [Data Feminism](https://data-feminism.mitpress.mit.edu/) and the [QGIS user manual](https://docs.qgis.org/4.4/en/docs/user_manual/). Graser and Peterson's QGIS Map Design (2nd ed., Locate Press) is a useful extra reference.
 
 ## Grading
@@ -90,7 +91,7 @@ Each percentage point is one point out of 100 for the semester. You must complet
 
 - **When and where:** Submit on Blackboard by the start of class on the listed date unless an activity or brief specifies otherwise. Bring drafts ready to open. The final portfolio is due at the start of our gallery. Use Eastern time. I'll announce changes on Blackboard and update the schedule; follow the most recent announcement if they differ.
 - **Extensions and late work:** Ask before the deadline if you need more time. If something unexpected prevents that, contact me as soon as you can. Without advance permission, late assignments lose one letter grade per day. Approved accommodations apply.
-- **Lab revision:** You may resubmit an on-time lab once, within one week of its return. The lab grade is the average of the two scores. Improving an older piece for the portfolio does not reopen its lab grade.
+- **Lab and mid-term revision:** You may resubmit each on-time lab and the on-time mid-term project once, within one week of its return. The grade for that assignment is the average of the original and revised scores. For the mid-term, the week starts on March 22 or the date feedback is returned, whichever is later. Nothing is due over spring break. Improving an older piece for the portfolio does not reopen its lab grade.
 - **Sharing is your decision:** Use GitHub Pages for public work or submit the same working site privately as a ZIP on Blackboard, with instructions to open it. Both earn the same credit. A pseudonym is fine. Tell me if access to a platform is a barrier. Never put sensitive data, restricted files or keys in a public repository, even temporarily.
 
 ## Authorship and care

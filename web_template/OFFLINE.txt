@@ -1,0 +1,17 @@
+GES 383 | Offline MapLibre starter
+
+Unzip first. In this folder run: python -m http.server 8000 --bind 127.0.0.1
+Open http://127.0.0.1:8000/ in a WebGL-capable browser. Do not double-click
+index.html. The starter uses local data and local JavaScript. Keep the lib
+folder and licenses when copying. This is an untiled demonstration; add your
+own XYZ basemap and safe thematic layer following the Lab 6 instructions.
+https://dillonma.github.io/ges383_cartography/web/
+
+Library: MapLibre GL JS 6.23.1, BSD-3-Clause and bundled notices in lib/LICENSE.txt.
+https://github.com/maplibre/maplibre-gl-js/tree/v6.23.1
+Data: U.S. Census Bureau. 2024 tract boundaries, 2020-24 ACS B02001 and
+Baltimore City legal boundary (TIGERweb). Generalized teaching subset.
+https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_24_tract_500k.zip
+https://api.census.gov/data/2024/acs/acs5/groups/B02001.html
+https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1
+Course code and content: see LICENSE.

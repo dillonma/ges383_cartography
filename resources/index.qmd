@@ -6,6 +6,18 @@ title: "Data and guides"
 
 Unzip the kit. In QGIS 4.4.0, open `data/legend_and_mask_demo.qgz` without moving it away from `baltimore.gpkg`. Choose **Project > Layouts**. Look at the outline first and the shaded version second. Follow one group of tracts across the northwest city line.
 
+## Readings and studio exercises
+
+Use the [weekly reading list](../readings/index.qmd) for passages and alternatives. In [Reading a map before making one](../guides/reading/index.qmd), study Du Bois’s Georgia pair and city–rural spiral, then test what changes when you switch basemaps.
+
+## If a tool or service fails
+
+Download these before an outage. Follow the [Fallback section for your lab](../labs/index.qmd#if-a-tool-or-service-fails) for the comparison you still need to make.
+
+- [Local GIS kit](../downloads/ges383-fallbacks.zip): streets, water, alternate join files, building outlines, cartogram geometry, HOLC areas, elevation and vector tiles. [Credits and limits](../data/index.qmd#local-alternatives).
+- [Offline web starter](../downloads/ges383-offline-web.zip): local MapLibre library, worker and sample data. Run it on a local server.
+- [Patapsco ZIP](../downloads/ges383-patapsco.zip): the [mid-term fallback](../midterm/index.qmd#fallback) is included with the original grids.
+
 ## Baltimore in QGIS
 
 - [Compare the layouts](../comparison/index.qmd). What work does the city line do in a regional map?
@@ -29,4 +41,6 @@ In [Lab 5](../labs/lab05/index.qmd), save separate Base and Print themes. In [La
 
 ## Credits and use
 
-Course materials © Dillon Mahmoudi, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Code is also available under the MIT license. Read the [complete terms](../downloads/license.txt) and the [data credits](../data/index.qmd#terms). Assigned chapters stay on Blackboard.
+The site serves Source Sans Pro locally under the [SIL Open Font License](../assets/source-sans-pro-license.txt). Use open-licensed faces for your maps. In the campus labs, check that the font you chose is installed before exporting.
+
+Course materials © Dillon Mahmoudi, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Code is also available under the MIT license. Read the [complete terms](../downloads/license.txt) and the [data credits](../data/index.qmd#terms). Third-party images, data, software and readings keep their own terms.

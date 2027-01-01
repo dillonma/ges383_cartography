@@ -1,0 +1,64 @@
+GES 383 | Local alternatives for QGIS 4.4.0
+
+Extract the entire ZIP. Use the folder matching your lab. These are inputs,
+not finished layouts. Name the substitute, what it changes and its source
+in your existing credit block or memo. Do not include private information.
+
+01 | Baltimore City roads and area water, NAD83 / Maryland, meters (EPSG:26985).
+Use FULLNAME and MTFCC. TIGER roads are not a sidewalk or safe-route network.
+Choose an interior neighborhood; these files stop at the city boundary.
+U.S. Census Bureau, 2024 TIGER/Line, public domain, reprojected, fields selected.
+https://www2.census.gov/geo/tiger/TIGER2024/ROADS/tl_2024_24510_roads.zip
+https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_24510_areawater.zip
+
+02 | Maryland tracts (FlatGeobuf) and unjoined ACS counts (CSV).
+Keep the CSVT next to the CSV. Load as a table with no geometry. Use
+GEOID and geoid as text, not the row numbers. The ACS margins are counts.
+U.S. Census Bureau, 2024 cartographic boundaries and 2020-2024 ACS 5-year
+tables B25003 and B08201. Same rows and fields as the course GeoPackage.
+https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_24_tract_500k.zip
+https://api.census.gov/data/2024/acs/acs5/groups/B25003.html
+https://api.census.gov/data/2024/acs/acs5/groups/B08201.html
+
+03 | Baltimore City, Buildings Footprint, Open Baltimore. Approximate building
+outlines, not addresses, actual occupants, tenure or a current survey. The
+City warns this layer has not been comprehensively reviewed since 2010.
+Use only tracts 24510040100, 24510040200, 24510110100 and 24510110200.
+Features intersecting (-76.632,39.284,-76.602,39.312), reprojected to
+EPSG:26985, geometry repaired, source record ID retained as foot_id.
+https://data.baltimorecity.gov/maps/buildings-footprint
+https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/buildings/FeatureServer/0
+https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8
+
+04 | Unstyled cartogram3 4.0.2 geometry: join by text GEOID. Same Census inputs
+as 02. Twenty Baltimore tracts with positive households and centroids in
+(-76.635,39.282,-76.602,39.314). Densified to 45 m before deformation.
+Weight: households (B08201 line 001). Up to 25 iterations, mean area ratio
+threshold 1.10. Approximation only. Check one actual area share against the
+target. Coordinates in the Maryland plane are distorted; NEVER use as real
+locations or distances. Do not use the whole region as your comparison.
+https://plugins.qgis.org/plugins/cartogram3/
+
+04 | March 31, Activity 8 only: holc-baltimore.geojson. Historical, racist
+lending judgments, not descriptions of people or present-day risk. Original
+HOLC records, digitized by Mapping Inequality: Redlining in New Deal America,
+American Panorama, University of Richmond. Robert K. Nelson and team,
+spatial data led by Justin Madron and Riley Champine. Filtered to Baltimore,
+Maryland; all original attributes retained. These data have their OWN terms:
+CC BY-NC 2.5. Credit the project, link the license and note your changes.
+https://dsl.richmond.edu/panorama/redlining/about
+https://dsl.richmond.edu/panorama/redlining/data
+https://dsl.richmond.edu/panorama/redlining/static/mappinginequality.json
+https://creativecommons.org/licenses/by-nc/2.5/
+
+05 | USGS 3DEP, n40w077, 1/3 arc-second, May 7, 2025, public domain.
+Subset projected to EPSG:26985, bilinear interpolation to 10 m cells.
+Horizontal units and elevations in meters. This is not a hillshade.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/historical/n40w077/USGS_13_n40w077_20250507.tif
+
+06 | Local vector test, not your final basemap. Add roads.mbtiles as vector
+tiles in QGIS at z12-14, near -76.617,39.298. Make a matching test raster
+from the roads in folder 01 if your project is elsewhere. Credit the same
+2024 Census source as 01. Make your own project XYZ tiles for Part A.
+
+Course field guide: https://dillonma.github.io/ges383_cartography/data/

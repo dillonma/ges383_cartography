@@ -16,6 +16,16 @@ Compare the area change for one tract with its household count. If a full-region
 
 The March 31 [HOLC exercise](../SCHEDULE.md#week-9-cartograms-and-critical-cartography) is separate in-class practice. No extra redlining layout is due. Think about whose judgment a red “high-high” class might appear to express.
 
+## Fallback
+
+If Bivariate Renderer fails, code each variable 1 to 3 with your recorded breaks. Use nine rules or categorize on `10 * "rent_class" + "vehicle_class"`. State which digit runs along which axis.
+
+If cartogram3 fails even on a small area, add `04/warped.gpkg` from the [local GIS kit](../downloads/ges383-fallbacks.zip). It contains household-weighted shapes for 20 adjoining city tracts and their IDs. Join your original fields by text `GEOID`. On the original side, use **Join attributes by field value** with the warped layer, keeping matches only. Verify 20 unique IDs in each view before calculating breaks. Use the same nine styles on both. Credit the supplied geometry and limit your claim to this area.
+
+For one tract compare its share of the 20 tracts’ households with its share of total warped area in EPSG:26985. Use those two numbers to check the approximation. Do not read distances from the result.
+
+## Critique and submission
+
 **Bring:** A keyed bivariate map and a cartogram test. Ask someone to identify a high-share, low-share combination without coaching.
 
 **Submit:** One page with both panels, the shared key and a caption, plus [one memo](README.md#what-to-bring-and-submit).

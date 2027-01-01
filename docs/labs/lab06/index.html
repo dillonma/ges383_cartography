@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -93,33 +93,37 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../index.html"> 
+    <a class="nav-link" href="../../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../syllabus/index.html"> 
+    <a class="nav-link" href="../../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../schedule/index.html"> 
+    <a class="nav-link" href="../../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../labs/index.html"> 
+    <a class="nav-link" href="../../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../midterm/index.html"> 
+    <a class="nav-link" href="../../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../project/index.html"> 
+    <a class="nav-link" href="../../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../resources/index.html"> 
+    <a class="nav-link" href="../../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,10 +138,12 @@ ul.task-list li input[type="checkbox"] {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#part-a-a-small-working-raster-map" id="toc-part-a-a-small-working-raster-map" class="nav-link active" data-scroll-target="#part-a-a-small-working-raster-map">Part A: A small, working raster map</a></li>
   <li><a href="#part-b-what-changes-with-vector-tiles" id="toc-part-b-what-changes-with-vector-tiles" class="nav-link" data-scroll-target="#part-b-what-changes-with-vector-tiles">Part B: What changes with vector tiles?</a></li>
+  <li><a href="#studio-follow-a-missing-name" id="toc-studio-follow-a-missing-name" class="nav-link" data-scroll-target="#studio-follow-a-missing-name">Studio: follow a missing name</a></li>
+  <li><a href="#fallback" id="toc-fallback" class="nav-link" data-scroll-target="#fallback">Fallback</a></li>
   <li><a href="#submit-once-and-reuse" id="toc-submit-once-and-reuse" class="nav-link" data-scroll-target="#submit-once-and-reuse">Submit once and reuse</a></li>
   <li><a href="#three-method-checks" id="toc-three-method-checks" class="nav-link" data-scroll-target="#three-method-checks">Three method checks</a></li>
   </ul>
@@ -155,11 +161,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -180,7 +186,19 @@ ul.task-list li input[type="checkbox"] {
 <section id="part-b-what-changes-with-vector-tiles" class="level2">
 <h2 data-anchor-id="part-b-what-changes-with-vector-tiles">Part B: What changes with vector tiles?</h2>
 <p>Export just the vector context for that small area with <a href="https://gallpeters.github.io/QGIS2VectorTiles/" target="_blank" rel="noopener noreferrer">QGIS2VectorTiles</a>. Inspect its PMTiles archive in the generated viewer. Compare one label, line or polygon with the raster version at the same zoom. A hillshade raster does not become a vector layer. Note what the style must redraw.</p>
-<p>If the plugin fails, use QGIS’s <a href="https://docs.qgis.org/4.4/en/docs/user_manual/processing_algs/qgis/vectortiles.html" target="_blank" rel="noopener noreferrer">Write vector tiles (MBTiles)</a> and inspect a feature from the local vector tiles. If a lab machine blocks both, document the error and use a working classmate’s export with credit for the comparison. Your Part A map must still be your own.</p>
+</section>
+<section id="studio-follow-a-missing-name" class="level2">
+<h2 data-anchor-id="studio-follow-a-missing-name">Studio: follow a missing name</h2>
+<p>Return to <a href="../../guides/reading/index.html#two-bases-one-question">your basemap test</a>. Pick one name or line that changes at a zoom threshold. Check the input, QGIS styling, PNG and vector attributes. Can a reader restyle it, or would you need to regenerate the tiles? In the existing memo, connect the result to the <a href="../../readings/index.html#week-13">difference between contributing data and running a service</a>.</p>
+</section>
+<section id="fallback" class="level2">
+<h2 data-anchor-id="fallback">Fallback</h2>
+<ul>
+<li><strong>No plugin or hosting:</strong> Use QGIS’s <a href="https://docs.qgis.org/4.4/en/docs/user_manual/processing_algs/qgis/vectortiles.html" target="_blank" rel="noopener noreferrer">Write vector tiles (MBTiles)</a> and open the archive as a vector tile layer in QGIS. Use XYZ for the web page. No public hosting is required.</li>
+<li><strong>Both vector exporters blocked:</strong> In the <a href="../../downloads/ges383-fallbacks.zip">local GIS kit</a>, add <code>06/roads.mbtiles</code> as vector tiles. Make a small matching raster test from <code>01/roads.gpkg</code> near longitude −76.617, latitude 39.298, zoom 12, 13 or 14. Compare the same line at the same zoom. Credit this Part B test separately. It does not replace Part A.</li>
+<li><strong>No internet or CDN:</strong> Extract the <a href="../../downloads/ges383-offline-web.zip">offline web starter</a>. Keep <code>lib</code> and both licenses, start the local server in <code>START.txt</code> and follow the <a href="../../web/index.html#add-your-xyz-basemap">XYZ instructions</a>. Move your edited data, styles and tiles into that copy. The starter alone has no XYZ tiles. Test with the network off.</li>
+<li><strong>No WebGL or permission to run a local server:</strong> Save the launch error and check your tiles in QGIS. Bring the folder to studio for a test on another machine. A screenshot alone cannot test the interaction.</li>
+</ul>
 <p><strong>Keep the version that works.</strong> A working XYZ page plus the vector comparison can earn full credit. You do not have to host both versions. If <a href="https://docs.protomaps.com/pmtiles/cloud-storage" target="_blank" rel="noopener noreferrer">PMTiles hosting</a> fails, document the test and use XYZ. Private submission is equivalent to public hosting.</p>
 </section>
 <section id="submit-once-and-reuse" class="level2">
@@ -208,7 +226,7 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -228,11 +246,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -314,7 +332,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -389,7 +407,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -417,7 +435,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -441,7 +459,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -481,7 +499,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -607,7 +625,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -617,17 +635,17 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

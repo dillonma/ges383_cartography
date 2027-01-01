@@ -20,7 +20,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 /* CSS for syntax highlighting */
@@ -128,33 +128,37 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../syllabus/index.html"> 
+    <a class="nav-link" href="../syllabus/index.html">
 <span class="menu-text">Syllabus</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../schedule/index.html"> 
+    <a class="nav-link" href="../schedule/index.html">
 <span class="menu-text">Schedule</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../labs/index.html"> 
+    <a class="nav-link" href="../readings/index.html">
+<span class="menu-text">Readings</span></a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../labs/index.html">
 <span class="menu-text">Labs</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../midterm/index.html"> 
+    <a class="nav-link" href="../midterm/index.html">
 <span class="menu-text">Mid-term project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../project/index.html"> 
+    <a class="nav-link" href="../project/index.html">
 <span class="menu-text">Final project</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../resources/index.html"> 
+    <a class="nav-link" href="../resources/index.html">
 <span class="menu-text">Data &amp; guides</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -169,12 +173,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
-   
+
   <ul class="collapse">
   <li><a href="#marylandgpkg" id="toc-marylandgpkg" class="nav-link active" data-scroll-target="#marylandgpkg"><code>maryland.gpkg</code></a></li>
   <li><a href="#patapsco-valley" id="toc-patapsco-valley" class="nav-link" data-scroll-target="#patapsco-valley">Patapsco Valley</a></li>
   <li><a href="#baltimoregpkg" id="toc-baltimoregpkg" class="nav-link" data-scroll-target="#baltimoregpkg"><code>baltimore.gpkg</code></a></li>
   <li><a href="#legend_and_mask_demoqgz" id="toc-legend_and_mask_demoqgz" class="nav-link" data-scroll-target="#legend_and_mask_demoqgz"><code>legend_and_mask_demo.qgz</code></a></li>
+  <li><a href="#local-alternatives" id="toc-local-alternatives" class="nav-link" data-scroll-target="#local-alternatives">Local alternatives</a></li>
   <li><a href="#terms" id="toc-terms" class="nav-link" data-scroll-target="#terms">Terms</a></li>
   <li><a href="#rebuild" id="toc-rebuild" class="nav-link" data-scroll-target="#rebuild">Rebuild</a></li>
   </ul>
@@ -192,11 +197,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
@@ -386,6 +391,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 data-anchor-id="legend_and_mask_demoqgz"><code>legend_and_mask_demo.qgz</code></h2>
 <p>A QGIS 4.4 project with two print layouts: the city’s shape in the legend, and the city highlighted with an inverted polygon fill. Keep it in the same folder as <code>baltimore.gpkg</code>.</p>
 </section>
+<section id="local-alternatives" class="level2">
+<h2 data-anchor-id="local-alternatives">Local alternatives</h2>
+<p>Extract the <a href="../downloads/ges383-fallbacks.zip">local GIS kit</a> beside the studio kit. The numbered folders match the <a href="../labs/index.html#if-a-tool-or-service-fails">fallback instructions in the six briefs</a>. The <a href="../downloads/FALLBACKS.txt">source and transformation log</a> travels inside the ZIP as <code>START.txt</code>. Do not replace working project data without checking units, dates and extent.</p>
+<ul>
+<li><strong>01 and 06:</strong> Baltimore City <a href="https://www2.census.gov/geo/tiger/TIGER2024/ROADS/tl_2024_24510_roads.zip" target="_blank" rel="noopener noreferrer">2024 TIGER/Line roads</a> and <a href="https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_24510_areawater.zip" target="_blank" rel="noopener noreferrer">area water</a>, EPSG:26985. A small vector MBTiles extract of the roads covers central Baltimore at zooms 12–14.</li>
+<li><strong>02 and 03:</strong> The Maryland inputs in separate files, then an <a href="https://data.baltimorecity.gov/maps/buildings-footprint" target="_blank" rel="noopener noreferrer">Open Baltimore building footprint extract</a>. The latter is for the four tracts named in Lab 3 only. A footprint cannot tell you who lives there.</li>
+<li><strong>04:</strong> A 20-tract geometry-only <a href="https://plugins.qgis.org/plugins/cartogram3/" target="_blank" rel="noopener noreferrer">cartogram3</a> run. Join your own fields. Do not use it for distances or for the redlining exercise.</li>
+<li><strong>Activity 8 only:</strong> <code>04/holc-baltimore.geojson</code> contains 60 Baltimore records selected from <a href="https://dsl.richmond.edu/panorama/redlining/data" target="_blank" rel="noopener noreferrer">Mapping Inequality</a>, American Panorama, University of Richmond, <a href="https://dsl.richmond.edu/panorama/redlining/about" target="_blank" rel="noopener noreferrer">Nelson and team</a>. In Single Symbol, set the fill color’s data-defined override to the field <code>fill</code>. Duplicate the layer and categorize by <code>grade</code> using different colors. These are historical appraisers’ judgments, not measures of residents. Credit the project and identify any changes. These spatial data retain <a href="https://creativecommons.org/licenses/by-nc/2.5/" target="_blank" rel="noopener noreferrer">CC BY-NC 2.5</a>.</li>
+<li><strong>05:</strong> <a href="https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/historical/n40w077/USGS_13_n40w077_20250507.tif" target="_blank" rel="noopener noreferrer">USGS 3DEP</a> cropped and resampled to 10 m in EPSG:26985. This is elevation, not shaded relief or the mid-term land-cover grid.</li>
+</ul>
+<p>The <a href="../downloads/ges383-offline-web.zip">offline web starter</a> is separate. It packages MapLibre GL JS with its license and worker. Still serve the folder locally and supply your own tiles. Keep the <a href="../downloads/ges383-patapsco.zip">Patapsco project files</a> separate too.</p>
+</section>
 <section id="terms" class="level2">
 <h2 data-anchor-id="terms">Terms</h2>
 <p>Census Bureau data are in the public domain. Baltimore’s <a href="https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8" target="_blank" rel="noopener noreferrer">Open Data Portal ordinance, § 9-8(b)</a> permits copying, publication, redistribution, modification and reuse of datasets published through Open Baltimore. Credit the City Department of Planning for the neighborhood layer and cite the service you used. Other services, imagery and tiles may have different terms.</p>
@@ -397,6 +414,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_demo_project.py</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_maryland_gpkg.py</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_patapsco.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To rebuild the two additional offline ZIPs, use <a href="../downloads/build_fallbacks.py.txt">build_fallbacks.py</a> in QGIS 4.4.0 Python with the parent of the cartogram3 4.0.2 plugin directory on <code>PYTHONPATH</code>. The first run retrieves data and library files. Review the source notes, extents, license files and feature counts before replacing a teaching release.</p>
 
 
 </section>
@@ -406,7 +424,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -426,11 +444,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -512,7 +530,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -587,7 +605,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -615,7 +633,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -639,7 +657,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -679,7 +697,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -805,7 +823,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>Geography &amp; Environmental Systems · UMBC</p>
-</div>   
+</div>
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -815,17 +833,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="nav-link" href="../schedule/index.html#due-dates">
 <p>Due dates</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../labs/index.html#lab-rubric">
 <p>Lab rubric</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="../project/index.html#final-rubric">
 <p>Final rubric</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>
