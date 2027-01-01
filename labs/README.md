@@ -4,6 +4,8 @@
 
 Six labs at 7.5 course points each. The first four are common exercises. Do them in order, but don't try to make every method fit your final question. The last two build the basemap and working web page for that question.
 
+The [mid-term project](../midterm/README.md) is separate: one Patapsco Valley panel, February 26 to March 12. Use its own five-point rubric, not the lab memo or critique requirements below.
+
 | Lab | Assigned | Critique | Due | Keep for later |
 |:--|:--|:--|:--|:--|
 | [1. Layout, hierarchy and type](lab01_layout_hierarchy_type.md) | Feb 1 | Feb 10 | Feb 15 | Type sheet, outline and a framing decision |

@@ -7,9 +7,9 @@
   --section-size:clamp(1.7rem,1.47rem + .65vw,2.4rem);
   --third-size:clamp(1.28rem,1rem + .54vw,1.62rem);
 }
-body,.navbar,.nav-footer,.sidebar {font-family: "Source Sans Pro", "Segoe UI", sans-serif; color:var(--ink)}
+body,.navbar,.nav-footer,.sidebar {font-family: "Source Sans Pro", "Noto Sans", sans-serif; color:var(--ink)}
 body{font-size:var(--body-size);line-height:1.61}
-h1,h2,h3{font-family:Georgia,"Liberation Serif",serif;font-weight:600;color:var(--ink);text-wrap:balance;letter-spacing:-.023em}
+h1,h2,h3{font-family:"Liberation Serif","Noto Serif",serif;font-weight:600;color:var(--ink);text-wrap:balance;letter-spacing:-.023em}
 h2{font-size:var(--section-size);border-bottom:0;margin-top:2.35rem}
 h3{font-size:var(--third-size)}
 a,.navbar-nav .nav-link.active,#TOC a.nav-link.active {color:var(--green)!important;text-underline-offset:.17em}

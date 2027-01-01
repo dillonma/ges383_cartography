@@ -46,7 +46,7 @@
     "href": "schedule/index.html",
     "title": "Schedule and readings",
     "section": "",
-    "text": "Spring 2027 · Monday lecture and Wednesday lab, 2:30 to 5:00 p.m. · Sondheim 007\nSyllabus · Labs and rubric · Project and rubric · Due dates\nEach week pairs a question with a technique. Do the reading before the meeting where it appears. Bring the map you’re working on to studio. Read, explore and look closely are preparation; optional readings are for going further. The numbered activities happen in class. No separate reading summaries.\nBb = posted to Blackboard. DBM = Brewer, Designing Better Maps. Slocum = Thematic Cartography and Geovisualization. Axis = Axis Maps Cartography Guide. Chapters from DBM and Slocum are on Bb."
+    "text": "Spring 2027 · Monday lecture and Wednesday lab, 2:30 to 5:00 p.m. · Sondheim 007\nSyllabus · Labs and rubric · Mid-term project · Final project and rubric · Due dates\nEach week pairs a question with a technique. Do the reading before the meeting where it appears. Bring the map you’re working on to studio. Read, explore and look closely are preparation; optional readings are for going further. The numbered activities happen in class. No separate reading summaries.\nBb = posted to Blackboard. DBM = Brewer, Designing Better Maps. Slocum = Thematic Cartography and Geovisualization. Axis = Axis Maps Cartography Guide. Chapters from DBM and Slocum are on Bb."
   },
   {
     "objectID": "schedule/index.html#course-sequence",
@@ -60,7 +60,7 @@
     "href": "schedule/index.html#due-dates",
     "title": "Schedule and readings",
     "section": "Due dates",
-    "text": "Due dates\nWork is due on Blackboard at the start of class unless noted. Bring drafts to critique; the lab grade is for the finished work. See how critique is scored. If dates change, follow the latest Blackboard announcement.\n\n\n\nDate\nDue\n\n\n\n\nMon Feb 8\nMap Object 1\n\n\nWed Feb 10\nLab 1 draft\n\n\nMon Feb 15\nLab 1: Layout and type\n\n\nMon Feb 22\nMap Object 2\n\n\nWed Mar 3\nLab 2 draft\n\n\nMon Mar 8\nLab 2: Choropleths\n\n\nWed Mar 10\nProject proposal\n\n\nMon Mar 22\nMap Object 3\n\n\nWed Mar 24\nLab 3 draft\n\n\nMon Mar 29\nLab 3: Counting\n\n\nMon Apr 5\nProject studio: bring a rough map, no upload or grade\n\n\nWed Apr 7\nLab 4 draft\n\n\nMon Apr 12\nLab 4: Multivariate maps, Map Object 4\n\n\nWed Apr 21\nLab 5 draft\n\n\nMon Apr 26\nLab 5: Project basemap\n\n\nWed Apr 28\nLab 6, Part A draft critique\n\n\nMon May 3\nLab 6: Web map and project print draft. Use the same web page for both. Review in class.\n\n\nFinal exam slot, May 11 to 17\nRevised print and web maps, memo and portfolio at the start of the gallery"
+    "text": "Due dates\nWork is due on Blackboard at the start of class unless noted. Bring drafts to critique; the lab grade is for the finished work. See how critique is scored. If dates change, follow the latest Blackboard announcement.\n\n\n\nDate\nDue\n\n\n\n\nMon Feb 8\nMap Object 1\n\n\nWed Feb 10\nLab 1 draft\n\n\nMon Feb 15\nLab 1: Layout and type\n\n\nMon Feb 22\nMap Object 2\n\n\nWed Mar 3\nLab 2 draft\n\n\nMon Mar 8\nLab 2: Choropleths\n\n\nWed Mar 10\nProject proposal\n\n\nFri Mar 12\nMid-term project: Patapsco Valley visitor panel due on Blackboard at 2:30 p.m. Eastern. No class.\n\n\nMon Mar 22\nMap Object 3\n\n\nWed Mar 24\nLab 3 draft\n\n\nMon Mar 29\nLab 3: Counting\n\n\nMon Apr 5\nProject studio: bring a rough map, no upload or grade\n\n\nWed Apr 7\nLab 4 draft\n\n\nMon Apr 12\nLab 4: Multivariate maps, Map Object 4\n\n\nWed Apr 21\nLab 5 draft\n\n\nMon Apr 26\nLab 5: Project basemap\n\n\nWed Apr 28\nLab 6, Part A draft critique\n\n\nMon May 3\nLab 6: Web map and project print draft. Use the same web page for both. Review in class.\n\n\nFinal exam slot, May 11 to 17\nRevised print and web maps, memo and portfolio at the start of the gallery"
   },
   {
     "objectID": "schedule/index.html#part-1-foundations-of-map-design",
@@ -74,7 +74,7 @@
     "href": "schedule/index.html#part-2-statistical-and-thematic-mapping",
     "title": "Schedule and readings",
     "section": "Part 2: Statistical and thematic mapping",
-    "text": "Part 2: Statistical and thematic mapping\n\nWeek 5: Data for thematic maps\nQuestion: What did the count decide before you opened the file?\nMon Feb 22. Enumeration units, the census and ACS, margins of error, and normalization.\n\nRead: Bb, Monmonier, How to Lie with Maps, selected chapter\nIn class: study Du Bois’s 1900 charts and maps, Library of Congress. What account of Black life does the choice of comparison make possible?\nMap Object 2 due: a thematic map that you think misleads\n\nWed Feb 24. Classification: equal interval, quantile, natural breaks, and standard deviation.\n\nRead: Slocum, chapter on data classification\nStudio: join ACS counts to Maryland tracts. Find an unmatched ID and distinguish a missing value from zero.\nProject clinic: open a possible source. Show a partner the field and geography you would map. No submission.\n\n\n\nWeek 6: Color\nQuestion: What does dark mean, and who does it fall on?\nMon Mar 1. Color theory. Sequential, diverging, and qualitative schemes.\n\nRead: DBM, Ch 7 and Ch 8\nRead: Bb, Brewer, Hatchard, and Harrower, “ColorBrewer in Print”\nOptional: Muth, “Colors for race, ethnicity, and world regions”\nOptional: Crameri et al., “The misuse of colour in science communication”\nOptional: Schloss et al., “Mapping Color to Meaning in Colormap Data Visualizations”\n\nWed Mar 3. Color vision deficiency and accessibility. A first interactive map with qgis2web.\n\nRead: Jenny and Kelso, “Color Design for the Color Vision Impaired”\nMapping Activity 6: Test your map with Color Oracle or the QGIS color-vision preview. Name two classes you can or cannot distinguish.\nLab 2 draft critique\n\n\n\nWeek 7: Counting people and things\nQuestion: Is a person a dot?\nMon Mar 8. Proportional and graduated symbols.\n\nRead: Slocum, chapter on proportional symbol mapping\nRead: Axis, “Proportional Symbols”\nLab 2 due\nLab 3 assigned\n\nWed Mar 10. Dot density and dasymetric mapping. Building footprints from GeoParquet.\n\nOne-page project proposal due\nRead: Slocum, chapter on dot and dasymetric mapping\nMapping Activity 7: Render the same tract with two dot values. Which pattern would you trust a reader to interpret?\n\n\n\nSpring Break: March 14 to 21\nNo class or submission. Keep the first version of your Lab 3 maps for the critique after break.\n\n\nWeek 8: Multivariate mapping\nQuestion: Does crossing two variables explain anything?\nMon Mar 22. Bivariate and multivariate maps.\n\nRead: Slocum, chapter on multivariate mapping\nRead: Stevens, “Bivariate Choropleth Maps: A How-to Guide”\nMap Object 3 due: a bivariate or multivariate map\n\nWed Mar 24. Studio: building a bivariate choropleth. Reading FlatGeobuf from a URL.\n\nLab 3 draft critique\nReturn to your proposal with feedback. Confirm a usable layer or switch to the fallback route before investing in layout.\n\n\n\nWeek 9: Cartograms and critical cartography\nQuestion: Who drew these lines, and what did their colors do?\nMon Mar 29. Cartograms and value-by-alpha maps.\n\nRead: Axis, “Cartograms”\nLab 3 due\nLab 4 assigned\n\nWed Mar 31. Maps, power, and dispossession: redlining in Baltimore.\n\nExplore: Mapping Inequality, Baltimore\nRead: Bb, Bergmann and Morrill, “William Wheeler Bunge: Radical Geographer (1928 to 2013)”\nRead: D’Ignazio, “The Detroit Geographic Expedition and Institute”\nOptional: Maharawal and McElroy, “The Anti-Eviction Mapping Project”\nMapping Activity 8: Recolor a Baltimore Home Owners’ Loan Corporation (HOLC) map using the Mapping Inequality data. Compare your version with the original and identify whose judgment the original colors encode. No second Lab 4 page is due.\nApr 2 is the last day to withdraw from individual courses.\n\n\n\nWeek 10: Feminist, Black, and persuasive cartographies\nQuestion: Who is this map accountable to, and what should it withhold?\nMon Apr 5. Feminist cartography and data feminism.\n\nRead: D’Ignazio and Klein, Data Feminism, Introduction and Ch 1\nRead: Bb, Kelly, “Mapping Bodies, Designing Feminist Icons”\nOptional: Alderman, Inwood, and Bottone on Black counter-mapping\nOptional: McKittrick, “On plantations, prisons, and a black sense of place”\nOptional: Kwan, “Feminist Visualization”\nProject test map: show a rough QGIS view, then change one choice. Ask a partner what changed in their reading. No upload or grade.\n\nWed Apr 7. Persuasion, emotion, and rhetoric. Copying the web template.\n\nRead: Bb, Muehlenhaus, “If Looks Could Kill”\nMapping Activity 9: On the sample page, toggle the mask and rewrite its caption for a different audience. Identify one change you would make to the interaction.\nLab 4 draft critique"
+    "text": "Part 2: Statistical and thematic mapping\n\nWeek 5: Data for thematic maps\nQuestion: What did the count decide before you opened the file?\nMon Feb 22. Enumeration units, the census and ACS, margins of error, and normalization.\n\nRead: Bb, Monmonier, How to Lie with Maps, selected chapter\nIn class: study Du Bois’s 1900 charts and maps, Library of Congress. What account of Black life does the choice of comparison make possible?\nMap Object 2 due: a thematic map that you think misleads\n\nWed Feb 24. Classification: equal interval, quantile, natural breaks, and standard deviation.\n\nRead: Slocum, chapter on data classification\nStudio: join ACS counts to Maryland tracts. Find an unmatched ID and distinguish a missing value from zero.\nProject clinic: open a possible source. Show a partner the field and geography you would map. No submission.\n\nFri Feb 26. The mid-term project opens at 2:30 p.m. Eastern. No class or submission. Download the Patapsco data for Monday. You have two weeks to make one visitor panel.\n\n\nWeek 6: Color\nQuestion: What does dark mean, and who does it fall on?\nMon Mar 1. Color theory. Sequential, diverging, and qualitative schemes.\n\nMid-term studio: read the land-cover codes and design a palette for a visitor at Orange Grove. What does green imply about work in the valley?\nRead: DBM, Ch 7 and Ch 8\nRead: Bb, Brewer, Hatchard, and Harrower, “ColorBrewer in Print”\nOptional: Muth, “Colors for race, ethnicity, and world regions”\nOptional: Crameri et al., “The misuse of colour in science communication”\nOptional: Schloss et al., “Mapping Color to Meaning in Colormap Data Visualizations”\n\nWed Mar 3. Color vision deficiency and accessibility. A first interactive map with qgis2web.\n\nRead: Jenny and Kelso, “Color Design for the Color Vision Impaired”\nMapping Activity 6: Test your park palette with Color Oracle or the QGIS color-vision preview. Name two classes you can or cannot distinguish. Use this check for the mid-term panel.\nLab 2 draft critique\n\n\n\nWeek 7: Counting people and things\nQuestion: Is a person a dot?\nMon Mar 8. Proportional and graduated symbols.\n\nRead: Slocum, chapter on proportional symbol mapping\nRead: Axis, “Proportional Symbols”\nLab 2 due\nLab 3 assigned\nMid-term studio: aggregate 10 m cells to 50 m with Mode in QGIS. Hold map scale and extent fixed. Trace the Patapsco with and without a reference line.\n\nWed Mar 10. Dot density and dasymetric mapping. Building footprints from GeoParquet.\n\nOne-page project proposal due\nRead: Slocum, chapter on dot and dasymetric mapping\nMapping Activity 7: Render the same tract with two dot values. Which pattern would you trust a reader to interpret?\nMid-term studio: ask a visitor to find the river and explain the crossing. Revise the panel. No additional critique grade or upload today.\n\nFri Mar 12. Mid-term project due on Blackboard at 2:30 p.m. Eastern. One PDF page, no memo. No class.\n\n\nSpring Break: March 14 to 21\nNo class or submission. Keep the first version of your Lab 3 maps for the critique after break.\n\n\nWeek 8: Multivariate mapping\nQuestion: Does crossing two variables explain anything?\nMon Mar 22. Bivariate and multivariate maps.\n\nRead: Slocum, chapter on multivariate mapping\nRead: Stevens, “Bivariate Choropleth Maps: A How-to Guide”\nMap Object 3 due: a bivariate or multivariate map\n\nWed Mar 24. Studio: building a bivariate choropleth. Reading FlatGeobuf from a URL.\n\nLab 3 draft critique\nReturn to your proposal with feedback. Confirm a usable layer or switch to the fallback route before investing in layout.\n\n\n\nWeek 9: Cartograms and critical cartography\nQuestion: Who drew these lines, and what did their colors do?\nMon Mar 29. Cartograms and value-by-alpha maps.\n\nRead: Axis, “Cartograms”\nLab 3 due\nLab 4 assigned\n\nWed Mar 31. Maps, power, and dispossession: redlining in Baltimore.\n\nExplore: Mapping Inequality, Baltimore\nRead: Bb, Bergmann and Morrill, “William Wheeler Bunge: Radical Geographer (1928 to 2013)”\nRead: D’Ignazio, “The Detroit Geographic Expedition and Institute”\nOptional: Maharawal and McElroy, “The Anti-Eviction Mapping Project”\nMapping Activity 8: Recolor a Baltimore Home Owners’ Loan Corporation (HOLC) map using the Mapping Inequality data. Compare your version with the original and identify whose judgment the original colors encode. No second Lab 4 page is due.\nApr 2 is the last day to withdraw from individual courses.\n\n\n\nWeek 10: Feminist, Black, and persuasive cartographies\nQuestion: Who is this map accountable to, and what should it withhold?\nMon Apr 5. Feminist cartography and data feminism.\n\nRead: D’Ignazio and Klein, Data Feminism, Introduction and Ch 1\nRead: Bb, Kelly, “Mapping Bodies, Designing Feminist Icons”\nOptional: Alderman, Inwood, and Bottone on Black counter-mapping\nOptional: McKittrick, “On plantations, prisons, and a black sense of place”\nOptional: Kwan, “Feminist Visualization”\nProject test map: show a rough QGIS view, then change one choice. Ask a partner what changed in their reading. No upload or grade.\n\nWed Apr 7. Persuasion, emotion, and rhetoric. Copying the web template.\n\nRead: Bb, Muehlenhaus, “If Looks Could Kill”\nMapping Activity 9: On the sample page, toggle the mask and rewrite its caption for a different audience. Identify one change you would make to the interaction.\nLab 4 draft critique"
   },
   {
     "objectID": "schedule/index.html#part-3-basemaps-and-the-web",
@@ -88,7 +88,7 @@
     "href": "project/index.html",
     "title": "Final project: one question, two maps",
     "section": "",
-    "text": "Course home · Syllabus · Schedule · Labs\nMake one geographic comparison for a reader you can name. Design a page they could read without you, then give them a reason to interact with the same evidence on the web. Bring both to the gallery.\nWork individually. The project is worth 30 of 100 course points: proposal 5, draft and peer review 5, final maps and portfolio 20. The studio checks are for feedback. There is no separate research paper, poster or weekly project journal."
+    "text": "Course home · Syllabus · Schedule · Labs\nMake one geographic comparison for a reader you can name. Design a page they could read without you, then give them a reason to interact with the same evidence on the web. Bring both to the gallery.\nWork individually. The project is worth 30 of 100 course points: proposal 5, draft and peer review 5, final maps and portfolio 20. The studio checks are for feedback. There is no separate research paper, poster or weekly project journal.\nThe March 10 proposal is for this final project. The mid-term park panel is a separate one-page assignment due March 12. It does not set your topic or replace either of your two revised lab selections."
   },
   {
     "objectID": "project/index.html#from-a-topic-to-a-map",
@@ -140,88 +140,221 @@
     "text": "Final maps and portfolio\nStart of the scheduled gallery · 20 points. Use one landing page. A plain page with descriptive links is enough. Submit its working URL or a private ZIP on Blackboard. In the ZIP, put index.html at the top level and include all permitted local files and a short note on how to start the site. Check a freshly extracted copy or a signed-out browser. Do not submit a repository edit screen.\n\nPrint: A one-page PDF exported from QGIS, legible at the page size you chose. Include territory, time, units, a key and credits where a reader can find them.\nWeb: A working version on your own tiled basemap. Give readers a purposeful interaction beyond panning, a readable legend, source information and a short text account of the main comparison. Check a narrow screen and make the key takeaway available without hover or a precise click.\nPortfolio selections: Pick two different labs from Labs 1 to 4. Revise one map or panel from each. One meaningful edit per piece is enough. Caption each with what changed and why. You do not need to resubmit entire labs or their memos.\nMap memo: In 250 to 500 words, explain your answer and its limits. Address the four course questions through concrete choices. Name a decision you borrowed or rejected from an early lab, what a reader misread and how you revised for print or web. A design you decided against can be good evidence.\n\nAt the gallery, show us one comparison and one change you made after a reader tried it. No slides or physical printing required.\n\nFinal rubric\nEach item separated by a semicolon is worth 1 course point. Earn 1 for visible, justified evidence, 0.5 for partial or inconsistent evidence, and 0 when absent or unsupported.\n\n\n\n\n\n\n\n\nCriterion\nPoints\nWhat I should be able to see\n\n\n\n\nGeographic argument\n4\nA question suited to a named audience; a specific comparison anchored in places; appropriate units, measure and geography; an honest limit on what the evidence can establish.\n\n\nPrint design\n4\nA clear reading order; labels legible at intended size; symbols and legend agreeing in units, breaks and missing values; context that supports the subject without obscuring it.\n\n\nWeb design\n4\nAn interaction that answers a reader’s question; a comparison consistent with print or a clearly explained difference; readable controls and key at narrow width; a useful text alternative to the visual comparison.\n\n\nRevision and accountability\n4\nMemo explains an early technique accepted or rejected; a specific response to critique visible in the result; a choice about whose categories or labor the map represents; a defensible decision about omission, uncertainty or circulation.\n\n\nPortfolio and attribution\n4\nWorking, clearly labeled access to the pair and memo; first revised selection with change caption; second revised selection with change caption; credits on both maps and permissions respected throughout.\n\n\nTotal\n20\nPublic and private submissions use the same rubric.\n\n\n\nWhat gets graded once: Lab 5 assesses the context you designed. Lab 6 assesses tile production and testing. May 3 assesses your draft and exchange. The gallery assesses how the revised maps communicate together. For example, Lab 6 asks whether a popup returns the right figure. The final asks whether what you put in that popup helps someone interpret the pattern on the printed map. A working XYZ version earns the same credit as PMTiles. There are no bonus points for extra technology or a public URL."
   },
   {
-    "objectID": "labs/lab05/index.html",
-    "href": "labs/lab05/index.html",
-    "title": "Lab 5: Terrain and your project basemap",
+    "objectID": "labs/lab06/index.html",
+    "href": "labs/lab06/index.html",
+    "title": "Lab 6: Tiles for the web",
     "section": "",
-    "text": "Lab rubric · Project test map · Lab 6\nAssigned Mon Apr 12 · Critique Wed Apr 21 · Due Mon Apr 26\nBring your April 5 thematic layer. Design the context a reader needs to interpret it. A transit rider and a watershed planner could need different maps of the very same block. Decide what your reader needs to locate and what competes with that task."
+    "text": "Lab rubric · Starter and tile instructions · May 3 project review\nAssigned Mon Apr 19 · Part A critique Wed Apr 28 · Due Mon May 3\nMake the working web version of your project from Lab 5. A reader should be able to do something specific, such as inspect uncertainty, compare a count with a share or turn a boundary on and off. Panning alone isn’t the task."
   },
   {
-    "objectID": "labs/lab05/index.html#make-the-basemap",
-    "href": "labs/lab05/index.html#make-the-basemap",
-    "title": "Lab 5: Terrain and your project basemap",
-    "section": "Make the basemap",
-    "text": "Make the basemap\n\nSet the project extent and choose two reading scales. Use a modest area for the tile test. Load a window of elevation from USGS 3DEP or another credited elevation source. Use a projected copy and check horizontal and vertical units.\nCompare hillshades at azimuths 315°, 337.5° and 45° on the same valley. Keep altitude and vertical exaggeration fixed. Check against contours or a stream. Try a tint. On the Activity 10 sheet, record the source, resolution, units, settings, contour interval and one observation per thumbnail.\nGeneralize context such as water, roads, transit and place labels. Save a Base theme with only your context and a Print theme with your own thematic data above it. Test at both scales. If terrain hides the pattern or suggests a false explanation, omit it from the final base. The sheet still demonstrates the technique.\n\nIf the project is outside the US, largely flat or entirely regional, do the terrain test on a separate small US sample. Use the actual project geography for your two layouts. If your subject layer is not ready, use a safe placeholder over the right extent and arrange a data check before Lab 6.\nBring: The basemap with and without your overlay. Ask a partner to find a place and describe the main pattern. Note the first label or feature that distracts them.\nSubmit: Two matched views (base alone and base with your theme), the terrain sheet with three small tests and one memo. The pair may share a page if legible. The overlay is a test, not a separately scored final map."
+    "objectID": "labs/lab06/index.html#part-a-a-small-working-raster-map",
+    "href": "labs/lab06/index.html#part-a-a-small-working-raster-map",
+    "title": "Lab 6: Tiles for the web",
+    "section": "Part A: A small, working raster map",
+    "text": "Part A: A small, working raster map\n\nOn April 19 choose a small test area. After the April 21 critique, export from a copy of the Base theme with your own permitted source layers. Hide the subject and any third-party web tiles. Do not repackage someone else’s tile service.\nRun Generate XYZ tiles (Directory) with 256-pixel tiles. Choose three consecutive zooms that fit your area. Test one level first, then check file count and disk space before extending coverage. Record extent, zooms, file count and total size.\nFollow the starter instructions. Add the tiles beneath a separate, safe thematic layer. Change the geography, title, data fields, key, credits and interaction. Check two known values against QGIS. No Baltimore demo fields or mask should remain unless they fit your question.\n\nBring April 28: A locally served or hosted page and a question for a reader. Try two zooms. Ask the reader to find a place, use the interaction and report one value. Note the first failure."
   },
   {
-    "objectID": "labs/lab05/index.html#three-method-checks",
-    "href": "labs/lab05/index.html#three-method-checks",
-    "title": "Lab 5: Terrain and your project basemap",
+    "objectID": "labs/lab06/index.html#part-b-what-changes-with-vector-tiles",
+    "href": "labs/lab06/index.html#part-b-what-changes-with-vector-tiles",
+    "title": "Lab 6: Tiles for the web",
+    "section": "Part B: What changes with vector tiles?",
+    "text": "Part B: What changes with vector tiles?\nExport just the vector context for that small area with QGIS2VectorTiles. Inspect its PMTiles archive in the generated viewer. Compare one label, line or polygon with the raster version at the same zoom. A hillshade raster does not become a vector layer. Note what the style must redraw.\nIf the plugin fails, use QGIS’s Write vector tiles (MBTiles) and inspect a feature from the local vector tiles. If a lab machine blocks both, document the error and use a working classmate’s export with credit for the comparison. Your Part A map must still be your own.\nKeep the version that works. A working XYZ page plus the vector comparison can earn full credit. You do not have to host both versions. If PMTiles hosting fails, document the test and use XYZ. Private submission is equivalent to public hosting."
+  },
+  {
+    "objectID": "labs/lab06/index.html#submit-once-and-reuse",
+    "href": "labs/lab06/index.html#submit-once-and-reuse",
+    "title": "Lab 6: Tiles for the web",
+    "section": "Submit once and reuse",
+    "text": "Submit once and reuse\n\nLab 6 on Blackboard: One working URL or private site ZIP with a launch note, plus a PDF showing the page at three labeled zooms, one vector comparison detail and one memo. Put settings and test results in captions or the memo.\nProject draft on Blackboard: Your print draft and a reference to that same Lab 6 page. Do the written exchange in class. No extra site, project memo or polished portfolio is due May 3."
+  },
+  {
+    "objectID": "labs/lab06/index.html#three-method-checks",
+    "href": "labs/lab06/index.html#three-method-checks",
+    "title": "Lab 6: Tiles for the web",
     "section": "Three method checks",
-    "text": "Three method checks\n\nElevation source, resolution, units and terrain settings make the lighting comparison reproducible.\nA feature on the ground or a contour check supports the decision to keep, change or remove the terrain.\nTwo scale-dependent choices are identifiable. Base and thematic content can be separated for export without losing needed context.\n\nMemo prompt: Who can orient themselves using the labels and landmarks you kept? Name something you dropped and who might miss it. Explain what a reader saw under different lighting or after you removed the relief.\nFor the project: Save the overlay layout as the start of your print draft. Copy the project for Lab 6. Export only the basemap as tiles; the subject must remain an independent interactive layer. Do not wait for the Lab 5 grade to start your small test."
+    "text": "Three method checks\n\nA bounded XYZ export has recorded settings, file count and size. The subject isn’t baked into the base.\nA vector test compares the same area at a matched zoom, explains one rendering difference and justifies the delivery choice.\nThe page draws your tiles, the independent thematic layer and a meaningful interaction. Two values or categories agree with QGIS across the tested views.\n\nMemo prompt: Trace one feature from the people who made the data through your software and hosting to the reader. Whose labor is easy to miss? What breaks if one dependency disappears, and what could you provide instead?\nFor the gallery: Revise this page from the May 3 reading. Lab 6 assesses the build and test. The final rubric assesses what the revised pair lets a reader understand."
   },
   {
-    "objectID": "labs/lab03/index.html",
-    "href": "labs/lab03/index.html",
-    "title": "Lab 3: Counting people and things",
+    "objectID": "labs/lab04/index.html",
+    "href": "labs/lab04/index.html",
+    "title": "Lab 4: Multivariate maps and cartograms",
     "section": "",
-    "text": "Lab rubric · Data · Schedule\nAssigned Mon Mar 8 · Critique Wed Mar 24 · Due Mon Mar 29\nWhere does a dot put a household? Compare three views of one count in a small group of adjoining Baltimore tracts. Use the Lab 2 joined layer and rented (renter-occupied housing units), or another documented count. Do not map a percentage as a number of dots."
+    "text": "Lab rubric · Data · Week 9\nAssigned Mon Mar 29 · Critique Wed Apr 7 · Due Mon Apr 12\nA transit coalition asks where a high share of renting and a high share of households without a vehicle occur in the same tracts. Does the answer look different if each household, rather than each square kilometer, gets the same amount of space?"
   },
   {
-    "objectID": "labs/lab03/index.html#make-the-comparison",
-    "href": "labs/lab03/index.html#make-the-comparison",
-    "title": "Lab 3: Counting people and things",
+    "objectID": "labs/lab04/index.html#make-the-comparison",
+    "href": "labs/lab04/index.html#make-the-comparison",
+    "title": "Lab 4: Multivariate maps and cartograms",
     "section": "Make the comparison",
-    "text": "Make the comparison\n\nProportional symbols: Scale circle area to the count. Compare two known counts against the size key and check overlap in the densest area.\nDot density: Try two dot values using the same tract totals. Choose one for the layout. Calculate a whole-number dot count for each tract, for example round(\"rented\" / 10.0) for one dot per ten rented units. Place that many random points within each tract. Label what one dot stands for and explain that locations are simulated. Save the point output so your layout doesn’t change every time it redraws.\nDasymetric view: Download a small selection of Overture building footprints with GeoParquet Downloader, or use a local extract of OpenStreetMap buildings from Lab 1. Work in a projected CRS. Intersect eligible footprints with the tracts, then dissolve by tract ID. Join the original count once to each resulting multipart area. Redistribute the same number of dots per tract inside eligible areas, using the same dot value as in view two.\n\nIf a tract has a positive count and no eligible footprint, mark it as unallocated and report the count. Never assign the full tract total to each building. For one tract, show count, dot value, dots drawn and rounding difference. Flag any unallocated total separately. A roof is not evidence of a renter.\nBring: The circles, unconstrained dots and a footprint test for one tract. Ask a reader what they think a dot locates.\nSubmit: One page with three panels at a shared extent and scale, keys and a short caption with your check, plus one memo. Use a sufficiently large page or a smaller study area if the dots merge."
+    "text": "Make the comparison\n\nFrom your Lab 2 join, select Baltimore City and Baltimore County. Calculate both shares. Keep the two denominators explicit. Set aside tracts with no households and tell the reader why. Use the same eligible tracts for both panels.\nMake a bivariate choropleth with Bivariate Renderer, or combine two three-class fields with rule-based styling. Record all breaks. Build a 3 × 3 key with labeled axes, units and plain-language corners. Ask a reader to decode a tract you choose. Do the two percentages describe the same households?\nOn a projected copy, make a continuous cartogram with cartogram3. Resize by households, not by a share. Keep the same nine color assignments. Label a few stable reference places in both panels. State what area represents and omit a conventional distance scale on the cartogram.\n\nCompare the area change for one tract with its household count. If a full-region run fails, use a smaller, contiguous group for both maps and explain the scope. Keep the original geography intact.\nThe March 31 HOLC exercise is separate in-class practice. No extra redlining layout is due. Think about whose judgment a red “high-high” class might appear to express.\nBring: A keyed bivariate map and a cartogram test. Ask someone to identify a high-share, low-share combination without coaching.\nSubmit: One page with both panels, the shared key and a caption, plus one memo."
   },
   {
-    "objectID": "labs/lab03/index.html#three-method-checks",
-    "href": "labs/lab03/index.html#three-method-checks",
-    "title": "Lab 3: Counting people and things",
+    "objectID": "labs/lab04/index.html#three-method-checks",
+    "href": "labs/lab04/index.html#three-method-checks",
+    "title": "Lab 4: Multivariate maps and cartograms",
     "section": "Three method checks",
-    "text": "Three method checks\n\nSymbol area, not radius, is proportional to the count and the key gives reference values.\nThe dot unit, rounding and simulated placement are explained and checked against a tract total.\nFootprints constrain placement without duplicating or silently dropping counts. Exceptions are visible.\n\nMemo prompt: Name a location where the constrained map looks more believable. What assumption about buildings, occupancy or households makes it look that way? Whose housing might that assumption erase?\nFor later: Save one warning about false precision for your April 5 map test. Your project does not need dots."
+    "text": "Three method checks\n\nBoth measures use defensible denominators, matching units of geography and consistent exclusions.\nA reader can recover a tract’s two classes using the key, breaks and axis directions.\nThe cartogram weights area by a count, holds color assignments still and gives a traceable example of a change.\n\nMemo prompt: Name one tract that becomes more prominent. What can you say about that tract but not about a particular renter’s access to a car? What evidence would you need to say more? Explain one choice about color in light of the HOLC exercise.\nFor later: Decide whether a reader of your own project needs a second variable. If it adds confusion rather than insight, leave it out."
   },
   {
-    "objectID": "labs/lab01/index.html",
-    "href": "labs/lab01/index.html",
-    "title": "Lab 1: Layout, hierarchy and type",
+    "objectID": "labs/lab02/index.html",
+    "href": "labs/lab02/index.html",
+    "title": "Lab 2: Choropleths in series",
     "section": "",
-    "text": "Lab rubric · Week 2 · Project\nAssigned Mon Feb 1 · Critique Wed Feb 10 · Due Mon Feb 15\nMake a one-page reference map of a Baltimore neighborhood for someone with a reason to cross its edge. Think of a caregiver walking to a school, a rider changing buses or someone trying to find a public meeting. What should they see first, second and third?"
+    "text": "Lab rubric · Data and field guide · Baltimore comparison\nAssigned Wed Feb 17 · Critique Wed Mar 3 · Due Mon Mar 8\nHow can a tract become “high” on one map and “middle” on another without anyone moving? Hold the data constant. Change one thing at a time."
   },
   {
-    "objectID": "labs/lab01/index.html#make-the-map",
-    "href": "labs/lab01/index.html#make-the-map",
-    "title": "Lab 1: Layout, hierarchy and type",
-    "section": "Make the map",
-    "text": "Make the map\nUse QuickOSM to get streets, buildings, parks or water for your neighborhood plus a margin. Save the layers to a GeoPackage. Use one feature from the neighborhood layer or a boundary you can document and defend. Avoid publishing a layer without clear permission.\n\nWork in Maryland State Plane meters (EPSG:26985). Filter to one neighborhood before making the mask. Keep enough context to see what the boundary cuts through.\nStyle separate copies of that feature as a line and an inverted polygon fill. Shade the outside. Keep the mask out of the key.\nBuild the layout. Make your own legend patch from the projected neighborhood geometry. Simplify a copy only if needed. Use the actual outline for the boundary entry alone, not as the patch for every polygon.\nApply labels by feature class. On your type sheet list the open-licensed face, weight, size, color and placement for each level. Test the smallest label at the final page size. Include OpenStreetMap attribution.\n\nBring: A draft layout with the outline, mask and sample labels. Ask a reader to find one destination and describe the route across the edge before you explain it.\nSubmit: One map page, the type sheet from Activity 4 and one memo. Save the styles and layout for later use."
+    "objectID": "labs/lab02/index.html#page-1-one-measure-three-classifications",
+    "href": "labs/lab02/index.html#page-1-one-measure-three-classifications",
+    "title": "Lab 2: Choropleths in series",
+    "section": "Page 1: One measure, three classifications",
+    "text": "Page 1: One measure, three classifications\nLoad both layers from maryland.gpkg. Join the ACS table to the Maryland polygons using the text tract ID. Keep unmatched features while you check the join. Compare unique IDs, unmatched polygons and unmatched table rows. Inspect one exception before deciding what to do. Save the joined layer for Labs 3 and 4.\nMap renter-occupied units as a share of occupied units, or households with no vehicle available as a share of households. Use the field guide to handle zero denominators. Choose a suitable state projection. Keep the same measure, extent, sequential ramp and number of classes. Vary only the breaks: equal interval, quantiles and natural breaks. Each panel needs its own numeric key. Include a distinct no-data symbol.\nFind a tract that changes class. Report its value and the breaks behind the change. Check a published count and its margin of error for that tract. A count’s margin of error is not the margin of error for a percentage."
   },
   {
-    "objectID": "labs/lab01/index.html#three-method-checks",
-    "href": "labs/lab01/index.html#three-method-checks",
-    "title": "Lab 1: Layout, hierarchy and type",
+    "objectID": "labs/lab02/index.html#page-2-one-classification-two-frames",
+    "href": "labs/lab02/index.html#page-2-one-classification-two-frames",
+    "title": "Lab 2: Choropleths in series",
+    "section": "Page 2: One classification, two frames",
+    "text": "Page 2: One classification, two frames\nUse tracts and city_legal in baltimore.gpkg. Map pct_black for the city and county. Name the ACS race category as published. Show a tract estimate and its pct_black_moe in percentage points. Distinguish a zero from an undefined share.\nKeep class swatches rectangular. Use the city’s shape only for the boundary. Duplicate the map frame. Apply an inverted polygon fill to just one view. Use separate map themes or lock styles so the first view stays unchanged. Keep data, breaks, scale and extent identical. Tell readers how to read colors under the gray.\nBring: All three classifications and at least the unmasked city/county frame. Ask a partner to locate the same tract across the classifications.\nSubmit: Two pages of maps and one memo. Include the join checks and one comparison of estimates and uncertainty in captions or prose."
+  },
+  {
+    "objectID": "labs/lab02/index.html#three-method-checks",
+    "href": "labs/lab02/index.html#three-method-checks",
+    "title": "Lab 2: Choropleths in series",
     "section": "Three method checks",
-    "text": "Three method checks\n\nGeodata cover the route and margin; the intended neighborhood is isolated in the projected layer.\nThe mask highlights that feature and the outline entry uses its geometry without stretching it.\nThe type sheet specifies a hierarchy you actually applied to streets, landmarks and the neighborhood.\n\nMemo prompt: Who drew the line? Name one destination the mask pushes back. What evidence would you need before claiming residents draw the same boundary? Describe one adjustment you made for your reader.\nFor later: Keep a label rule or framing choice. A final map can work better without a mask."
+    "text": "Three method checks\n\nThe join is audited, the denominator is correct and undefined shares are not zeros.\nThree classifications isolate the effect of breaks and make a tract-level change verifiable. The uncertainty has the correct units.\nMatched city/county views isolate the mask; the outline key and note on shaded colors make the difference interpretable.\n\nMemo prompt: Which version would you bring to a regional housing meeting, and which to a city agency? Point to a tract each reader could misread. Explain the choice of projection and what dark means on these maps.\nFor later: Take a tested comparison into the March 10 proposal. You may switch places or datasets."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Cartography",
+    "objectID": "labs/index.html",
+    "href": "labs/index.html",
+    "title": "Labs and grading rubric",
     "section": "",
-    "text": "Spring 2027 · UMBC\n\n\nWhat disappears when you shade everything outside Baltimore City? In QGIS, you’ll make maps for different readers and test how color, type and boundaries change what they see.\nMon & Wed, 2:30 to 5:00 p.m. · Sondheim 007\nStart Lab 1 View the syllabus\n\n\n\n\n  \n    \n    \n  \n  \n    Black or African American alone\n    Share of tract population\n    \n      0 to &lt;20%20 to &lt;40%40 to &lt;60%\n      60 to &lt;80%80 to 100%No residents\n      Baltimore City\n    \n     Shade outside the city\n  \n\nBaltimore City and County. Follow the dark band across the northwest city line. Compare the layouts"
+    "text": "Syllabus · Schedule · Lab rubric · Final project\nSix labs at 7.5 course points each. The first four are common exercises. Do them in order, but don’t try to make every method fit your final question. The last two build the basemap and working web page for that question.\nThe mid-term project is separate: one Patapsco Valley panel, February 26 to March 12. Use its own five-point rubric, not the lab memo or critique requirements below.\nDownload the studio kit · Data and QGIS guides · Web starter"
   },
   {
-    "objectID": "index.html#one-question-two-maps",
-    "href": "index.html#one-question-two-maps",
-    "title": "Cartography",
-    "section": "One question, two maps",
-    "text": "One question, two maps\n\n\nStart with a neighborhood\nMake a reference map for someone crossing a neighborhood boundary. Use the neighborhood’s own outline in the legend.\nGet the QGIS files\n\n\nTest a comparison\nWhere would a tenant group start organizing? Compare the number of rented homes with their share of occupied homes. See which places stand out each time.\nExplore the six labs\n\n\nDesign for print and web\nChoose a reader and a question. Build your basemap in Lab 5 and your web map in Lab 6. Revise the pair after a classmate tries it.\nProject milestones and rubric"
+    "objectID": "labs/index.html#what-to-bring-and-submit",
+    "href": "labs/index.html#what-to-bring-and-submit",
+    "title": "Labs and grading rubric",
+    "section": "What to bring and submit",
+    "text": "What to bring and submit\n\nAt critique: Bring the work in the brief’s “Bring” line. It can be unfinished. Read a peer’s work before hearing the explanation. Leave a specific observation and an edit to try. This is the critique grade, not part of the lab score.\nAt the start of the due date’s class: Submit the listed pages and one 250 to 500 word memo per lab on Blackboard. Combine pages, any specification sheet and memo into a single PDF. Lab 6 adds a site URL or private ZIP. A screen-ready export is enough.\nIn the memo: Use the lab prompt and at least two of the four course questions. They can overlap. Name the data and workflow, point to a specific place on the map and explain a design decision you made or changed. Put numeric checks in a caption or the memo, not in a separate report.\nOn the map: Identify source, date, unit, author and necessary credits. Give the reader a key, scale or orientation where useful. Give each page a short caption or text description of its most important comparison. Avoid relying on hue alone. Open the actual export at reading size.\nAfter feedback: Keep an editable QGIS project with relative paths, data and styles, and save versions rather than overwriting them. The resubmission policy applies to all six labs. Revising two selections for the portfolio is a separate task."
   },
   {
-    "objectID": "index.html#four-questions-for-every-map",
-    "href": "index.html#four-questions-for-every-map",
-    "title": "Cartography",
-    "section": "Four questions for every map",
-    "text": "Four questions for every map\n\nWho or what was counted, by whom, and who is missing?\nWhat does dark mean here, and who does it fall on?\nWhat is outside the outline?\nWho owns the data, the tiles, and the software underneath this map?"
+    "objectID": "labs/index.html#lab-rubric",
+    "href": "labs/index.html#lab-rubric",
+    "title": "Labs and grading rubric",
+    "section": "Lab rubric",
+    "text": "Lab rubric\nEach lab is graded out of 100, converted to 7.5 course points. For example, 84/100 earns 6.3 course points. The same ten checks apply to every lab. The three numbered method checks in each brief specify what counts as evidence for that lab.\n\n\n\n\n\n\n\n\nArea\nPoints\nChecks, 10 points each\n\n\n\n\nMap design\n40\n1. Hierarchy directs attention to the intended comparison. 2. Type and labels are readable at viewing size. 3. Symbol, color and contrast support the data and work beyond hue alone. 4. Layout, context or interaction lets a reader complete the intended task.\n\n\nData and method\n30\n5–7. One score for each of the brief’s three method checks. Demonstrate them in the map, specification sheet, captions or memo.\n\n\nMap memo\n20\n8. Use a specific mapped example to explain a workflow decision or revision. 9. Answer the prompt and address two course questions through a concrete consequence for a reader or a person represented.\n\n\nCraft and attribution\n10\n10. Exports or site open as intended, sources and permissions are clear, and credits, units, key and spelling survive export.\n\n\n\n\nHow each check is scored\n\n\n\n\n\n\n\nScore\nWhat the evidence shows\n\n\n\n\n10\nCorrect and complete. The map or explanation lets a reader verify the decision.\n\n\n8\nThe intended reading works. A minor omission or inconsistency remains.\n\n\n6\nA substantial attempt, but an ambiguity or error changes a plausible reading.\n\n\n3\nA fragment is visible, but the reader cannot verify the decision.\n\n\n0\nNo evidence for this check.\n\n\n\nFor example, a correct percentage layer with one unclear denominator label is different from mapping a count as a rate. I score the first under craft and the second under method. One problem is not an automatic deduction in every row. Good work can use a simple style. You get no extra points for more layers, plugins or a public URL.\nIf something breaks: Save the message, test a smaller area and bring the file to studio. A documented alternate workflow demonstrating the same decision earns the same credit. Use the data guide if a download fails. Don’t upload restricted data to fix a sharing problem."
+  },
+  {
+    "objectID": "guides/mask/index.html",
+    "href": "guides/mask/index.html",
+    "title": "Highlighting a place with an inverted polygon fill",
+    "section": "",
+    "text": "Shade everything outside a polygon so that the polygon stands out.\nTo see a finished version, open data/legend_and_mask_demo.qgz and then Project &gt; Layouts &gt; 2 City highlighted."
+  },
+  {
+    "objectID": "guides/mask/index.html#steps",
+    "href": "guides/mask/index.html#steps",
+    "title": "Highlighting a place with an inverted polygon fill",
+    "section": "Steps",
+    "text": "Steps\n\nAdd the boundary twice. One copy is the outline and appears in the legend. The other is the mask. Name them clearly.\nOrder the layers. Put the outline on top, then the mask, then the data.\nStyle the mask. Open its Symbology and change Single Symbol to Inverted Polygons. Select the fill, choose a gray, set the opacity to about 45 percent, and set the stroke to No Pen.\nStyle the outline. Use a transparent fill and a dark stroke.\nClean up the legend. Remove the mask from the legend. Give the outline the city’s shape.\n\nstyles/ge383_styles.xml has two mask fills to start from. “Mask, shade” is a translucent gray. “Mask, fade” is a translucent white that washes out the surroundings."
+  },
+  {
+    "objectID": "guides/mask/index.html#highlight-one-neighborhood",
+    "href": "guides/mask/index.html#highlight-one-neighborhood",
+    "title": "Highlighting a place with an inverted polygon fill",
+    "section": "Highlight one neighborhood",
+    "text": "Highlight one neighborhood\nThe mask shades whatever is outside the features in its layer. If the layer holds all 279 neighborhoods, only the area outside the city is shaded.\n\nAdd the neighborhoods layer.\nRight-click it, choose Filter, and enter \"name\" = 'Upton'.\nStyle it as an inverted polygon mask.\n\nTo make a series with one map per neighborhood, turn on Atlas in the layout and use neighborhoods as the coverage layer. Then set the mask’s sub renderer to Rule-based, with one rule: $id = @atlas_featureid."
+  },
+  {
+    "objectID": "guides/mask/index.html#what-the-mask-does-to-your-map",
+    "href": "guides/mask/index.html#what-the-mask-does-to-your-map",
+    "title": "Highlighting a place with an inverted polygon fill",
+    "section": "What the mask does to your map",
+    "text": "What the mask does to your map\nIt changes the colors. The gray mixes with everything beneath it, so tracts under the mask no longer match the legend. Either say so on the map or stop asking readers to compare the two areas.\nIt makes an argument. In the 2020 to 2024 American Community Survey, 43 percent of the Black residents of Baltimore City and County live in the county. The mask turns them into background. It also cuts the band of majority-Black tracts that crosses the city’s northwest line.\nBefore you use a mask, answer three questions:\n\nWhat do I want readers to look at?\nWho is under the gray?\nWould my argument survive without the mask?"
+  },
+  {
+    "objectID": "guides/mask/index.html#on-the-web",
+    "href": "guides/mask/index.html#on-the-web",
+    "title": "Highlighting a place with an inverted polygon fill",
+    "section": "On the web",
+    "text": "On the web\nMapLibre has no inverted polygon renderer. The web template gets the same result by drawing the whole world as one polygon and cutting the city out of it as a hole."
+  },
+  {
+    "objectID": "data/index.html",
+    "href": "data/index.html",
+    "title": "Data and field guide",
+    "section": "",
+    "text": "Labs · Syllabus · Baltimore demo\nDownload the studio kit and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems."
+  },
+  {
+    "objectID": "data/index.html#marylandgpkg",
+    "href": "data/index.html#marylandgpkg",
+    "title": "Data and field guide",
+    "section": "maryland.gpkg",
+    "text": "maryland.gpkg\nDownload the Maryland GeoPackage for Lab 2, Lab 3 and Lab 4. It contains polygons and a table, not a finished map. No Census account or API key is needed. Add both layers from the QGIS Browser.\n\n\n\nLayer\nContents\n\n\n\n\nmd_tracts\n1,464 2024 Maryland tract boundaries at 1:500,000, NAD83 geographic coordinates (EPSG:4269). GEOID is text. NAMELSADCO names the county or equivalent.\n\n\nacs_counts\n1,475 rows from the 2020–2024 American Community Survey five-year estimates. geoid is text. No geometry.\n\n\n\n\n\n\nCounts and published count margins of error\nMeaning\nCensus fields\n\n\n\n\noccupied, occupied_moe\nOccupied housing units\nB25003, line 001\n\n\nrented, rented_moe\nRenter-occupied housing units\nB25003, line 003\n\n\nhouseholds, households_moe\nHouseholds\nB08201, line 001\n\n\nno_vehicle, no_vehicle_moe\nHouseholds with no vehicle available\nB08201, line 002\n\n\n\n\nJoin once and keep the result\n\nIn md_tracts &gt; Properties &gt; Joins, add acs_counts. Join field: geoid. Target: GEOID. Select only the eight count and margin fields, not either ID. Enable a custom prefix and leave it empty for the field names below. Do not use fid.\nInspect a known tract. Check unique IDs on both sides. To check unmatched rows in both directions, run Join attributes by field value with each layer as the input in turn. Inspect the unjoinable output, not just the rows remaining on the map. Do not “fix” a mismatch by replacing nulls with zeros.\nExport the joined polygons to a new GeoPackage with a projection you can defend. Do not just assign a new CRS. Reopen that layer and check the fields before removing the join.\nUse Field Calculator to make decimal fields. For renter share use CASE WHEN \"occupied\" &gt; 0 THEN 100.0 * \"rented\" / \"occupied\" END. For the no-vehicle share use CASE WHEN \"households\" &gt; 0 THEN 100.0 * \"no_vehicle\" / \"households\" END. If a field has a prefix, select its actual name in the calculator.\nFor the region, filter the joined layer with left(\"GEOID\", 5) IN ('24510','24005'). For a projected local analysis, EPSG:26985 uses meters. For a public web layer export only permitted fields to GeoJSON in EPSG:4326.\n\nThe counts have sampling error. The supplied 90 percent margins are in units or households, not percentage points. Do not substitute a numerator’s margin for a share’s. The two tables describe tract totals separately: they cannot tell you which renter households have no vehicle.\nRaw Census Bureau tables: tenure and household size by vehicles available. These are large national files. The build script keeps Maryland summary level 140 and converts unavailable count codes to null. It retains table rows that have no matching cartographic polygon."
+  },
+  {
+    "objectID": "data/index.html#patapsco-valley",
+    "href": "data/index.html#patapsco-valley",
+    "title": "Data and field guide",
+    "section": "Patapsco Valley",
+    "text": "Patapsco Valley\nThe mid-term project uses a separate ZIP. Unzip it first. The 6 km by 4.5 km rectangle includes both park and neighboring land. It is neither a park boundary nor a measure of public access.\n\n\n\nFile\nHow to read it\n\n\n\n\npatapsco_10m.tif\nESA WorldCover 2021 v200, a subset resampled by nearest neighbor to EPSG:26985. The cell values are class IDs. Zero means NoData.\n\n\ncheck_50m.tif\nThe same coverage, aggregated by mode in aligned 5 × 5 blocks. Use it to check your Warp output, not as a second year.\n\n\nriver.geojson\nCensus TIGER/Line 2024 hydrography, Baltimore County, clipped to the frame. A line has no measured channel width.\n\n\ncrossings.geojson\nTwo approximate label points in longitude and latitude. The source field gives each reference. Use Maryland DNR for historical interpretation.\n\n\nREAD_ME.txt\nClass codes, source links and the credit to put on your panel.\n\n\n\n© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. The derived grids retain CC BY 4.0. See ESA’s terms and the rebuild script for the subset, projection and aggregation."
+  },
+  {
+    "objectID": "data/index.html#baltimoregpkg",
+    "href": "data/index.html#baltimoregpkg",
+    "title": "Data and field guide",
+    "section": "baltimore.gpkg",
+    "text": "baltimore.gpkg\nFor Lab 1, Lab 2’s second page and the two guides. All layers in this file use Maryland State Plane meters, EPSG:26985.\n\n\n\nLayer\nWhat it is\nSource\n\n\n\n\ntracts\n418 census tracts in Baltimore City and Baltimore County, with total and Black or African American alone population\n2024 cartographic boundaries; 2020-2024 ACS, table B02001\n\n\ncity_legal\nBaltimore City’s legal boundary, harbor included\nCensus TIGERweb\n\n\ncity_shoreline\nBaltimore City, stopping at the shoreline\n2024 cartographic boundaries\n\n\ncounty_shoreline\nBaltimore County, stopping at the shoreline\nSame as above\n\n\nneighborhoods\n279 Neighborhood Statistical Areas, boundaries and names only. These are planning units, not a survey of residents’ identities.\nCity of Baltimore Department of Planning, CityView service used here and Open Baltimore catalog\n\n\n\n\nFields in tracts\n\n\n\n\n\n\n\nField\nMeaning\n\n\n\n\ngeoid\n11-digit census tract ID\n\n\nplace\nBaltimore City or Baltimore County\n\n\npop, pop_moe\nTotal population and its margin of error\n\n\nblack, black_moe\nBlack or African American alone, and its margin of error\n\n\npct_black, pct_black_moe\nPercentage and its margin of error, in percentage points. Blank in two county tracts with no residents\n\n\n\nMargins of error are at the 90 percent confidence level. Some are large. In one city tract the percentage is uncertain by more than 40 points."
+  },
+  {
+    "objectID": "data/index.html#legend_and_mask_demoqgz",
+    "href": "data/index.html#legend_and_mask_demoqgz",
+    "title": "Data and field guide",
+    "section": "legend_and_mask_demo.qgz",
+    "text": "legend_and_mask_demo.qgz\nA QGIS 4.4 project with two print layouts: the city’s shape in the legend, and the city highlighted with an inverted polygon fill. Keep it in the same folder as baltimore.gpkg."
+  },
+  {
+    "objectID": "data/index.html#terms",
+    "href": "data/index.html#terms",
+    "title": "Data and field guide",
+    "section": "Terms",
+    "text": "Terms\nCensus Bureau data are in the public domain. Baltimore’s Open Data Portal ordinance, § 9-8(b) permits copying, publication, redistribution, modification and reuse of datasets published through Open Baltimore. Credit the City Department of Planning for the neighborhood layer and cite the service you used. Other services, imagery and tiles may have different terms."
+  },
+  {
+    "objectID": "data/index.html#rebuild",
+    "href": "data/index.html#rebuild",
+    "title": "Data and field guide",
+    "section": "Rebuild",
+    "text": "Rebuild\nRun these with the Python that comes with QGIS:\npython data_prep/build_baltimore_gpkg.py\npython data_prep/build_demo_project.py\npython data_prep/build_maryland_gpkg.py\npython data_prep/build_patapsco.py"
+  },
+  {
+    "objectID": "comparison/index.html",
+    "href": "comparison/index.html",
+    "title": "What happens at the Baltimore City line?",
+    "section": "",
+    "text": "Course home · Syllabus · Week 2 · Lab 2\nOpen the QGIS demo and its data. Choose Project &gt; Layouts &gt; 1 Outline only. Before you read the legend, point to a pattern. Does it stop at the city line?"
+  },
+  {
+    "objectID": "comparison/index.html#one-outline-two-jobs",
+    "href": "comparison/index.html#one-outline-two-jobs",
+    "title": "What happens at the Baltimore City line?",
+    "section": "One outline, two jobs",
+    "text": "One outline, two jobs\nIn the layout, the boundary locates the city. In the legend, the same geometry identifies the line. The five statistical classes keep ordinary rectangles because they encode values, not places. Compare Figure 1 in Jurjevich and Mahmoudi’s The Ground Rent Machine with this updated example.\nTry making the legend patch. Use Maryland State Plane meters (EPSG:26985). Pasting coordinates in degrees instead changes the proportions. Then compare city_legal with city_shoreline. Which version of the harbor belongs in a map of a legal jurisdiction? What if you’re showing where people live?"
+  },
+  {
+    "objectID": "comparison/index.html#same-tracts-different-foreground",
+    "href": "comparison/index.html#same-tracts-different-foreground",
+    "title": "What happens at the Baltimore City line?",
+    "section": "Same tracts, different foreground",
+    "text": "Same tracts, different foreground\nOpen layout 2 City highlighted. The inverted polygon fill shades the area outside the city. It does not filter out a single tract.\n\n\n\nThe same data and breaks with a gray mask over the county. The band crossing the northwest line is harder to follow. The statistical legend now describes the unshaded part of the map.\n\n\nFollow one tract across the two layouts. Does its color still match its legend entry? If the county remains part of the comparison, try a different line weight, a label or a second view instead of shading it.\nTry the mask on the web and inspect a tract on either side of the line."
+  },
+  {
+    "objectID": "comparison/index.html#check-the-argument",
+    "href": "comparison/index.html#check-the-argument",
+    "title": "What happens at the Baltimore City line?",
+    "section": "Check the argument",
+    "text": "Check the argument\nIn the course GeoPackage, group the tract layer by place and sum the field black. This is the 2020–2024 ACS B02001 estimate for one Census race category, “Black or African American alone.” It is not a count of everyone who identifies as Black.\n\n\n\nTract group\nSum of estimates\n\n\n\n\nBaltimore City\n339,623\n\n\nBaltimore County\n260,785\n\n\nBoth jurisdictions\n600,408\n\n\n\nAbout 43 percent of that combined estimate is in the county. We divided the county sum by the combined sum. We did not average the tract percentages, count dark polygons or measure their area. These are survey estimates, not exact totals.\nA city agency may need to see precisely where its jurisdiction ends. A regional housing coalition may need to see where that line interrupts a pattern. Neither map tells us who sets rents or who has the power to move. What would you need to add, withhold or investigate before making that claim?\nTry it in your own project: Hold the data still and change one decision. Let someone else describe the difference. Save the version that best serves the reader, even if it uses the simpler technique."
   },
   {
     "objectID": "guides/legend/index.html",
@@ -266,214 +399,130 @@
     "text": "Think about it\n\nWhich boundary did you use? The data folder has two versions of the city: one includes the harbor and one stops at the shoreline.\nWho drew that line, and when? What would the legend look like if residents had drawn it?"
   },
   {
-    "objectID": "comparison/index.html",
-    "href": "comparison/index.html",
-    "title": "What happens at the Baltimore City line?",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cartography",
     "section": "",
-    "text": "Course home · Syllabus · Week 2 · Lab 2\nOpen the QGIS demo and its data. Choose Project &gt; Layouts &gt; 1 Outline only. Before you read the legend, point to a pattern. Does it stop at the city line?"
+    "text": "Spring 2027 · UMBC\n\n\nWhat disappears when you shade everything outside Baltimore City? In QGIS, you’ll make maps for different readers and test how color, type and boundaries change what they see.\nMon & Wed, 2:30 to 5:00 p.m. · Sondheim 007\nStart Lab 1 View the syllabus\n\n\n\n\n  \n    \n    \n  \n  \n    Black or African American alone\n    Share of tract population\n    \n      0 to &lt;20%20 to &lt;40%40 to &lt;60%\n      60 to &lt;80%80 to 100%No residents\n      Baltimore City\n    \n     Shade outside the city\n  \n\nBaltimore City and County. Follow the dark band across the northwest city line. Compare the layouts"
   },
   {
-    "objectID": "comparison/index.html#one-outline-two-jobs",
-    "href": "comparison/index.html#one-outline-two-jobs",
-    "title": "What happens at the Baltimore City line?",
-    "section": "One outline, two jobs",
-    "text": "One outline, two jobs\nIn the layout, the boundary locates the city. In the legend, the same geometry identifies the line. The five statistical classes keep ordinary rectangles because they encode values, not places. Compare Figure 1 in Jurjevich and Mahmoudi’s The Ground Rent Machine with this updated example.\nTry making the legend patch. Use Maryland State Plane meters (EPSG:26985). Pasting coordinates in degrees instead changes the proportions. Then compare city_legal with city_shoreline. Which version of the harbor belongs in a map of a legal jurisdiction? What if you’re showing where people live?"
+    "objectID": "index.html#one-question-two-maps",
+    "href": "index.html#one-question-two-maps",
+    "title": "Cartography",
+    "section": "One question, two maps",
+    "text": "One question, two maps\n\n\nStart with a neighborhood\nMake a reference map for someone crossing a neighborhood boundary. Use the neighborhood’s own outline in the legend.\nGet the QGIS files\n\n\nTest a comparison\nWhere would a tenant group start organizing? Compare the number of rented homes with their share of occupied homes. See which places stand out each time.\nExplore the six labs · Mid-term project\n\n\nDesign for print and web\nChoose a reader and a question. Build your basemap in Lab 5 and your web map in Lab 6. Revise the pair after a classmate tries it.\nProject milestones and rubric"
   },
   {
-    "objectID": "comparison/index.html#same-tracts-different-foreground",
-    "href": "comparison/index.html#same-tracts-different-foreground",
-    "title": "What happens at the Baltimore City line?",
-    "section": "Same tracts, different foreground",
-    "text": "Same tracts, different foreground\nOpen layout 2 City highlighted. The inverted polygon fill shades the area outside the city. It does not filter out a single tract.\n\n\n\nThe same data and breaks with a gray mask over the county. The band crossing the northwest line is harder to follow. The statistical legend now describes the unshaded part of the map.\n\n\nFollow one tract across the two layouts. Does its color still match its legend entry? If the county remains part of the comparison, try a different line weight, a label or a second view instead of shading it.\nTry the mask on the web and inspect a tract on either side of the line."
+    "objectID": "index.html#four-questions-for-every-map",
+    "href": "index.html#four-questions-for-every-map",
+    "title": "Cartography",
+    "section": "Four questions for every map",
+    "text": "Four questions for every map\n\nWho or what was counted, by whom, and who is missing?\nWhat does dark mean here, and who does it fall on?\nWhat is outside the outline?\nWho owns the data, the tiles, and the software underneath this map?"
   },
   {
-    "objectID": "comparison/index.html#check-the-argument",
-    "href": "comparison/index.html#check-the-argument",
-    "title": "What happens at the Baltimore City line?",
-    "section": "Check the argument",
-    "text": "Check the argument\nIn the course GeoPackage, group the tract layer by place and sum the field black. This is the 2020–2024 ACS B02001 estimate for one Census race category, “Black or African American alone.” It is not a count of everyone who identifies as Black.\n\n\n\nTract group\nSum of estimates\n\n\n\n\nBaltimore City\n339,623\n\n\nBaltimore County\n260,785\n\n\nBoth jurisdictions\n600,408\n\n\n\nAbout 43 percent of that combined estimate is in the county. We divided the county sum by the combined sum. We did not average the tract percentages, count dark polygons or measure their area. These are survey estimates, not exact totals.\nA city agency may need to see precisely where its jurisdiction ends. A regional housing coalition may need to see where that line interrupts a pattern. Neither map tells us who sets rents or who has the power to move. What would you need to add, withhold or investigate before making that claim?\nTry it in your own project: Hold the data still and change one decision. Let someone else describe the difference. Save the version that best serves the reader, even if it uses the simpler technique."
-  },
-  {
-    "objectID": "data/index.html",
-    "href": "data/index.html",
-    "title": "Data and field guide",
+    "objectID": "labs/lab01/index.html",
+    "href": "labs/lab01/index.html",
+    "title": "Lab 1: Layout, hierarchy and type",
     "section": "",
-    "text": "Labs · Syllabus · Baltimore demo\nDownload the studio kit and extract it before opening the projects. Use a working copy, not your only copy. The two GeoPackages intentionally start in different coordinate systems."
+    "text": "Lab rubric · Week 2 · Project\nAssigned Mon Feb 1 · Critique Wed Feb 10 · Due Mon Feb 15\nMake a one-page reference map of a Baltimore neighborhood for someone with a reason to cross its edge. Think of a caregiver walking to a school, a rider changing buses or someone trying to find a public meeting. What should they see first, second and third?"
   },
   {
-    "objectID": "data/index.html#marylandgpkg",
-    "href": "data/index.html#marylandgpkg",
-    "title": "Data and field guide",
-    "section": "maryland.gpkg",
-    "text": "maryland.gpkg\nDownload the Maryland GeoPackage for Lab 2, Lab 3 and Lab 4. It contains polygons and a table, not a finished map. No Census account or API key is needed. Add both layers from the QGIS Browser.\n\n\n\nLayer\nContents\n\n\n\n\nmd_tracts\n1,464 2024 Maryland tract boundaries at 1:500,000, NAD83 geographic coordinates (EPSG:4269). GEOID is text. NAMELSADCO names the county or equivalent.\n\n\nacs_counts\n1,475 rows from the 2020–2024 American Community Survey five-year estimates. geoid is text. No geometry.\n\n\n\n\n\n\nCounts and published count margins of error\nMeaning\nCensus fields\n\n\n\n\noccupied, occupied_moe\nOccupied housing units\nB25003, line 001\n\n\nrented, rented_moe\nRenter-occupied housing units\nB25003, line 003\n\n\nhouseholds, households_moe\nHouseholds\nB08201, line 001\n\n\nno_vehicle, no_vehicle_moe\nHouseholds with no vehicle available\nB08201, line 002\n\n\n\n\nJoin once and keep the result\n\nIn md_tracts &gt; Properties &gt; Joins, add acs_counts. Join field: geoid. Target: GEOID. Select only the eight count and margin fields, not either ID. Enable a custom prefix and leave it empty for the field names below. Do not use fid.\nInspect a known tract. Check unique IDs on both sides. To check unmatched rows in both directions, run Join attributes by field value with each layer as the input in turn. Inspect the unjoinable output, not just the rows remaining on the map. Do not “fix” a mismatch by replacing nulls with zeros.\nExport the joined polygons to a new GeoPackage with a projection you can defend. Do not just assign a new CRS. Reopen that layer and check the fields before removing the join.\nUse Field Calculator to make decimal fields. For renter share use CASE WHEN \"occupied\" &gt; 0 THEN 100.0 * \"rented\" / \"occupied\" END. For the no-vehicle share use CASE WHEN \"households\" &gt; 0 THEN 100.0 * \"no_vehicle\" / \"households\" END. If a field has a prefix, select its actual name in the calculator.\nFor the region, filter the joined layer with left(\"GEOID\", 5) IN ('24510','24005'). For a projected local analysis, EPSG:26985 uses meters. For a public web layer export only permitted fields to GeoJSON in EPSG:4326.\n\nThe counts have sampling error. The supplied 90 percent margins are in units or households, not percentage points. Do not substitute a numerator’s margin for a share’s. The two tables describe tract totals separately: they cannot tell you which renter households have no vehicle.\nRaw Census Bureau tables: tenure and household size by vehicles available. These are large national files. The build script keeps Maryland summary level 140 and converts unavailable count codes to null. It retains table rows that have no matching cartographic polygon."
+    "objectID": "labs/lab01/index.html#make-the-map",
+    "href": "labs/lab01/index.html#make-the-map",
+    "title": "Lab 1: Layout, hierarchy and type",
+    "section": "Make the map",
+    "text": "Make the map\nUse QuickOSM to get streets, buildings, parks or water for your neighborhood plus a margin. Save the layers to a GeoPackage. Use one feature from the neighborhood layer or a boundary you can document and defend. Avoid publishing a layer without clear permission.\n\nWork in Maryland State Plane meters (EPSG:26985). Filter to one neighborhood before making the mask. Keep enough context to see what the boundary cuts through.\nStyle separate copies of that feature as a line and an inverted polygon fill. Shade the outside. Keep the mask out of the key.\nBuild the layout. Make your own legend patch from the projected neighborhood geometry. Simplify a copy only if needed. Use the actual outline for the boundary entry alone, not as the patch for every polygon.\nApply labels by feature class. On your type sheet list the open-licensed face, weight, size, color and placement for each level. Test the smallest label at the final page size. Include OpenStreetMap attribution.\n\nBring: A draft layout with the outline, mask and sample labels. Ask a reader to find one destination and describe the route across the edge before you explain it.\nSubmit: One map page, the type sheet from Activity 4 and one memo. Save the styles and layout for later use."
   },
   {
-    "objectID": "data/index.html#baltimoregpkg",
-    "href": "data/index.html#baltimoregpkg",
-    "title": "Data and field guide",
-    "section": "baltimore.gpkg",
-    "text": "baltimore.gpkg\nFor Lab 1, Lab 2’s second page and the two guides. All layers in this file use Maryland State Plane meters, EPSG:26985.\n\n\n\nLayer\nWhat it is\nSource\n\n\n\n\ntracts\n418 census tracts in Baltimore City and Baltimore County, with total and Black or African American alone population\n2024 cartographic boundaries; 2020-2024 ACS, table B02001\n\n\ncity_legal\nBaltimore City’s legal boundary, harbor included\nCensus TIGERweb\n\n\ncity_shoreline\nBaltimore City, stopping at the shoreline\n2024 cartographic boundaries\n\n\ncounty_shoreline\nBaltimore County, stopping at the shoreline\nSame as above\n\n\nneighborhoods\n279 Neighborhood Statistical Areas, boundaries and names only. These are planning units, not a survey of residents’ identities.\nCity of Baltimore Department of Planning, CityView service used here and Open Baltimore catalog\n\n\n\n\nFields in tracts\n\n\n\n\n\n\n\nField\nMeaning\n\n\n\n\ngeoid\n11-digit census tract ID\n\n\nplace\nBaltimore City or Baltimore County\n\n\npop, pop_moe\nTotal population and its margin of error\n\n\nblack, black_moe\nBlack or African American alone, and its margin of error\n\n\npct_black, pct_black_moe\nPercentage and its margin of error, in percentage points. Blank in two county tracts with no residents\n\n\n\nMargins of error are at the 90 percent confidence level. Some are large. In one city tract the percentage is uncertain by more than 40 points."
-  },
-  {
-    "objectID": "data/index.html#legend_and_mask_demoqgz",
-    "href": "data/index.html#legend_and_mask_demoqgz",
-    "title": "Data and field guide",
-    "section": "legend_and_mask_demo.qgz",
-    "text": "legend_and_mask_demo.qgz\nA QGIS 4.4 project with two print layouts: the city’s shape in the legend, and the city highlighted with an inverted polygon fill. Keep it in the same folder as baltimore.gpkg."
-  },
-  {
-    "objectID": "data/index.html#terms",
-    "href": "data/index.html#terms",
-    "title": "Data and field guide",
-    "section": "Terms",
-    "text": "Terms\nCensus Bureau data are in the public domain. Baltimore’s Open Data Portal ordinance, § 9-8(b) permits copying, publication, redistribution, modification and reuse of datasets published through Open Baltimore. Credit the City Department of Planning for the neighborhood layer and cite the service you used. Other services, imagery and tiles may have different terms."
-  },
-  {
-    "objectID": "data/index.html#rebuild",
-    "href": "data/index.html#rebuild",
-    "title": "Data and field guide",
-    "section": "Rebuild",
-    "text": "Rebuild\nRun these with the Python that comes with QGIS:\npython data_prep/build_baltimore_gpkg.py\npython data_prep/build_demo_project.py\npython data_prep/build_maryland_gpkg.py"
-  },
-  {
-    "objectID": "guides/mask/index.html",
-    "href": "guides/mask/index.html",
-    "title": "Highlighting a place with an inverted polygon fill",
-    "section": "",
-    "text": "Shade everything outside a polygon so that the polygon stands out.\nTo see a finished version, open data/legend_and_mask_demo.qgz and then Project &gt; Layouts &gt; 2 City highlighted."
-  },
-  {
-    "objectID": "guides/mask/index.html#steps",
-    "href": "guides/mask/index.html#steps",
-    "title": "Highlighting a place with an inverted polygon fill",
-    "section": "Steps",
-    "text": "Steps\n\nAdd the boundary twice. One copy is the outline and appears in the legend. The other is the mask. Name them clearly.\nOrder the layers. Put the outline on top, then the mask, then the data.\nStyle the mask. Open its Symbology and change Single Symbol to Inverted Polygons. Select the fill, choose a gray, set the opacity to about 45 percent, and set the stroke to No Pen.\nStyle the outline. Use a transparent fill and a dark stroke.\nClean up the legend. Remove the mask from the legend. Give the outline the city’s shape.\n\nstyles/ge383_styles.xml has two mask fills to start from. “Mask, shade” is a translucent gray. “Mask, fade” is a translucent white that washes out the surroundings."
-  },
-  {
-    "objectID": "guides/mask/index.html#highlight-one-neighborhood",
-    "href": "guides/mask/index.html#highlight-one-neighborhood",
-    "title": "Highlighting a place with an inverted polygon fill",
-    "section": "Highlight one neighborhood",
-    "text": "Highlight one neighborhood\nThe mask shades whatever is outside the features in its layer. If the layer holds all 279 neighborhoods, only the area outside the city is shaded.\n\nAdd the neighborhoods layer.\nRight-click it, choose Filter, and enter \"name\" = 'Upton'.\nStyle it as an inverted polygon mask.\n\nTo make a series with one map per neighborhood, turn on Atlas in the layout and use neighborhoods as the coverage layer. Then set the mask’s sub renderer to Rule-based, with one rule: $id = @atlas_featureid."
-  },
-  {
-    "objectID": "guides/mask/index.html#what-the-mask-does-to-your-map",
-    "href": "guides/mask/index.html#what-the-mask-does-to-your-map",
-    "title": "Highlighting a place with an inverted polygon fill",
-    "section": "What the mask does to your map",
-    "text": "What the mask does to your map\nIt changes the colors. The gray mixes with everything beneath it, so tracts under the mask no longer match the legend. Either say so on the map or stop asking readers to compare the two areas.\nIt makes an argument. In the 2020 to 2024 American Community Survey, 43 percent of the Black residents of Baltimore City and County live in the county. The mask turns them into background. It also cuts the band of majority-Black tracts that crosses the city’s northwest line.\nBefore you use a mask, answer three questions:\n\nWhat do I want readers to look at?\nWho is under the gray?\nWould my argument survive without the mask?"
-  },
-  {
-    "objectID": "guides/mask/index.html#on-the-web",
-    "href": "guides/mask/index.html#on-the-web",
-    "title": "Highlighting a place with an inverted polygon fill",
-    "section": "On the web",
-    "text": "On the web\nMapLibre has no inverted polygon renderer. The web template gets the same result by drawing the whole world as one polygon and cutting the city out of it as a hole."
-  },
-  {
-    "objectID": "labs/index.html",
-    "href": "labs/index.html",
-    "title": "Labs and grading rubric",
-    "section": "",
-    "text": "Syllabus · Schedule · Lab rubric · Final project\nSix labs at 7.5 course points each. The first four are common exercises. Do them in order, but don’t try to make every method fit your final question. The last two build the basemap and working web page for that question.\nDownload the studio kit · Data and QGIS guides · Web starter"
-  },
-  {
-    "objectID": "labs/index.html#what-to-bring-and-submit",
-    "href": "labs/index.html#what-to-bring-and-submit",
-    "title": "Labs and grading rubric",
-    "section": "What to bring and submit",
-    "text": "What to bring and submit\n\nAt critique: Bring the work in the brief’s “Bring” line. It can be unfinished. Read a peer’s work before hearing the explanation. Leave a specific observation and an edit to try. This is the critique grade, not part of the lab score.\nAt the start of the due date’s class: Submit the listed pages and one 250 to 500 word memo per lab on Blackboard. Combine pages, any specification sheet and memo into a single PDF. Lab 6 adds a site URL or private ZIP. A screen-ready export is enough.\nIn the memo: Use the lab prompt and at least two of the four course questions. They can overlap. Name the data and workflow, point to a specific place on the map and explain a design decision you made or changed. Put numeric checks in a caption or the memo, not in a separate report.\nOn the map: Identify source, date, unit, author and necessary credits. Give the reader a key, scale or orientation where useful. Give each page a short caption or text description of its most important comparison. Avoid relying on hue alone. Open the actual export at reading size.\nAfter feedback: Keep an editable QGIS project with relative paths, data and styles, and save versions rather than overwriting them. The resubmission policy applies to all six labs. Revising two selections for the portfolio is a separate task."
-  },
-  {
-    "objectID": "labs/index.html#lab-rubric",
-    "href": "labs/index.html#lab-rubric",
-    "title": "Labs and grading rubric",
-    "section": "Lab rubric",
-    "text": "Lab rubric\nEach lab is graded out of 100, converted to 7.5 course points. For example, 84/100 earns 6.3 course points. The same ten checks apply to every lab. The three numbered method checks in each brief specify what counts as evidence for that lab.\n\n\n\n\n\n\n\n\nArea\nPoints\nChecks, 10 points each\n\n\n\n\nMap design\n40\n1. Hierarchy directs attention to the intended comparison. 2. Type and labels are readable at viewing size. 3. Symbol, color and contrast support the data and work beyond hue alone. 4. Layout, context or interaction lets a reader complete the intended task.\n\n\nData and method\n30\n5–7. One score for each of the brief’s three method checks. Demonstrate them in the map, specification sheet, captions or memo.\n\n\nMap memo\n20\n8. Use a specific mapped example to explain a workflow decision or revision. 9. Answer the prompt and address two course questions through a concrete consequence for a reader or a person represented.\n\n\nCraft and attribution\n10\n10. Exports or site open as intended, sources and permissions are clear, and credits, units, key and spelling survive export.\n\n\n\n\nHow each check is scored\n\n\n\n\n\n\n\nScore\nWhat the evidence shows\n\n\n\n\n10\nCorrect and complete. The map or explanation lets a reader verify the decision.\n\n\n8\nThe intended reading works. A minor omission or inconsistency remains.\n\n\n6\nA substantial attempt, but an ambiguity or error changes a plausible reading.\n\n\n3\nA fragment is visible, but the reader cannot verify the decision.\n\n\n0\nNo evidence for this check.\n\n\n\nFor example, a correct percentage layer with one unclear denominator label is different from mapping a count as a rate. I score the first under craft and the second under method. One problem is not an automatic deduction in every row. Good work can use a simple style. You get no extra points for more layers, plugins or a public URL.\nIf something breaks: Save the message, test a smaller area and bring the file to studio. A documented alternate workflow demonstrating the same decision earns the same credit. Use the data guide if a download fails. Don’t upload restricted data to fix a sharing problem."
-  },
-  {
-    "objectID": "labs/lab02/index.html",
-    "href": "labs/lab02/index.html",
-    "title": "Lab 2: Choropleths in series",
-    "section": "",
-    "text": "Lab rubric · Data and field guide · Baltimore comparison\nAssigned Wed Feb 17 · Critique Wed Mar 3 · Due Mon Mar 8\nHow can a tract become “high” on one map and “middle” on another without anyone moving? Hold the data constant. Change one thing at a time."
-  },
-  {
-    "objectID": "labs/lab02/index.html#page-1-one-measure-three-classifications",
-    "href": "labs/lab02/index.html#page-1-one-measure-three-classifications",
-    "title": "Lab 2: Choropleths in series",
-    "section": "Page 1: One measure, three classifications",
-    "text": "Page 1: One measure, three classifications\nLoad both layers from maryland.gpkg. Join the ACS table to the Maryland polygons using the text tract ID. Keep unmatched features while you check the join. Compare unique IDs, unmatched polygons and unmatched table rows. Inspect one exception before deciding what to do. Save the joined layer for Labs 3 and 4.\nMap renter-occupied units as a share of occupied units, or households with no vehicle available as a share of households. Use the field guide to handle zero denominators. Choose a suitable state projection. Keep the same measure, extent, sequential ramp and number of classes. Vary only the breaks: equal interval, quantiles and natural breaks. Each panel needs its own numeric key. Include a distinct no-data symbol.\nFind a tract that changes class. Report its value and the breaks behind the change. Check a published count and its margin of error for that tract. A count’s margin of error is not the margin of error for a percentage."
-  },
-  {
-    "objectID": "labs/lab02/index.html#page-2-one-classification-two-frames",
-    "href": "labs/lab02/index.html#page-2-one-classification-two-frames",
-    "title": "Lab 2: Choropleths in series",
-    "section": "Page 2: One classification, two frames",
-    "text": "Page 2: One classification, two frames\nUse tracts and city_legal in baltimore.gpkg. Map pct_black for the city and county. Name the ACS race category as published. Show a tract estimate and its pct_black_moe in percentage points. Distinguish a zero from an undefined share.\nKeep class swatches rectangular. Use the city’s shape only for the boundary. Duplicate the map frame. Apply an inverted polygon fill to just one view. Use separate map themes or lock styles so the first view stays unchanged. Keep data, breaks, scale and extent identical. Tell readers how to read colors under the gray.\nBring: All three classifications and at least the unmasked city/county frame. Ask a partner to locate the same tract across the classifications.\nSubmit: Two pages of maps and one memo. Include the join checks and one comparison of estimates and uncertainty in captions or prose."
-  },
-  {
-    "objectID": "labs/lab02/index.html#three-method-checks",
-    "href": "labs/lab02/index.html#three-method-checks",
-    "title": "Lab 2: Choropleths in series",
+    "objectID": "labs/lab01/index.html#three-method-checks",
+    "href": "labs/lab01/index.html#three-method-checks",
+    "title": "Lab 1: Layout, hierarchy and type",
     "section": "Three method checks",
-    "text": "Three method checks\n\nThe join is audited, the denominator is correct and undefined shares are not zeros.\nThree classifications isolate the effect of breaks and make a tract-level change verifiable. The uncertainty has the correct units.\nMatched city/county views isolate the mask; the outline key and note on shaded colors make the difference interpretable.\n\nMemo prompt: Which version would you bring to a regional housing meeting, and which to a city agency? Point to a tract each reader could misread. Explain the choice of projection and what dark means on these maps.\nFor later: Take a tested comparison into the March 10 proposal. You may switch places or datasets."
+    "text": "Three method checks\n\nGeodata cover the route and margin; the intended neighborhood is isolated in the projected layer.\nThe mask highlights that feature and the outline entry uses its geometry without stretching it.\nThe type sheet specifies a hierarchy you actually applied to streets, landmarks and the neighborhood.\n\nMemo prompt: Who drew the line? Name one destination the mask pushes back. What evidence would you need before claiming residents draw the same boundary? Describe one adjustment you made for your reader.\nFor later: Keep a label rule or framing choice. A final map can work better without a mask."
   },
   {
-    "objectID": "labs/lab04/index.html",
-    "href": "labs/lab04/index.html",
-    "title": "Lab 4: Multivariate maps and cartograms",
+    "objectID": "labs/lab03/index.html",
+    "href": "labs/lab03/index.html",
+    "title": "Lab 3: Counting people and things",
     "section": "",
-    "text": "Lab rubric · Data · Week 9\nAssigned Mon Mar 29 · Critique Wed Apr 7 · Due Mon Apr 12\nA transit coalition asks where a high share of renting and a high share of households without a vehicle occur in the same tracts. Does the answer look different if each household, rather than each square kilometer, gets the same amount of space?"
+    "text": "Lab rubric · Data · Schedule\nAssigned Mon Mar 8 · Critique Wed Mar 24 · Due Mon Mar 29\nWhere does a dot put a household? Compare three views of one count in a small group of adjoining Baltimore tracts. Use the Lab 2 joined layer and rented (renter-occupied housing units), or another documented count. Do not map a percentage as a number of dots."
   },
   {
-    "objectID": "labs/lab04/index.html#make-the-comparison",
-    "href": "labs/lab04/index.html#make-the-comparison",
-    "title": "Lab 4: Multivariate maps and cartograms",
+    "objectID": "labs/lab03/index.html#make-the-comparison",
+    "href": "labs/lab03/index.html#make-the-comparison",
+    "title": "Lab 3: Counting people and things",
     "section": "Make the comparison",
-    "text": "Make the comparison\n\nFrom your Lab 2 join, select Baltimore City and Baltimore County. Calculate both shares. Keep the two denominators explicit. Set aside tracts with no households and tell the reader why. Use the same eligible tracts for both panels.\nMake a bivariate choropleth with Bivariate Renderer, or combine two three-class fields with rule-based styling. Record all breaks. Build a 3 × 3 key with labeled axes, units and plain-language corners. Ask a reader to decode a tract you choose. Do the two percentages describe the same households?\nOn a projected copy, make a continuous cartogram with cartogram3. Resize by households, not by a share. Keep the same nine color assignments. Label a few stable reference places in both panels. State what area represents and omit a conventional distance scale on the cartogram.\n\nCompare the area change for one tract with its household count. If a full-region run fails, use a smaller, contiguous group for both maps and explain the scope. Keep the original geography intact.\nThe March 31 HOLC exercise is separate in-class practice. No extra redlining layout is due. Think about whose judgment a red “high-high” class might appear to express.\nBring: A keyed bivariate map and a cartogram test. Ask someone to identify a high-share, low-share combination without coaching.\nSubmit: One page with both panels, the shared key and a caption, plus one memo."
+    "text": "Make the comparison\n\nProportional symbols: Scale circle area to the count. Compare two known counts against the size key and check overlap in the densest area.\nDot density: Try two dot values using the same tract totals. Choose one for the layout. Calculate a whole-number dot count for each tract, for example round(\"rented\" / 10.0) for one dot per ten rented units. Place that many random points within each tract. Label what one dot stands for and explain that locations are simulated. Save the point output so your layout doesn’t change every time it redraws.\nDasymetric view: Download a small selection of Overture building footprints with GeoParquet Downloader, or use a local extract of OpenStreetMap buildings from Lab 1. Work in a projected CRS. Intersect eligible footprints with the tracts, then dissolve by tract ID. Join the original count once to each resulting multipart area. Redistribute the same number of dots per tract inside eligible areas, using the same dot value as in view two.\n\nIf a tract has a positive count and no eligible footprint, mark it as unallocated and report the count. Never assign the full tract total to each building. For one tract, show count, dot value, dots drawn and rounding difference. Flag any unallocated total separately. A roof is not evidence of a renter.\nBring: The circles, unconstrained dots and a footprint test for one tract. Ask a reader what they think a dot locates.\nSubmit: One page with three panels at a shared extent and scale, keys and a short caption with your check, plus one memo. Use a sufficiently large page or a smaller study area if the dots merge."
   },
   {
-    "objectID": "labs/lab04/index.html#three-method-checks",
-    "href": "labs/lab04/index.html#three-method-checks",
-    "title": "Lab 4: Multivariate maps and cartograms",
+    "objectID": "labs/lab03/index.html#three-method-checks",
+    "href": "labs/lab03/index.html#three-method-checks",
+    "title": "Lab 3: Counting people and things",
     "section": "Three method checks",
-    "text": "Three method checks\n\nBoth measures use defensible denominators, matching units of geography and consistent exclusions.\nA reader can recover a tract’s two classes using the key, breaks and axis directions.\nThe cartogram weights area by a count, holds color assignments still and gives a traceable example of a change.\n\nMemo prompt: Name one tract that becomes more prominent. What can you say about that tract but not about a particular renter’s access to a car? What evidence would you need to say more? Explain one choice about color in light of the HOLC exercise.\nFor later: Decide whether a reader of your own project needs a second variable. If it adds confusion rather than insight, leave it out."
+    "text": "Three method checks\n\nSymbol area, not radius, is proportional to the count and the key gives reference values.\nThe dot unit, rounding and simulated placement are explained and checked against a tract total.\nFootprints constrain placement without duplicating or silently dropping counts. Exceptions are visible.\n\nMemo prompt: Name a location where the constrained map looks more believable. What assumption about buildings, occupancy or households makes it look that way? Whose housing might that assumption erase?\nFor later: Save one warning about false precision for your April 5 map test. Your project does not need dots."
   },
   {
-    "objectID": "labs/lab06/index.html",
-    "href": "labs/lab06/index.html",
-    "title": "Lab 6: Tiles for the web",
+    "objectID": "labs/lab05/index.html",
+    "href": "labs/lab05/index.html",
+    "title": "Lab 5: Terrain and your project basemap",
     "section": "",
-    "text": "Lab rubric · Starter and tile instructions · May 3 project review\nAssigned Mon Apr 19 · Part A critique Wed Apr 28 · Due Mon May 3\nMake the working web version of your project from Lab 5. A reader should be able to do something specific, such as inspect uncertainty, compare a count with a share or turn a boundary on and off. Panning alone isn’t the task."
+    "text": "Lab rubric · Project test map · Lab 6\nAssigned Mon Apr 12 · Critique Wed Apr 21 · Due Mon Apr 26\nBring your April 5 thematic layer. Design the context a reader needs to interpret it. A transit rider and a watershed planner could need different maps of the very same block. Decide what your reader needs to locate and what competes with that task."
   },
   {
-    "objectID": "labs/lab06/index.html#part-a-a-small-working-raster-map",
-    "href": "labs/lab06/index.html#part-a-a-small-working-raster-map",
-    "title": "Lab 6: Tiles for the web",
-    "section": "Part A: A small, working raster map",
-    "text": "Part A: A small, working raster map\n\nOn April 19 choose a small test area. After the April 21 critique, export from a copy of the Base theme with your own permitted source layers. Hide the subject and any third-party web tiles. Do not repackage someone else’s tile service.\nRun Generate XYZ tiles (Directory) with 256-pixel tiles. Choose three consecutive zooms that fit your area. Test one level first, then check file count and disk space before extending coverage. Record extent, zooms, file count and total size.\nFollow the starter instructions. Add the tiles beneath a separate, safe thematic layer. Change the geography, title, data fields, key, credits and interaction. Check two known values against QGIS. No Baltimore demo fields or mask should remain unless they fit your question.\n\nBring April 28: A locally served or hosted page and a question for a reader. Try two zooms. Ask the reader to find a place, use the interaction and report one value. Note the first failure."
+    "objectID": "labs/lab05/index.html#make-the-basemap",
+    "href": "labs/lab05/index.html#make-the-basemap",
+    "title": "Lab 5: Terrain and your project basemap",
+    "section": "Make the basemap",
+    "text": "Make the basemap\n\nSet the project extent and choose two reading scales. Use a modest area for the tile test. Load a window of elevation from USGS 3DEP or another credited elevation source. Use a projected copy and check horizontal and vertical units.\nCompare hillshades at azimuths 315°, 337.5° and 45° on the same valley. Keep altitude and vertical exaggeration fixed. Check against contours or a stream. Try a tint. On the Activity 10 sheet, record the source, resolution, units, settings, contour interval and one observation per thumbnail.\nGeneralize context such as water, roads, transit and place labels. Save a Base theme with only your context and a Print theme with your own thematic data above it. Test at both scales. If terrain hides the pattern or suggests a false explanation, omit it from the final base. The sheet still demonstrates the technique.\n\nIf the project is outside the US, largely flat or entirely regional, do the terrain test on a separate small US sample. Use the actual project geography for your two layouts. If your subject layer is not ready, use a safe placeholder over the right extent and arrange a data check before Lab 6.\nBring: The basemap with and without your overlay. Ask a partner to find a place and describe the main pattern. Note the first label or feature that distracts them.\nSubmit: Two matched views (base alone and base with your theme), the terrain sheet with three small tests and one memo. The pair may share a page if legible. The overlay is a test, not a separately scored final map."
   },
   {
-    "objectID": "labs/lab06/index.html#part-b-what-changes-with-vector-tiles",
-    "href": "labs/lab06/index.html#part-b-what-changes-with-vector-tiles",
-    "title": "Lab 6: Tiles for the web",
-    "section": "Part B: What changes with vector tiles?",
-    "text": "Part B: What changes with vector tiles?\nExport just the vector context for that small area with QGIS2VectorTiles. Inspect its PMTiles archive in the generated viewer. Compare one label, line or polygon with the raster version at the same zoom. A hillshade raster does not become a vector layer. Note what the style must redraw.\nIf the plugin fails, use QGIS’s Write vector tiles (MBTiles) and inspect a feature from the local vector tiles. If a lab machine blocks both, document the error and use a working classmate’s export with credit for the comparison. Your Part A map must still be your own.\nKeep the version that works. A working XYZ page plus the vector comparison can earn full credit. You do not have to host both versions. If PMTiles hosting fails, document the test and use XYZ. Private submission is equivalent to public hosting."
-  },
-  {
-    "objectID": "labs/lab06/index.html#submit-once-and-reuse",
-    "href": "labs/lab06/index.html#submit-once-and-reuse",
-    "title": "Lab 6: Tiles for the web",
-    "section": "Submit once and reuse",
-    "text": "Submit once and reuse\n\nLab 6 on Blackboard: One working URL or private site ZIP with a launch note, plus a PDF showing the page at three labeled zooms, one vector comparison detail and one memo. Put settings and test results in captions or the memo.\nProject draft on Blackboard: Your print draft and a reference to that same Lab 6 page. Do the written exchange in class. No extra site, project memo or polished portfolio is due May 3."
-  },
-  {
-    "objectID": "labs/lab06/index.html#three-method-checks",
-    "href": "labs/lab06/index.html#three-method-checks",
-    "title": "Lab 6: Tiles for the web",
+    "objectID": "labs/lab05/index.html#three-method-checks",
+    "href": "labs/lab05/index.html#three-method-checks",
+    "title": "Lab 5: Terrain and your project basemap",
     "section": "Three method checks",
-    "text": "Three method checks\n\nA bounded XYZ export has recorded settings, file count and size. The subject isn’t baked into the base.\nA vector test compares the same area at a matched zoom, explains one rendering difference and justifies the delivery choice.\nThe page draws your tiles, the independent thematic layer and a meaningful interaction. Two values or categories agree with QGIS across the tested views.\n\nMemo prompt: Trace one feature from the people who made the data through your software and hosting to the reader. Whose labor is easy to miss? What breaks if one dependency disappears, and what could you provide instead?\nFor the gallery: Revise this page from the May 3 reading. Lab 6 assesses the build and test. The final rubric assesses what the revised pair lets a reader understand."
+    "text": "Three method checks\n\nElevation source, resolution, units and terrain settings make the lighting comparison reproducible.\nA feature on the ground or a contour check supports the decision to keep, change or remove the terrain.\nTwo scale-dependent choices are identifiable. Base and thematic content can be separated for export without losing needed context.\n\nMemo prompt: Who can orient themselves using the labels and landmarks you kept? Name something you dropped and who might miss it. Explain what a reader saw under different lighting or after you removed the relief.\nFor the project: Save the overlay layout as the start of your print draft. Copy the project for Lab 6. Export only the basemap as tiles; the subject must remain an independent interactive layer. Do not wait for the Lab 5 grade to start your small test."
+  },
+  {
+    "objectID": "midterm/index.html",
+    "href": "midterm/index.html",
+    "title": "Mid-term project: What can a park map show?",
+    "section": "",
+    "text": "Patapsco Valley State Park · 5 course points · One page in QGIS\nOpens Friday, February 26 at 2:30 p.m. Submit one PDF on Blackboard by Friday, March 12 at 2:30 p.m. Eastern. There’s no Friday meeting. We’ll make the map in four March studios.\nDownload the Patapsco data (ZIP) · Source notes and class codes · Rubric · Schedule"
+  },
+  {
+    "objectID": "midterm/index.html#a-visitor-stops-at-orange-grove",
+    "href": "midterm/index.html#a-visitor-stops-at-orange-grove",
+    "title": "Mid-term project: What can a park map show?",
+    "section": "A visitor stops at Orange Grove",
+    "text": "A visitor stops at Orange Grove\nImagine a visitor looking out from the Swinging Bridge. They can see the river. Can they find it on your land-cover map? Can they tell why people once needed to cross it to get to work?\nDesign an interpretive panel for that visitor. Show the stretch of the Patapsco between Orange Grove and Avalon, Maryland. Make two maps of the same place in 2021, one with 10-meter cells and one with 50-meter cells. A visitor should be able to point to something the coarser grid makes harder to see.\nRead the short section on the Swinging Bridge in Maryland DNR’s account of the historic sites. What would someone miss if every green patch on your map meant “untouched nature”? Give a particular group of people and their work a place on the panel. Distinguish earlier crossings from the bridge a visitor sees today."
+  },
+  {
+    "objectID": "midterm/index.html#make-the-map-in-qgis-4.4.0",
+    "href": "midterm/index.html#make-the-map-in-qgis-4.4.0",
+    "title": "Mid-term project: What can a park map show?",
+    "section": "Make the map in QGIS 4.4.0",
+    "text": "Make the map in QGIS 4.4.0\n\nRead the pixels. Unzip the data. In a new project, add patapsco_10m.tif first and check that the project uses EPSG:26985 (meters). Use Identify Features on several cells. Look up the numbers in the codebook. A larger number does not mean more of anything.\nChoose the colors. In Layer Properties → Symbology, choose Paletted/Unique values, band 1, then Classify. Replace numeric labels with land-cover names. Use a qualitative palette and nearest-neighbor display for the raster. Check contrast in grayscale or a color-vision preview. Use lightness, labels or outlines to carry a distinction color alone might lose.\nMake the second grid. Search the Processing Toolbox for GDAL’s Warp (reproject). Use the 10 m layer as input. Set target CRS to EPSG:26985, resampling to Mode and output resolution to 50. Under Advanced, calculate the output extent from the 10 m layer. Save as a new GeoTIFF. Each 5 × 5 block takes its most common class. Never average these codes: the result could name a class that was never there.\nCheck before designing. Layer Properties → Information should show 600 × 450 cells for the original and 120 × 90 for the new file, with the same outer edges. Check against check_50m.tif. If Warp fails, use that file for full credit and identify it in your credit line. Keep the same label and color for each code in both maps, even if a class drops out.\nFind the river. Look at the rasters alone. Now add river.geojson and crossings.geojson. Label the points using name. Where does the line go through cells you would not have called water? Try the line on and off. If you keep it, distinguish it from the water class in the key and use it the same way in both frames. It traces a course, not a width.\nHold the comparison still. Save two map themes in the Layers panel, one for each raster with the same overlays. In Print Layout, make a map frame and duplicate it. In each frame’s Item Properties, choose Follow map theme and select the appropriate theme. Keep the frame sizes, extent, scale and orientation identical. Label the cell sizes. Check the exported PDF at reading size: can someone follow the comparison without you?"
+  },
+  {
+    "objectID": "midterm/index.html#what-goes-on-the-page",
+    "href": "midterm/index.html#what-goes-on-the-page",
+    "title": "Mid-term project: What can a park map show?",
+    "section": "What goes on the page",
+    "text": "What goes on the page\n\nA title and paired maps. Show the Swinging Bridge and Thomas Viaduct, a shared key and a scale bar. Use an open-licensed typeface. A landscape letter or A4 page is enough.\nA visitor caption, 60 to 100 words total. Point to a specific bend, clearing or crossing. Explain what the larger cells do there in ordinary language. Connect the crossing to a documented part of working life at Orange Grove. Make one design choice that helps a visitor notice that history.\nA short credit block. Include your name, year of land cover, the 5 × 5 mode method and the WorldCover credit. Credit Maryland DNR for the history, the two point sources and Census TIGER/Line if shown. Label this a student interpretation, not a trail guide. The study window includes land outside the park. The points are approximate and say nothing about access or safety.\n\nSubmit one page only. No lab memo, separate critique submission, field visit or public posting. This project is independent of the March 10 final-project proposal. You can reuse a comparison technique without choosing a park for the final."
+  },
+  {
+    "objectID": "midterm/index.html#studio-dates",
+    "href": "midterm/index.html#studio-dates",
+    "title": "Mid-term project: What can a park map show?",
+    "section": "Studio dates",
+    "text": "Studio dates\n\n\n\n\n\n\n\nMeeting\nWork on the panel\n\n\n\n\nMon Mar 1\nRead the land-cover codes, choose a palette and decide what a visitor should notice first.\n\n\nWed Mar 3\nUse Activity 6 to test two colors. Keep the Lab 2 draft critique.\n\n\nMon Mar 8\nMake the 50 m grid and match the frames. Lab 2 is due and Lab 3 begins.\n\n\nWed Mar 10\nAfter the proposal is in, ask a reader to find the river and say what changed. Revise one label or symbol. No extra upload."
+  },
+  {
+    "objectID": "midterm/index.html#mid-term-rubric",
+    "href": "midterm/index.html#mid-term-rubric",
+    "title": "Mid-term project: What can a park map show?",
+    "section": "Mid-term rubric",
+    "text": "Mid-term rubric\nEach row earns 1 for clear evidence, 0.5 for partial evidence or 0 if missing or misleading. The five rows add directly to your course score.\n\n\n\n\n\n\n\nCheck\nWhat earns the point\n\n\n\n\nRaster method\nCorrect categories, 10 m and 50 m grids, and an accurate explanation of mode.\n\n\nFair comparison\nMatched frames, symbols and dates let a visitor isolate the effect of cell size.\n\n\nVisitor design\nA legible key, scale, two labeled crossings and contrast beyond hue let a reader use the panel.\n\n\nReading the landscape\nA place-specific observation about the grid and a sourced account of work at the crossing inform the design.\n\n\nCraft and care\nThe page opens at reading size, credits its sources and separates the study window, reference features and land cover from claims about park access."
   },
   {
     "objectID": "resources/index.html",
@@ -497,6 +546,13 @@
     "text": "Maryland tracts and ACS estimates\nFor Lab 2, add both layers from maryland.gpkg. Read the join instructions before calculating a percentage. Keep the joined layer for Labs 3 and 4."
   },
   {
+    "objectID": "resources/index.html#patapsco-valley-land-cover",
+    "href": "resources/index.html#patapsco-valley-land-cover",
+    "title": "Data and guides",
+    "section": "Patapsco Valley land cover",
+    "text": "Patapsco Valley land cover\nDownload the Patapsco ZIP separately for the mid-term project. Open patapsco_10m.tif first. The field guide explains the category codes, river line, crossing points and 50 m check grid. No account or field visit is needed."
+  },
+  {
     "objectID": "resources/index.html#from-print-to-web",
     "href": "resources/index.html#from-print-to-web",
     "title": "Data and guides",
@@ -515,7 +571,7 @@
     "href": "syllabus/index.html",
     "title": "Syllabus: Statistical and Thematic Cartography",
     "section": "",
-    "text": "Spring 2027 · UMBC · Geography and Environmental Systems · 4 credits\nSchedule and readings · Grading · Labs and rubric · Final project and rubric · Support"
+    "text": "Spring 2027 · UMBC · Geography and Environmental Systems · 4 credits\nSchedule and readings · Grading · Labs and rubric · Mid-term project · Final project and rubric · Support"
   },
   {
     "objectID": "syllabus/index.html#what-does-a-boundary-do",
@@ -529,14 +585,14 @@
     "href": "syllabus/index.html#what-you-will-learn",
     "title": "Syllabus: Statistical and Thematic Cartography",
     "section": "What you will learn",
-    "text": "What you will learn\nBy the gallery you should be able to:\n\nBuild a QGIS project and print layout with a legible hierarchy of type, symbols, color, context and sources. Use real geometry in a legend and an inverted polygon fill when it serves a purpose.\nChoose a projection, extent, unit, denominator and classification. Show what changes under another choice, including where the data are missing or uncertain.\nMake and compare choropleth, proportional symbol, dot density, dasymetric, bivariate and cartogram maps. Explain why you would reject a technique as well as why you would use it.\nDesign a basemap, generalize it across scales, generate raster and vector tiles, and adapt a MapLibre page for an interaction a reader can use.\nIdentify who produced the data and categories, whose interests they serve and who could be harmed by distribution. Revise a map in response to a reader and explain the change."
+    "text": "What you will learn\nBy the gallery you should be able to:\n\nBuild a QGIS project and print layout with a legible hierarchy of type, symbols, color, context and sources. Use real geometry in a legend and an inverted polygon fill when it serves a purpose.\nChoose a projection, extent, unit, denominator and classification. Show what changes under another choice, including where the data are missing or uncertain.\nStyle a categorical raster, change its cell size and explain what a visitor can no longer see at the same map scale.\nMake and compare choropleth, proportional symbol, dot density, dasymetric, bivariate and cartogram maps. Explain why you would reject a technique as well as why you would use it.\nDesign a basemap, generalize it across scales, generate raster and vector tiles, and adapt a MapLibre page for an interaction a reader can use.\nIdentify who produced the data and categories, whose interests they serve and who could be harmed by distribution. Revise a map in response to a reader and explain the change."
   },
   {
     "objectID": "syllabus/index.html#how-we-work",
     "href": "syllabus/index.html#how-we-work",
     "title": "Syllabus: Statistical and Thematic Cartography",
     "section": "How we work",
-    "text": "How we work\nMondays usually start with a reading, a map and a demonstration. Wednesdays are studio: a short exercise, time to make something, then a critique. Read before the meeting listed. Bring your working folder, a backup and a specific question. A broken join is useful material for studio. Show us what you expected and what happened.\nFor critique, let a reader look first without an explanation. Ask what they see and where. A useful comment names a feature, the reading it invites and a change worth testing. You can disagree with the advice. Be ready to say why.\n\nOne question in two media\nThe individual final project is one thematic map designed for print and again for the web. Labs 1 to 4 give everyone comparable problems to work through in Baltimore and Maryland. You can try out different interests without committing to a place in January.\n\n\n\nWhen\nWhat to do\n\n\n\n\nFeb 24\nOpen a possible source in studio. Change your mind if the geography or fields don’t fit.\n\n\nMar 10\nSubmit a one-page proposal with a question, reader and evidence you have inspected.\n\n\nApr 5\nTest a rough map with a classmate. Keep one observation. No submission or grade.\n\n\nApr 12 to May 3\nBuild your project’s basemap in Lab 5 and its working web map in Lab 6. Use the same files.\n\n\nMay 3 and 5\nBring the print draft and Lab 6 page for peer review on May 3. Use May 5 to revise both.\n\n\nFinal exam slot\nShow the revised pair in our gallery and submit your portfolio at the start. See the gallery schedule."
+    "text": "How we work\nMondays usually start with a reading, a map and a demonstration. Wednesdays are studio: a short exercise, time to make something, then a critique. Read before the meeting listed. Bring your working folder, a backup and a specific question. A broken join is useful material for studio. Show us what you expected and what happened.\nFor critique, let a reader look first without an explanation. Ask what they see and where. A useful comment names a feature, the reading it invites and a change worth testing. You can disagree with the advice. Be ready to say why.\n\nMid-term project: a park visitor panel\nFrom February 26 to March 12, make a one-page interpretive panel for Patapsco Valley State Park. Compare the same land cover at 10 and 50 meters. Ask what the colors tell a visitor about the river and what they leave out about the people who crossed it for work. Submit the PDF on Blackboard by Friday, March 12 at 2:30 p.m. Eastern. This is separate from the six labs and your final project. No lab memo or seventh critique.\n\n\nOne question in two media\nThe individual final project is one thematic map designed for print and again for the web. Labs 1 to 4 give everyone comparable problems to work through in Baltimore and Maryland. You can try out different interests without committing to a place in January.\n\n\n\nWhen\nWhat to do\n\n\n\n\nFeb 24\nOpen a possible source in studio. Change your mind if the geography or fields don’t fit.\n\n\nMar 10\nSubmit a one-page proposal with a question, reader and evidence you have inspected.\n\n\nApr 5\nTest a rough map with a classmate. Keep one observation. No submission or grade.\n\n\nApr 12 to May 3\nBuild your project’s basemap in Lab 5 and its working web map in Lab 6. Use the same files.\n\n\nMay 3 and 5\nBring the print draft and Lab 6 page for peer review on May 3. Use May 5 to revise both.\n\n\nFinal exam slot\nShow the revised pair in our gallery and submit your portfolio at the start. See the gallery schedule."
   },
   {
     "objectID": "syllabus/index.html#software-and-readings",
@@ -550,7 +606,7 @@
     "href": "syllabus/index.html#grading",
     "title": "Syllabus: Statistical and Thematic Cartography",
     "section": "Grading",
-    "text": "Grading\nEach percentage point is one point out of 100 for the semester. You must complete all six labs and the final project to pass.\n\n\n\nWork\nCourse weight\nWhat I look for\n\n\n\n\nMapping activities\n15%\nTen short in-class exercises at 1.5 each: a genuine attempt you can show (1) and one observation about the result (0.5).\n\n\nMap objects and lab critiques\n10%\nFour cited map posts at 1 each, plus useful feedback at six lab critiques at 1 each.\n\n\nSix labs\n45%\n7.5 each. Design, data and method, interpretation, and craft.\n\n\nProject proposal\n5%\nA feasible comparison for a specific reader.\n\n\nProject draft and peer review\n5%\nA readable pair, a written critique and a revision decision.\n\n\nFinal maps and portfolio\n20%\nThe revised print and web pair, a short memo and two revised lab pieces.\n\n\nTotal\n100%\nNo extra credit.\n\n\n\nLetter grades: A at 90 or above, B at 80 to below 90, C at 70 to below 80, D at 60 to below 70, F below 60.\nActivities: Show your work in class or post the result and your observation on Blackboard by the end of the meeting. A screenshot, sketch, short note or accessible equivalent is enough. These are experiments. A failed attempt with a good observation can earn full credit.\nMap objects: Before Monday’s class on the four dates listed, post a map, graphic or article to the Blackboard discussion. Identify the maker and cite or link the original (0.5). Write a few sentences pointing to a design decision and how it affects your reading (0.5).\nLab critiques: Bring the draft described in each brief. Give a peer one specific reading of their map (0.5) and one change to test, with a reason (0.5). Leave them a short written or accessible note. Lab 6’s critique is April 28. The May 3 project review counts only in the project grade. If you need another way to participate, contact me to arrange an exchange."
+    "text": "Grading\nEach percentage point is one point out of 100 for the semester. You must complete all six labs and the final project to pass.\n\n\n\nWork\nCourse weight\nWhat I look for\n\n\n\n\nMapping activities\n10%\nTen short in-class exercises at 1 each: a genuine attempt you can show (0.5) and one observation about the result (0.5).\n\n\nMap objects and lab critiques\n10%\nFour cited map posts at 1 each, plus useful feedback at six lab critiques at 1 each.\n\n\nSix labs\n45%\n7.5 each. Design, data and method, interpretation, and craft.\n\n\nMid-term project\n5%\nOne visitor panel: raster method, fair comparison, visitor design, interpretation and care.\n\n\nProject proposal\n5%\nA feasible comparison for a specific reader.\n\n\nProject draft and peer review\n5%\nA readable pair, a written critique and a revision decision.\n\n\nFinal maps and portfolio\n20%\nThe revised print and web pair, a short memo and two revised lab pieces.\n\n\nTotal\n100%\nNo extra credit.\n\n\n\nLetter grades: A at 90 or above, B at 80 to below 90, C at 70 to below 80, D at 60 to below 70, F below 60.\nActivities: Show your work in class or post the result and your observation on Blackboard by the end of the meeting. A screenshot, sketch, short note or accessible equivalent is enough. These are experiments. A failed attempt with a good observation can earn full credit.\nMap objects: Before Monday’s class on the four dates listed, post a map, graphic or article to the Blackboard discussion. Identify the maker and cite or link the original (0.5). Write a few sentences pointing to a design decision and how it affects your reading (0.5).\nLab critiques: Bring the draft described in each brief. Give a peer one specific reading of their map (0.5) and one change to test, with a reason (0.5). Leave them a short written or accessible note. Lab 6’s critique is April 28. The May 3 project review counts only in the project grade. If you need another way to participate, contact me to arrange an exchange."
   },
   {
     "objectID": "syllabus/index.html#submitting-and-revising-work",

@@ -17,6 +17,7 @@ website:
       - {text: Syllabus, href: syllabus/index.qmd}
       - {text: Schedule, href: schedule/index.qmd}
       - {text: Labs, href: labs/index.qmd}
+      - {text: Mid-term project, href: midterm/index.qmd}
       - {text: Final project, href: project/index.qmd}
       - {text: "Data & guides", href: resources/index.qmd}
   page-footer:

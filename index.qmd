@@ -63,7 +63,7 @@ Make a reference map for someone crossing a neighborhood boundary. Use the neigh
 
 Where would a tenant group start organizing? Compare the number of rented homes with their share of occupied homes. See which places stand out each time.
 
-[Explore the six labs](labs/index.qmd)
+[Explore the six labs](labs/index.qmd) · [Mid-term project](midterm/index.qmd)
 :::
 ::: {.route}
 ### Design for print and web

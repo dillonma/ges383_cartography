@@ -14,7 +14,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
     'README.md':'', 'SYLLABUS.md':'syllabus', 'SCHEDULE.md':'schedule',
-    'labs/README.md':'labs', 'final_project_spec.md':'project',
+    'labs/README.md':'labs', 'midterm/README.md':'midterm', 'final_project_spec.md':'project',
     'course_outline.md':'comparison', 'data/README.md':'data',
     'guides/city_in_the_legend.md':'guides/legend',
     'guides/inverted_polygon_fill.md':'guides/mask', 'web_template/README.md':'web',
@@ -151,12 +151,20 @@ def build(stage):
     d.mkdir()
     pack(d/'ges383-studio.zip',KIT+WEB)
     pack(d/'ges383-web.zip',WEB+['LICENSE'],True)
-    for item in ['styles/ge383_styles.xml','data/maryland.gpkg','LICENSE','data_prep/build_maryland_gpkg.py']:
+    park='ges383-patapsco.zip'
+    with ZipFile(ROOT/'downloads'/park) as z:
+        assert z.testzip() is None
+        assert sorted(z.namelist())==['READ_ME.txt','check_50m.tif','crossings.geojson','patapsco_10m.tif','river.geojson']
+        assert z.read('READ_ME.txt')==(ROOT/'midterm/READ_ME.txt').read_bytes()
+    cp(ROOT/'downloads'/park,d/park)
+    for item in ['styles/ge383_styles.xml','data/maryland.gpkg','LICENSE','data_prep/build_maryland_gpkg.py',
+                 'data_prep/build_patapsco.py']:
         cp(ROOT/item,d/('license.txt' if item=='LICENSE' else Path(item).name+('.txt' if item.endswith('.py') else '')))
     for src,dest in PAGES.items():
         if dest:stage_page(src,dest,stage)
     subprocess.run(['quarto','render','--quiet'],cwd=stage,check=True)
     out=stage/'docs'
+    cp(ROOT/'midterm/READ_ME.txt',out/'midterm/READ_ME.txt')
     for item in WEB: cp(ROOT/item,out/'map'/Path(item).name)
     # Keep explicit index files on hosts without directory-index support.
     nav=out/'site_libs/quarto-nav/quarto-nav.js'

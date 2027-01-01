@@ -2,7 +2,7 @@
 
 **Spring 2027 · UMBC · Geography and Environmental Systems · 4 credits**
 
-[Schedule and readings](SCHEDULE.md) · [Grading](#grading) · [Labs and rubric](labs/README.md) · [Final project and rubric](final_project_spec.md) · [Support](#support-and-university-notices)
+[Schedule and readings](SCHEDULE.md) · [Grading](#grading) · [Labs and rubric](labs/README.md) · [Mid-term project](midterm/README.md) · [Final project and rubric](final_project_spec.md) · [Support](#support-and-university-notices)
 
 | Course information | Details |
 |:--|:--|
@@ -26,6 +26,7 @@ By the gallery you should be able to:
 
 - Build a QGIS project and print layout with a legible hierarchy of type, symbols, color, context and sources. Use real geometry in a legend and an inverted polygon fill when it serves a purpose.
 - Choose a projection, extent, unit, denominator and classification. Show what changes under another choice, including where the data are missing or uncertain.
+- Style a categorical raster, change its cell size and explain what a visitor can no longer see at the same map scale.
 - Make and compare choropleth, proportional symbol, dot density, dasymetric, bivariate and cartogram maps. Explain why you would reject a technique as well as why you would use it.
 - Design a basemap, generalize it across scales, generate raster and vector tiles, and adapt a MapLibre page for an interaction a reader can use.
 - Identify who produced the data and categories, whose interests they serve and who could be harmed by distribution. Revise a map in response to a reader and explain the change.
@@ -35,6 +36,10 @@ By the gallery you should be able to:
 Mondays usually start with a reading, a map and a demonstration. Wednesdays are studio: a short exercise, time to make something, then a critique. Read before the meeting listed. Bring your working folder, a backup and a specific question. A broken join is useful material for studio. Show us what you expected and what happened.
 
 For critique, let a reader look first without an explanation. Ask what they see and where. A useful comment names a feature, the reading it invites and a change worth testing. You can disagree with the advice. Be ready to say why.
+
+### Mid-term project: a park visitor panel
+
+From **February 26 to March 12**, make a one-page [interpretive panel for Patapsco Valley State Park](midterm/README.md). Compare the same land cover at 10 and 50 meters. Ask what the colors tell a visitor about the river and what they leave out about the people who crossed it for work. Submit the PDF on Blackboard by **Friday, March 12 at 2:30 p.m. Eastern**. This is separate from the six labs and your final project. No lab memo or seventh critique.
 
 ### One question in two media
 
@@ -64,9 +69,10 @@ Each percentage point is one point out of 100 for the semester. You must complet
 
 | Work | Course weight | What I look for |
 |:--|--:|:--|
-| Mapping activities | 15% | Ten short in-class exercises at 1.5 each: a genuine attempt you can show (1) and one observation about the result (0.5). |
+| Mapping activities | 10% | Ten short in-class exercises at 1 each: a genuine attempt you can show (0.5) and one observation about the result (0.5). |
 | Map objects and lab critiques | 10% | Four cited map posts at 1 each, plus useful feedback at six lab critiques at 1 each. |
 | [Six labs](labs/README.md#lab-rubric) | 45% | 7.5 each. Design, data and method, interpretation, and craft. |
+| [Mid-term project](midterm/README.md#mid-term-rubric) | 5% | One visitor panel: raster method, fair comparison, visitor design, interpretation and care. |
 | [Project proposal](final_project_spec.md#proposal) | 5% | A feasible comparison for a specific reader. |
 | [Project draft and peer review](final_project_spec.md#draft-and-peer-review) | 5% | A readable pair, a written critique and a revision decision. |
 | [Final maps and portfolio](final_project_spec.md#final-maps-and-portfolio) | 20% | The revised print and web pair, a short memo and two revised lab pieces. |

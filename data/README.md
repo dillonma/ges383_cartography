@@ -32,6 +32,20 @@ The counts have sampling error. The supplied 90 percent margins are in **units o
 
 Raw Census Bureau tables: [tenure](https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25003.dat) and [household size by vehicles available](https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b08201.dat). These are large national files. The [build script](../data_prep/build_maryland_gpkg.py) keeps Maryland summary level 140 and converts unavailable count codes to null. It retains table rows that have no matching cartographic polygon.
 
+## Patapsco Valley
+
+The [mid-term project](../midterm/README.md) uses a [separate ZIP](../downloads/ges383-patapsco.zip). Unzip it first. The 6 km by 4.5 km rectangle includes both park and neighboring land. It is neither a park boundary nor a measure of public access.
+
+| File | How to read it |
+|:--|:--|
+| `patapsco_10m.tif` | [ESA WorldCover 2021 v200](https://doi.org/10.5281/zenodo.7254221), a subset resampled by nearest neighbor to EPSG:26985. The cell values are class IDs. Zero means NoData. |
+| `check_50m.tif` | The same coverage, aggregated by mode in aligned 5 × 5 blocks. Use it to check your Warp output, not as a second year. |
+| `river.geojson` | [Census TIGER/Line 2024 hydrography](https://www2.census.gov/geo/tiger/TIGER2024/LINEARWATER/), Baltimore County, clipped to the frame. A line has no measured channel width. |
+| `crossings.geojson` | Two approximate label points in longitude and latitude. The `source` field gives each reference. Use [Maryland DNR](https://dnr.maryland.gov/publiclands/Pages/central/PatapscoValley/Avalon/Historic-Sites.aspx) for historical interpretation. |
+| [READ_ME.txt](../midterm/READ_ME.txt) | Class codes, source links and the credit to put on your panel. |
+
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. The derived grids retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [ESA’s terms](https://esa-worldcover.org/en/data-access) and the [rebuild script](../data_prep/build_patapsco.py) for the subset, projection and aggregation.
+
 ## `baltimore.gpkg`
 
 For Lab 1, Lab 2's second page and the two guides. All layers in this file use Maryland State Plane meters, EPSG:26985.
@@ -72,4 +86,5 @@ Run these with the Python that comes with QGIS:
 python data_prep/build_baltimore_gpkg.py
 python data_prep/build_demo_project.py
 python data_prep/build_maryland_gpkg.py
+python data_prep/build_patapsco.py
 ```

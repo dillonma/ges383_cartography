@@ -144,6 +144,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span class="menu-text">Labs</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../midterm/index.html"> 
+<span class="menu-text">Mid-term project</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../project/index.html"> 
 <span class="menu-text">Final project</span></a>
   </li>  
@@ -168,6 +172,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul class="collapse">
   <li><a href="#marylandgpkg" id="toc-marylandgpkg" class="nav-link active" data-scroll-target="#marylandgpkg"><code>maryland.gpkg</code></a></li>
+  <li><a href="#patapsco-valley" id="toc-patapsco-valley" class="nav-link" data-scroll-target="#patapsco-valley">Patapsco Valley</a></li>
   <li><a href="#baltimoregpkg" id="toc-baltimoregpkg" class="nav-link" data-scroll-target="#baltimoregpkg"><code>baltimore.gpkg</code></a></li>
   <li><a href="#legend_and_mask_demoqgz" id="toc-legend_and_mask_demoqgz" class="nav-link" data-scroll-target="#legend_and_mask_demoqgz"><code>legend_and_mask_demo.qgz</code></a></li>
   <li><a href="#terms" id="toc-terms" class="nav-link" data-scroll-target="#terms">Terms</a></li>
@@ -264,6 +269,41 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Raw Census Bureau tables: <a href="https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25003.dat" target="_blank" rel="noopener noreferrer">tenure</a> and <a href="https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b08201.dat" target="_blank" rel="noopener noreferrer">household size by vehicles available</a>. These are large national files. The <a href="../downloads/build_maryland_gpkg.py.txt">build script</a> keeps Maryland summary level 140 and converts unavailable count codes to null. It retains table rows that have no matching cartographic polygon.</p>
 </section>
 </section>
+<section id="patapsco-valley" class="level2">
+<h2 data-anchor-id="patapsco-valley">Patapsco Valley</h2>
+<p>The <a href="../midterm/index.html">mid-term project</a> uses a <a href="../downloads/ges383-patapsco.zip">separate ZIP</a>. Unzip it first. The 6 km by 4.5 km rectangle includes both park and neighboring land. It is neither a park boundary nor a measure of public access.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">File</th>
+<th style="text-align: left;">How to read it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>patapsco_10m.tif</code></td>
+<td style="text-align: left;"><a href="https://doi.org/10.5281/zenodo.7254221" target="_blank" rel="noopener noreferrer">ESA WorldCover 2021 v200</a>, a subset resampled by nearest neighbor to EPSG:26985. The cell values are class IDs. Zero means NoData.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>check_50m.tif</code></td>
+<td style="text-align: left;">The same coverage, aggregated by mode in aligned 5 × 5 blocks. Use it to check your Warp output, not as a second year.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>river.geojson</code></td>
+<td style="text-align: left;"><a href="https://www2.census.gov/geo/tiger/TIGER2024/LINEARWATER/" target="_blank" rel="noopener noreferrer">Census TIGER/Line 2024 hydrography</a>, Baltimore County, clipped to the frame. A line has no measured channel width.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>crossings.geojson</code></td>
+<td style="text-align: left;">Two approximate label points in longitude and latitude. The <code>source</code> field gives each reference. Use <a href="https://dnr.maryland.gov/publiclands/Pages/central/PatapscoValley/Avalon/Historic-Sites.aspx" target="_blank" rel="noopener noreferrer">Maryland DNR</a> for historical interpretation.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="../midterm/READ_ME.txt">READ_ME.txt</a></td>
+<td style="text-align: left;">Class codes, source links and the credit to put on your panel.</td>
+</tr>
+</tbody>
+</table>
+<p>© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. The derived grids retain <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. See <a href="https://esa-worldcover.org/en/data-access" target="_blank" rel="noopener noreferrer">ESA’s terms</a> and the <a href="../downloads/build_patapsco.py.txt">rebuild script</a> for the subset, projection and aggregation.</p>
+</section>
 <section id="baltimoregpkg" class="level2">
 <h2 data-anchor-id="baltimoregpkg"><code>baltimore.gpkg</code></h2>
 <p>For Lab 1, Lab 2’s second page and the two guides. All layers in this file use Maryland State Plane meters, EPSG:26985.</p>
@@ -355,7 +395,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Run these with the Python that comes with QGIS:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_baltimore_gpkg.py</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_demo_project.py</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_maryland_gpkg.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_maryland_gpkg.py</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> data_prep/build_patapsco.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
 </section>

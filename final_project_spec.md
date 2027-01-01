@@ -6,6 +6,8 @@ Make one geographic comparison for a reader you can name. Design a page they cou
 
 Work individually. The project is worth **30 of 100 course points**: [proposal](#proposal) 5, [draft and peer review](#draft-and-peer-review) 5, [final maps and portfolio](#final-maps-and-portfolio) 20. The studio checks are for feedback. There is no separate research paper, poster or weekly project journal.
 
+The March 10 proposal is for this final project. The [mid-term park panel](midterm/README.md) is a separate one-page assignment due March 12. It does not set your topic or replace either of your two revised lab selections.
+
 ## From a topic to a map
 
 “Renting in Baltimore” is a topic. Here is a question: **Where would a tenant organization start outreach if it prioritized the number of renter households rather than their share of local households?**

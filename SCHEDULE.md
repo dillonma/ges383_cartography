@@ -2,7 +2,7 @@
 
 Spring 2027 · [Monday lecture and Wednesday lab, 2:30 to 5:00 p.m.](https://umbc.edu/academics/courses/ges-383/) · Sondheim 007
 
-[Syllabus](SYLLABUS.md) · [Labs and rubric](labs/README.md) · [Project and rubric](final_project_spec.md) · [Due dates](#due-dates)
+[Syllabus](SYLLABUS.md) · [Labs and rubric](labs/README.md) · [Mid-term project](midterm/README.md) · [Final project and rubric](final_project_spec.md) · [Due dates](#due-dates)
 
 Each week pairs a question with a technique. Do the reading before the meeting where it appears. Bring the map you're working on to studio. Read, explore and look closely are preparation; optional readings are for going further. The numbered activities happen in class. No separate reading summaries.
 
@@ -27,6 +27,7 @@ Work is due on Blackboard at the start of class unless noted. Bring drafts to cr
 | Wed Mar 3 | Lab 2 draft |
 | Mon Mar 8 | [Lab 2: Choropleths](labs/lab02_choropleths_in_series.md) |
 | Wed Mar 10 | [Project proposal](final_project_spec.md#proposal) |
+| Fri Mar 12 | [Mid-term project: Patapsco Valley visitor panel](midterm/README.md) due on Blackboard at 2:30 p.m. Eastern. No class. |
 | Mon Mar 22 | Map Object 3 |
 | Wed Mar 24 | Lab 3 draft |
 | Mon Mar 29 | [Lab 3: Counting](labs/lab03_counting_people_and_things.md) |
@@ -113,11 +114,14 @@ Work is due on Blackboard at the start of class unless noted. Bring drafts to cr
 - Studio: join [ACS counts to Maryland tracts](data/README.md#marylandgpkg). Find an unmatched ID and distinguish a missing value from zero.
 - Project clinic: [open a possible source](final_project_spec.md#proposal). Show a partner the field and geography you would map. No submission.
 
+**Fri Feb 26.** The [mid-term project](midterm/README.md) opens at 2:30 p.m. Eastern. No class or submission. Download the [Patapsco data](downloads/ges383-patapsco.zip) for Monday. You have two weeks to make one visitor panel.
+
 ### Week 6: Color
 
 **Question:** What does dark mean, and who does it fall on?
 
 **Mon Mar 1.** Color theory. Sequential, diverging, and qualitative schemes.
+- Mid-term studio: read the land-cover codes and design a palette for a visitor at Orange Grove. What does green imply about work in the valley?
 - Read: DBM, Ch 7 and Ch 8
 - Read: Bb, Brewer, Hatchard, and Harrower, "ColorBrewer in Print"
 - Optional: Muth, ["Colors for race, ethnicity, and world regions"](https://www.datawrapper.de/blog/colors-for-race-ethnicity-world-regions)
@@ -126,7 +130,7 @@ Work is due on Blackboard at the start of class unless noted. Bring drafts to cr
 
 **Wed Mar 3.** Color vision deficiency and accessibility. A first interactive map with qgis2web.
 - Read: Jenny and Kelso, ["Color Design for the Color Vision Impaired"](https://doi.org/10.14714/CP58.270)
-- Mapping Activity 6: Test your map with Color Oracle or the QGIS color-vision preview. Name two classes you can or cannot distinguish.
+- Mapping Activity 6: Test your park palette with Color Oracle or the QGIS color-vision preview. Name two classes you can or cannot distinguish. Use this check for the mid-term panel.
 - Lab 2 draft critique
 
 ### Week 7: Counting people and things
@@ -138,11 +142,15 @@ Work is due on Blackboard at the start of class unless noted. Bring drafts to cr
 - Read: Axis, "Proportional Symbols"
 - Lab 2 due
 - [Lab 3](labs/lab03_counting_people_and_things.md) assigned
+- Mid-term studio: aggregate 10 m cells to 50 m with Mode in QGIS. Hold map scale and extent fixed. Trace the Patapsco with and without a reference line.
 
 **Wed Mar 10.** Dot density and dasymetric mapping. Building footprints from GeoParquet.
 - [One-page project proposal](final_project_spec.md#proposal) due
 - Read: Slocum, chapter on dot and dasymetric mapping
 - Mapping Activity 7: Render the same tract with two dot values. Which pattern would you trust a reader to interpret?
+- Mid-term studio: ask a visitor to find the river and explain the crossing. Revise the panel. No additional critique grade or upload today.
+
+**Fri Mar 12.** [Mid-term project](midterm/README.md) due on Blackboard at **2:30 p.m. Eastern**. One PDF page, no memo. No class.
 
 ### Spring Break: March 14 to 21
 
